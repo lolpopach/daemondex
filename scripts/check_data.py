@@ -17,7 +17,7 @@ JOB_MAYBE = {"user", "processType", "disabled"}
 # A home folder, a mail address, a serial number or hardware address would mean something personal got in.
 PERSONAL = re.compile(r"/Users/(?!Shared\b)[^/\"\s]+|[\w.+-]+@[\w-]+\.(?!apple\b)[a-z]{2,}\b|\b(?:[0-9a-f]{2}:){5}[0-9a-f]{2}\b", re.I)
 
-# In Apple's files: a key of the system configuration store, and a folder of an Apple build account in com.apple.sirittsd.plist.
+# In Apple's files: a key of the system configuration store, and a folder of an account called bot in the entitlements of SiriTTSTrainingAgent.
 APPLES_OWN = {"/Users/ConsoleUser", "/Users/bot"}
 
 
