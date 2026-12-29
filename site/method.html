@@ -1,0 +1,58 @@
+<main id="main" class="page"><h1>How daemondex knows what it says</h1>
+<p class="where">Facts are read from macOS {version} ({build}). Explanations are written by people, and each sentence names its source.</p>
+
+<section class="row"><h2>What is counted</h2><div>
+<p>Apple ships job files that tell <code>launchd</code>, the first process on a Mac, which programs to run in the background and when. This build has {jobs} jobs that start {total} different programs. Those are the {total} names on the front page.</p>
+<p>Apple also ships {helpers} XPC services and app extensions, small programs that start when an app or another program needs them. They are listed separately and never mixed into a count without saying so.</p>
+<p>Shipped is not the same as running. Many of these programs start only on certain Macs, for certain settings, or never. <code>daemondex &lt;name&gt;</code> tells you whether one is running on your Mac now.</p>
+</div></section>
+
+<section class="row" id="entitlements"><h2>What “may access without asking you” means</h2><div>
+<p class="say">When an app wants your photos, macOS asks you. When one of these programs does, macOS finds the answer already written in the program's code signature.</p>
+<p>The part of macOS that asks is called TCC, and it runs as <code>tccd</code>. A program signed by Apple can carry the entitlement <code>com.apple.private.tcc.allow</code> with a list of data types. When such a program asks for one of them, <code>tccd</code> grants it and logs the reason: “Granting … access to … via entitlement 'com.apple.private.tcc.allow'”.
+<span class="src">Read from the system: <code>strings -a /System/Library/PrivateFrameworks/TCC.framework/Support/tccd | grep "via entitlement"</code>. Research: <a href="https://blog.xpnsec.com/bypassing-macos-privacy-controls/">Adam Chester, 2020</a>, who describes it as access “without prompting”.</span></p>
+<p>{some} of the {total} programs ({share}%) carry it for at least one data type listed here.</p>
+<h3>What it does not mean</h3>
+<ul>
+<li>It is not evidence that the program reads the data. It is evidence that it may.</li>
+<li>It does not mean the data leaves the Mac. Entitlements say nothing about that.</li>
+<li>An empty list does not mean no access. A program can ask another program for data, run as root, or hold other permissions that this list does not cover. Location is one: it is handled by a different program, <code>locationd</code>.</li>
+<li>A program with <a href="../access/full-disk/">Full Disk Access</a> may also open protected files of other kinds. It is counted only under Full Disk Access.</li>
+</ul>
+<h3>“macOS can override this one”</h3>
+<p>Some programs carry <code>com.apple.private.tcc.allow.overridable</code> instead. <code>tccd</code> allows those too, but it has a second path that logs “Overridable entitlement policy: … is Denied/Restricted access to …”. Apple does not document what leads there, so this site does not say.</p>
+<h3>Managing the permissions themselves</h3>
+<p>Entitlements that begin with <code>com.apple.private.tcc.manager</code> let a program ask <code>tccd</code> to read or change recorded decisions. They are shown with the raw entitlements of each program and are not counted as access.
+<span class="src">Research: <a href="https://jhftss.github.io/CVE-2024-54527-MediaLibraryService-Full-TCC-Bypass/">Mickey Jin, 2024</a></span></p>
+<h3>The names of the data types</h3>
+<p>Meanings come from <a href="https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary">Apple's device management documentation</a>, <a href="https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos">Apple's list for <code>tccutil</code></a>, or the question macOS itself shows. Names with no public meaning, such as <code>kTCCServiceLiverpool</code>, are shown as they are and left out of every count.</p>
+</div></section>
+
+<section class="row"><h2>What starts a program</h2><div>
+<p>Read from the job files, with the meanings given in Apple's manual page <code>launchd.plist(5)</code>. A program with several start conditions is filed on the front page under the first that applies, in the order shown there. Its own page lists all of them.</p>
+<p>Some conditions depend on a feature flag that Apple can turn on or off. Those are shown with the flag's name, because the file does not say which way it is set. Keys that the manual page does not explain are shown as written.</p>
+</div></section>
+
+<section class="row"><h2>Explanations</h2><div>
+<p>{notes} names have an explanation written for this project. {man} of the {total} programs have a manual page, and many of those say little more than the name. Where nothing trustworthy says what a program does, the page says unknown.</p>
+<dl>
+<dt>The system says, Apple says</dt><dd>A manual page, or Apple's own documentation.</dd>
+<dt>Read from the system, observed</dt><dd>A file or a command you can run yourself, given with the claim.</dd>
+<dt>Research</dt><dd>A named author who examined the program and published how.</dd>
+<dt>People report</dt><dd>Posts in forums and question sites. Useful, but not verified, and always kept apart.</dd>
+</dl>
+</div></section>
+
+<section class="row"><h2>What is not read</h2><div>
+<p>Only files on the sealed system volume, or in the sealed images Apple uses for Safari and WebKit, enter the data. Nothing about a particular Mac or its user does. {unreadable} program can be read only by root and is marked that way.</p>
+<p>The data shows one macOS build. It does not show what changed between builds yet, and it does not cover Intel-only differences.</p>
+</div></section>
+
+<section class="row"><h2>Others who do related work</h2><div>
+<ul>
+<li><a href="https://chichou.github.io/entdb/">entdb</a> by ChiChou: entitlements of every binary across many iOS and macOS versions.</li>
+<li><a href="https://newosxbook.com/ent.jl">J's Entitlement Database</a> by Jonathan Levin: the first public one.</li>
+<li><a href="https://eclecticlight.co/">The Eclectic Light Company</a> by Howard Oakley: the best writing on how macOS behaves.</li>
+<li><a href="https://theapplewiki.com/wiki/Services">The Apple Wiki</a>: a partial table of launchd services.</li>
+</ul></div></section>
+</main>

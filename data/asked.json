@@ -1,0 +1,3031 @@
+{
+ "date": "2026-12-30",
+ "programs": {
+  "AEServer": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 227330,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "AMPDeviceDiscoveryAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AMPDevicesAgent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 5846,
+   "ask_different_titles": 1,
+   "hacker_news_items": 3
+  },
+  "AMPLibraryAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "ANECompilerService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "AOSHeartbeat": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "ARDAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "ASPCarryLog": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "AXVisualSupportAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 21142,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "AccessibilityUIServer": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "AddressBookSourceSync": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 11571,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "AirPlay Receiver": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 70
+  },
+  "AirPlayUIAgent": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AirPlayXPCHelper": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 31705,
+   "ask_different_titles": 2,
+   "hacker_news_items": 1
+  },
+  "AppSSODaemon": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AppleCredentialManagerDaemon": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AppleSpell": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 2801,
+   "ask_different_titles": 2,
+   "hacker_news_items": 3
+  },
+  "AppleVNCServer": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AssetCache": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "AssetCacheLocatorService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "AssetCacheTetheratorService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AssetLoader": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Assistive Control": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "AudioComponentRegistrar": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "AudioConverterService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "AuthBrokerAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "BTLEServer": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "BTLEServerAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "BackgroundShortcutRunner": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "BlueTool": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "BooksService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "CGPDFService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "CVMServer": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "CallHistoryPluginHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "CallHistorySyncHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "CloudKeychainProxy": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "CommCenter": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 3033,
+   "ask_different_titles": 1,
+   "hacker_news_items": 7
+  },
+  "ContextStoreAgent": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 4159,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "ControlCenter": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 17845,
+   "ask_different_titles": 1,
+   "hacker_news_items": 7
+  },
+  "ControlStrip": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "CoreLocationAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "CoreServicesUIAgent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 613,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "DPSubmissionService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Dock": {
+   "ask_different_questions": 55,
+   "ask_different_title_views": 39917,
+   "ask_different_titles": 8,
+   "hacker_news_items": 16125
+  },
+  "DumpPanic": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "Dwell Control": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8
+  },
+  "EAUpdaterService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 296,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "EscrowSecurityAlert": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 9190,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "FindMyMacd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Finder": {
+   "ask_different_questions": 379,
+   "ask_different_title_views": 638163,
+   "ask_different_titles": 98,
+   "hacker_news_items": 12448
+  },
+  "Firewall": {
+   "ask_different_questions": 25,
+   "ask_different_title_views": 64557,
+   "ask_different_titles": 5,
+   "hacker_news_items": 33369
+  },
+  "FontService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "GSSCred": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "IDSRemoteURLConnectionAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "IMDPersistenceAgent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 12784,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "IMTranscoderAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "IMTransferAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "IOMFB_bics_daemon": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "ImageConversionService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Install Command Line Developer Tools": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "InstallHelper": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Installer Progress": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 7
+  },
+  "InternetSharing": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 6845,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "KernelEventAgent": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 473,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "Live Captions": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 132
+  },
+  "LookupViewService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 133,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "MIDIServer": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "MTLCompilerService": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "MenuBarAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "MessagesBlastDoorService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "MirrorDisplays": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "NetAuthAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "NetAuthSysAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "NotificationCenter": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 23
+  },
+  "ParentalControls": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "PasswordBreachAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 1096,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "PasswordService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 677,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "PerfPowerServices": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "PerfPowerTelemetryClientRegistrationService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "PlugInLibraryService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "PodcastContentService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "PosterBoard": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 35
+  },
+  "PowerChime": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "PowerUIAgent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "PrintUITool": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 1580,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "ProtectedCloudKeySyncing": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "QuickLookSatellite": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "QuickLookUIHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "QuickLookUIService": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 21268,
+   "ask_different_titles": 1,
+   "hacker_news_items": 4
+  },
+  "ReportCrash": {
+   "ask_different_questions": 18,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "ReportGPURestart": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "ReportMemoryException": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "SafariBookmarksSyncAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "SampleService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "ScopedBookmarkAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "ScreenTimeAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Script Menu": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 11
+  },
+  "SecurityAgent": {
+   "ask_different_questions": 9,
+   "ask_different_title_views": 2183,
+   "ask_different_titles": 1,
+   "hacker_news_items": 13
+  },
+  "SharedPreferences": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 27
+  },
+  "Siri": {
+   "ask_different_questions": 57,
+   "ask_different_title_views": 128424,
+   "ask_different_titles": 21,
+   "hacker_news_items": 22627
+  },
+  "Siri AI": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 425
+  },
+  "SiriSuggestionsBookkeepingService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "SoftwareUpdateNotificationManager": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "Spotlight": {
+   "ask_different_questions": 654,
+   "ask_different_title_views": 2725417,
+   "ask_different_titles": 448,
+   "hacker_news_items": 12460
+  },
+  "SubmitDiagInfo": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 1280,
+   "ask_different_titles": 1,
+   "hacker_news_items": 2
+  },
+  "SyncServer": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 58
+  },
+  "System Information": {
+   "ask_different_questions": 39,
+   "ask_different_title_views": 1426,
+   "ask_different_titles": 2,
+   "hacker_news_items": 380
+  },
+  "System Speech": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 11
+  },
+  "SystemUIServer": {
+   "ask_different_questions": 18,
+   "ask_different_title_views": 57997,
+   "ask_different_titles": 2,
+   "hacker_news_items": 20
+  },
+  "TextInputMenuAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "TextInputSwitcher": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 700,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "TouchBarServer": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "UASysAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "UIKitSystem": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "UniversalControl": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "UsageTrackingAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "UserEventAgent": {
+   "ask_different_questions": 21,
+   "ask_different_title_views": 49304,
+   "ask_different_titles": 3,
+   "hacker_news_items": 4
+  },
+  "UserNotificationCenter": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "VDCAssistant": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "VTDecoderXPCService": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 192183,
+   "ask_different_titles": 1,
+   "hacker_news_items": 2
+  },
+  "VTEncoderXPCService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 42986,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "ViewBridgeAuxiliary": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "VoiceOver": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1733
+  },
+  "WallpaperAgent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "WeatherService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "WiFiAgent": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "WiFiCloudAssetsXPCService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "WindowManager": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 96
+  },
+  "WindowServer": {
+   "ask_different_questions": 64,
+   "ask_different_title_views": 345467,
+   "ask_different_titles": 13,
+   "hacker_news_items": 293
+  },
+  "WirelessRadioManagerd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "XProtectBridgeService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "XProtectPluginService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "XprotectService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "accessoryd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "accountsd": {
+   "ask_different_questions": 15,
+   "ask_different_title_views": 277985,
+   "ask_different_titles": 7,
+   "hacker_news_items": 13
+  },
+  "adid": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 46
+  },
+  "adprivacyd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "airportd": {
+   "ask_different_questions": 17,
+   "ask_different_title_views": 8719,
+   "ask_different_titles": 1,
+   "hacker_news_items": 10
+  },
+  "akd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 329
+  },
+  "amfid": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "amsaccountsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "amsengagementd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "amsondevicestoraged": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "analyticsagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "analyticsd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "aned": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "apfsd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 2373,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "appleeventsd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 9948,
+   "ask_different_titles": 1,
+   "hacker_news_items": 2
+  },
+  "appstoreagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "appstored": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "apsd": {
+   "ask_different_questions": 16,
+   "ask_different_title_views": 2803,
+   "ask_different_titles": 1,
+   "hacker_news_items": 26
+  },
+  "askpermissiond": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "asktod": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "aslmanager": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "asr": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1908
+  },
+  "assistant_service": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 58
+  },
+  "assistantd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "atrun": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8
+  },
+  "audioanalyticsd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "audiomxd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "auditd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 164
+  },
+  "authd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 118
+  },
+  "authorizationhost": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "autofsd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "automountd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "avconferenced": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "backgroundtaskmanagementd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "backupd": {
+   "ask_different_questions": 17,
+   "ask_different_title_views": 3085,
+   "ask_different_titles": 1,
+   "hacker_news_items": 20
+  },
+  "backupd-helper": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "betaenrollmentagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "betaenrollmentd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "biomed": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 337
+  },
+  "biometrickitd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "bird": {
+   "ask_different_questions": 9,
+   "ask_different_title_views": 6093,
+   "ask_different_titles": 2,
+   "hacker_news_items": 26119
+  },
+  "bluetoothaudiod": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "bluetoothd": {
+   "ask_different_questions": 16,
+   "ask_different_title_views": 14215,
+   "ask_different_titles": 4,
+   "hacker_news_items": 39
+  },
+  "bootinstalld": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "bootpd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 6845,
+   "ask_different_titles": 1,
+   "hacker_news_items": 2
+  },
+  "businessservicesd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "callservicesd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "cameracaptured": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "captiveagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "cdpd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 17
+  },
+  "cfprefsd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 7
+  },
+  "cloudd": {
+   "ask_different_questions": 12,
+   "ask_different_title_views": 7290,
+   "ask_different_titles": 3,
+   "hacker_news_items": 17
+  },
+  "cloudphotod": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "colorsync.displayservices": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "colorsyncd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.AmbientDisplayAgent": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.AppStoreDaemon.StorePrivilegedTaskService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.BKAgentService": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "com.apple.CloudPhotosConfiguration": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.CodeSigningHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.ColorSyncXPCAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.DictionaryServiceHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.MailServiceAgent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.MediaLibraryService": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 640,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "com.apple.MobileSoftwareUpdate.CleanupPreparePathService": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.Safari.History": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 5304,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "com.apple.Safari.SafeBrowsing.Service": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "com.apple.Safari.SandboxBroker": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.SpeechRecognitionCore.brokerd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.SpeechRecognitionCore.speechrecognitiond": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.Virtualization.VirtualMachine": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "com.apple.WebKit.Networking": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "com.apple.WebKit.WebContent": {
+   "ask_different_questions": 10,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "com.apple.accessibility.mediaaccessibilityd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.accounts.dom": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.appkit.xpc.openAndSavePanelService": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.audio.DriverHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.audio.SandboxHelper": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 7429,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "com.apple.cmio.registerassistantservice": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.ctkpcscd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.dock.extra": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.geod": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 9
+  },
+  "com.apple.hiservices-xpcservice": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 13014,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "com.apple.iCloudHelper": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.ifdreader": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.photos.ImageConversionService": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.preference.universalaccess.remoteservice": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.quicklook.ThumbnailsAgent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.sbd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "com.apple.speech.speechsynthesisd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "com.apple.tonelibraryd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "commerce": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 38690
+  },
+  "configd": {
+   "ask_different_questions": 19,
+   "ask_different_title_views": 2733,
+   "ask_different_titles": 2,
+   "hacker_news_items": 35
+  },
+  "configureLocalKDC": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "contactsd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 5539,
+   "ask_different_titles": 1,
+   "hacker_news_items": 7
+  },
+  "containermanagerd_system": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "contentlinkingd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "contextstored": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "coreaudiod": {
+   "ask_different_questions": 29,
+   "ask_different_title_views": 4003,
+   "ask_different_titles": 3,
+   "hacker_news_items": 61
+  },
+  "coreauthd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "corebrightnessd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "coreduetd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 53628,
+   "ask_different_titles": 2,
+   "hacker_news_items": 5
+  },
+  "corekdld": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "coreservicesd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "corespeechd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "corespeechd_system": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "corespotlightd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "coresymbolicationd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "countryd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 18
+  },
+  "cron": {
+   "ask_different_questions": 47,
+   "ask_different_title_views": 168692,
+   "ask_different_titles": 15,
+   "hacker_news_items": 12058
+  },
+  "cryptexd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "csnameddatad": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "csrutil": {
+   "ask_different_questions": 14,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 112
+  },
+  "ctkahp": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "ctkd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "cups-lpd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "cupsd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 50
+  },
+  "dasd": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 377
+  },
+  "dataaccessd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "deleted": {
+   "ask_different_questions": 244,
+   "ask_different_title_views": 296503,
+   "ask_different_titles": 29,
+   "hacker_news_items": 54892
+  },
+  "deleted_helper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "diagnosticd": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 36813,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "digest-service": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 13
+  },
+  "dirhelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "diskarbitrationd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "diskspaced": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "displaypolicyd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "distnoted": {
+   "ask_different_questions": 10,
+   "ask_different_title_views": 169408,
+   "ask_different_titles": 4,
+   "hacker_news_items": 5
+  },
+  "dmd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3323
+  },
+  "dprivacyd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "duetexpertd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "dynamic_pager": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 21
+  },
+  "efilogin-helper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 3491,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "eligibilityd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "endpointsecurityd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "eoshostd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "fairplayd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 9
+  },
+  "familycircled": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "feedbackd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "filecoordinationd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "fileproviderd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 11375,
+   "ask_different_titles": 1,
+   "hacker_news_items": 3
+  },
+  "financed": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 2044,
+   "ask_different_titles": 1,
+   "hacker_news_items": 8467
+  },
+  "findmybeaconingd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "findmydeviced": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "findmylocateagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "followupd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "fontd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 19262,
+   "ask_different_titles": 1,
+   "hacker_news_items": 7
+  },
+  "fontworker": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "fseventsd": {
+   "ask_different_questions": 10,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 30
+  },
+  "ftp-proxy": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 11
+  },
+  "gamecontrollerd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 1235,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "gamed": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8882
+  },
+  "gamepolicyd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "generativeexperiencesd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "geoanalyticsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "geodMachServiceBridge": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "getty": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2198
+  },
+  "gssd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "hdiejectd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "heard": {
+   "ask_different_questions": 89,
+   "ask_different_title_views": 13762,
+   "ask_different_titles": 2,
+   "hacker_news_items": 191982
+  },
+  "helpd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 15596,
+   "ask_different_titles": 2,
+   "hacker_news_items": 18
+  },
+  "hidd": {
+   "ask_different_questions": 17,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 44
+  },
+  "homed": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 699
+  },
+  "homeenergyd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "httpd-wrapper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "iWorkFileFormat": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "icdd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 40068,
+   "ask_different_titles": 2,
+   "hacker_news_items": 0
+  },
+  "icloudmailagent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "iconservicesagent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "iconservicesd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "identityservicesd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "imagent": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 311,
+   "ask_different_titles": 1,
+   "hacker_news_items": 30
+  },
+  "imklaunchagent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "inputanalyticsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "installcoordinationd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "installd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 246195,
+   "ask_different_titles": 2,
+   "hacker_news_items": 20
+  },
+  "intelligenceplatformd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "itunescloudd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "kadmind": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "kcm": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 46
+  },
+  "kdc": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 121
+  },
+  "kernel_task": {
+   "ask_different_questions": 88,
+   "ask_different_title_views": 336989,
+   "ask_different_titles": 41,
+   "hacker_news_items": 204
+  },
+  "kernelmanagerd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 228,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "keybagd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "knowledge-agent": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 16
+  },
+  "knowledgeconstructiond": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "languageassetd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "launchd": {
+   "ask_different_questions": 427,
+   "ask_different_title_views": 489568,
+   "ask_different_titles": 199,
+   "hacker_news_items": 1150
+  },
+  "launchservicesd": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 3102,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "linkd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 120
+  },
+  "liquiddetectiond": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "locate.updatedb": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 2547,
+   "ask_different_titles": 2,
+   "hacker_news_items": 2
+  },
+  "locationd": {
+   "ask_different_questions": 16,
+   "ask_different_title_views": 1785,
+   "ask_different_titles": 1,
+   "hacker_news_items": 17
+  },
+  "logd": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 12
+  },
+  "logd_helper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "logind": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 624
+  },
+  "loginitemregisterd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "loginwindow": {
+   "ask_different_questions": 25,
+   "ask_different_title_views": 20277,
+   "ask_different_titles": 4,
+   "hacker_news_items": 27
+  },
+  "lsd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 11895,
+   "ask_different_titles": 2,
+   "hacker_news_items": 9995
+  },
+  "lskdd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "mDNSResponder": {
+   "ask_different_questions": 44,
+   "ask_different_title_views": 87288,
+   "ask_different_titles": 8,
+   "hacker_news_items": 116
+  },
+  "mDNSResponderHelper": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "maild": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8
+  },
+  "mapspushd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "master": {
+   "ask_different_questions": 28,
+   "ask_different_title_views": 890,
+   "ask_different_titles": 1,
+   "hacker_news_items": 160423
+  },
+  "mdflagwriter": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 7569,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "mdmclient": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "mds": {
+   "ask_different_questions": 63,
+   "ask_different_title_views": 711399,
+   "ask_different_titles": 7,
+   "hacker_news_items": 2610
+  },
+  "mds_stores": {
+   "ask_different_questions": 26,
+   "ask_different_title_views": 803721,
+   "ask_different_titles": 8,
+   "hacker_news_items": 18
+  },
+  "mdsync": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "mdworker": {
+   "ask_different_questions": 33,
+   "ask_different_title_views": 36620,
+   "ask_different_titles": 7,
+   "hacker_news_items": 43
+  },
+  "mdworker_shared": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 1107,
+   "ask_different_titles": 1,
+   "hacker_news_items": 6
+  },
+  "mdwrite": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "media-indexer": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "mediaanalysisd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 16303,
+   "ask_different_titles": 1,
+   "hacker_news_items": 44
+  },
+  "mediaanalysisd-access": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "mediaremoteagent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 23249,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "mediaremoted": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "microstackshot": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "milod": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 12
+  },
+  "mobileactivationd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "mobileassetd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "modelmanagerd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "mount_nfs": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 48
+  },
+  "mstreamd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "navd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 170
+  },
+  "nearbyd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "nehelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "nesessionmanager": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "netbiosd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 196965,
+   "ask_different_titles": 2,
+   "hacker_news_items": 1
+  },
+  "networkserviceproxy": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "newsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 29
+  },
+  "newsyslog": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 315,
+   "ask_different_titles": 1,
+   "hacker_news_items": 7
+  },
+  "nexusd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "nfcd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 564,
+   "ask_different_titles": 1,
+   "hacker_news_items": 3
+  },
+  "nfsd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 42837,
+   "ask_different_titles": 2,
+   "hacker_news_items": 37
+  },
+  "nlcd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "notification_proxy": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "notifyd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 2081,
+   "ask_different_titles": 1,
+   "hacker_news_items": 12
+  },
+  "nsurlsessiond": {
+   "ask_different_questions": 17,
+   "ask_different_title_views": 186022,
+   "ask_different_titles": 6,
+   "hacker_news_items": 32
+  },
+  "ntalkd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "oahd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "ocspd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 13
+  },
+  "online-auth-agent": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "opendirectoryd": {
+   "ask_different_questions": 12,
+   "ask_different_title_views": 4723,
+   "ask_different_titles": 3,
+   "hacker_news_items": 4
+  },
+  "osanalyticshelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "otherbsd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "parentalcontrolsd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "parsec-fbf": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "parsecd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "passd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8
+  },
+  "pboard": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 2158,
+   "ask_different_titles": 1,
+   "hacker_news_items": 8
+  },
+  "pbs": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 12050
+  },
+  "pcapd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 9
+  },
+  "peopled": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 278
+  },
+  "pfctl": {
+   "ask_different_questions": 16,
+   "ask_different_title_views": 17272,
+   "ask_different_titles": 3,
+   "hacker_news_items": 43
+  },
+  "pfd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 166
+  },
+  "photoanalysisd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 328156,
+   "ask_different_titles": 3,
+   "hacker_news_items": 32
+  },
+  "photolibraryd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "pkd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 4002,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1264
+  },
+  "powerd": {
+   "ask_different_questions": 29,
+   "ask_different_title_views": 97891,
+   "ask_different_titles": 3,
+   "hacker_news_items": 75
+  },
+  "powerlogHelperd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "printtool": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "proactiveeventtrackerd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "progressd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "promotedcontentd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "ptpcamerad": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 4855,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "quicklookd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 34930,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "racoon": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 7185,
+   "ask_different_titles": 1,
+   "hacker_news_items": 253
+  },
+  "rapportd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 7
+  },
+  "rcd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 261
+  },
+  "recentsd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 3083,
+   "ask_different_titles": 1,
+   "hacker_news_items": 3
+  },
+  "remindd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 18308,
+   "ask_different_titles": 1,
+   "hacker_news_items": 2
+  },
+  "remoted": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 189
+  },
+  "replayd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "revisiond": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 36032,
+   "ask_different_titles": 2,
+   "hacker_news_items": 14
+  },
+  "routined": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 45318,
+   "ask_different_titles": 1,
+   "hacker_news_items": 17
+  },
+  "rpc.lockd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "rpc.statd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "rpcbind": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 4712,
+   "ask_different_titles": 1,
+   "hacker_news_items": 19
+  },
+  "rpcsvchost": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "rtcreportingd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "runningboardd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "sandboxd": {
+   "ask_different_questions": 12,
+   "ask_different_title_views": 4525,
+   "ask_different_titles": 2,
+   "hacker_news_items": 24
+  },
+  "screensharingd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "scrod": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 227
+  },
+  "scsid": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "searchpartyd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "secd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 130137,
+   "ask_different_titles": 1,
+   "hacker_news_items": 61
+  },
+  "secinitd": {
+   "ask_different_questions": 4,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "securityd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 357,
+   "ask_different_titles": 1,
+   "hacker_news_items": 14
+  },
+  "securityd_system": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "securityuploadd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "seld": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 43
+  },
+  "sendmail": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1666
+  },
+  "sharedfilelistd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 31773,
+   "ask_different_titles": 1,
+   "hacker_news_items": 0
+  },
+  "sharingd": {
+   "ask_different_questions": 14,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 7
+  },
+  "shazamd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 7
+  },
+  "siriactionsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 8
+  },
+  "siriinferenced": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "siriknowledged": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "slapd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 36
+  },
+  "smbd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 9128,
+   "ask_different_titles": 1,
+   "hacker_news_items": 61
+  },
+  "smd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1191
+  },
+  "snmpd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 97,
+   "ask_different_titles": 1,
+   "hacker_news_items": 21
+  },
+  "sntpd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "socketfilterfw": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "softwareupdated": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 145235,
+   "ask_different_titles": 4,
+   "hacker_news_items": 12
+  },
+  "spindump": {
+   "ask_different_questions": 13,
+   "ask_different_title_views": 28779,
+   "ask_different_titles": 3,
+   "hacker_news_items": 34
+  },
+  "spindump_agent": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "spotlightknowledged": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "ssh-agent": {
+   "ask_different_questions": 11,
+   "ask_different_title_views": 734,
+   "ask_different_titles": 2,
+   "hacker_news_items": 1698
+  },
+  "sshd-keygen-wrapper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "storagekitd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 4148,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "storeaccountd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "storeassetd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "storedownloadd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "studentd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 58876,
+   "ask_different_titles": 1,
+   "hacker_news_items": 5
+  },
+  "suggestd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "suhelperd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "swcd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "swd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 218
+  },
+  "swtransparencyd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "symptomsd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 29700,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "symptomsd-diag": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "syncdefaultsd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "sysextd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "syslogd": {
+   "ask_different_questions": 25,
+   "ask_different_title_views": 13698,
+   "ask_different_titles": 2,
+   "hacker_news_items": 196
+  },
+  "sysmond": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 104207,
+   "ask_different_titles": 2,
+   "hacker_news_items": 1
+  },
+  "syspolicyd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 24596,
+   "ask_different_titles": 3,
+   "hacker_news_items": 29
+  },
+  "system_installd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "systemkeychain": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 4
+  },
+  "systemmigrationd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "systemsoundserverd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "systemstats": {
+   "ask_different_questions": 7,
+   "ask_different_title_views": 9514,
+   "ask_different_titles": 1,
+   "hacker_news_items": 8
+  },
+  "systemstatusd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "tailspind": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "taskgated": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 2081,
+   "ask_different_titles": 1,
+   "hacker_news_items": 4
+  },
+  "tccd": {
+   "ask_different_questions": 8,
+   "ask_different_title_views": 8563,
+   "ask_different_titles": 3,
+   "hacker_news_items": 3
+  },
+  "teslad": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "tftpd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 2315,
+   "ask_different_titles": 1,
+   "hacker_news_items": 22
+  },
+  "thermalmonitord": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "timed": {
+   "ask_different_questions": 30,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 9948
+  },
+  "tipsd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 2
+  },
+  "tmp_cleaner": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "translationd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "transparencyd": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 829,
+   "ask_different_titles": 1,
+   "hacker_news_items": 3
+  },
+  "triald": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 12
+  },
+  "triald_system": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  },
+  "true": {
+   "ask_different_questions": 318,
+   "ask_different_title_views": 42722,
+   "ask_different_titles": 5,
+   "hacker_news_items": 266149
+  },
+  "trustd": {
+   "ask_different_questions": 6,
+   "ask_different_title_views": 4047,
+   "ask_different_titles": 3,
+   "hacker_news_items": 46
+  },
+  "trustdFileHelper": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "tzd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 5
+  },
+  "uninstalld": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "useractivityd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "usermanagerd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "usernoted": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 25022,
+   "ask_different_titles": 2,
+   "hacker_news_items": 4
+  },
+  "uucico": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 19
+  },
+  "wallpaperexportd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "warmd": {
+   "ask_different_questions": 3,
+   "ask_different_title_views": 26462,
+   "ask_different_titles": 1,
+   "hacker_news_items": 1
+  },
+  "watchdogd": {
+   "ask_different_questions": 5,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 10
+  },
+  "weatherd": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 6
+  },
+  "webinspectord": {
+   "ask_different_questions": 2,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "wifianalyticsd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "wifip2pd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "wifivelocityd": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 0
+  },
+  "writeconfig": {
+   "ask_different_questions": 1,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 3
+  },
+  "xsand": {
+   "ask_different_questions": 0,
+   "ask_different_title_views": 0,
+   "ask_different_titles": 0,
+   "hacker_news_items": 1
+  }
+ },
+ "questions_read": 9701,
+ "tags": [
+  "process",
+  "activity-monitor",
+  "cpu",
+  "launchd",
+  "performance",
+  "memory",
+  "daemon",
+  "spotlight",
+  "battery",
+  "icloud",
+  "logs",
+  "security",
+  "privacy",
+  "network",
+  "photos",
+  "bluetooth",
+  "audio"
+ ]
+}
