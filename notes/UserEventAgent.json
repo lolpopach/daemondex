@@ -1,0 +1,15 @@
+{
+  "program": "UserEventAgent",
+  "statements": [
+    {
+      "text": "Loads system plug-ins that watch for events launchd cannot see itself.",
+      "basis": "man",
+      "source": "man:UserEventAgent(8)"
+    },
+    {
+      "text": "People report high processor use.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/221091"
+    }
+  ]
+}

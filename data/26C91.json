@@ -1805,7 +1805,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.accessoryd",
         "com.apple.USBCEntitlement" : true,
-        "com.apple.application-identifier" : "com.apple.accessoryd",
         "com.apple.developer.hardened-process" : true,
         "com.apple.driver.AppleAuthCP.user-access" : true,
         "com.apple.hid.manager.user-access-device" : true,
@@ -2919,7 +2918,6 @@
         "com.apple.accounts.idms.fullaccess" : true,
         "com.apple.application-identifier" : "com.apple.iad-cloudkit",
         "com.apple.authkit.client.internal" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
@@ -4868,7 +4866,6 @@
         "com.apple.accounts.idms.fullaccess" : true,
         "com.apple.appleaccount.transparency.metadata" : true,
         "com.apple.appletv.pbs.user-presentation-service-access" : true,
-        "com.apple.application-identifier" : "com.apple.akd",
         "com.apple.apsd.ios-device-push-token" : true,
         "com.apple.asd.allow" : true,
         "com.apple.asd.client" : "4256789012",
@@ -5317,7 +5314,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriTimeInternal",
-        "com.apple.application-identifier" : "com.apple.siri.SiriTimeInternal",
         "com.apple.coreduetd.allow" : true,
         "com.apple.private.mobileinstall.allowedSPI" : [
           "WaitForSystemAppMigrationToComplete"
@@ -7177,7 +7173,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.amsondevicestoraged",
         "aps-connection-initiate" : true,
-        "com.apple.application-identifier" : "com.apple.amsondevicestoraged",
         "com.apple.authkit.client.internal" : true,
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.applemediaservices.ondevicestorage"
@@ -7570,7 +7565,6 @@
             }
           }
         },
-        "com.apple.application-identifier" : "com.apple.analyticsd",
         "com.apple.coreduetd.allow" : true,
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.iokit.CoreAnalytics.user" : true,
@@ -8482,7 +8476,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.AppIntents.diagnosticextension",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.AppIntents.diagnosticextension",
         "com.apple.linkd.registry" : true,
         "com.apple.private.logging.diagnostic" : true,
         "com.apple.security.app-sandbox" : true,
@@ -8561,7 +8554,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.testmanagerd.appintentsservices",
         "com.apple.appintents.assistantaccess" : true,
-        "com.apple.application-identifier" : "com.apple.testmanagerd.appintentsservices",
         "com.apple.appprotectiond.guard.access" : true,
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.frontboard.launchapplications" : true,
@@ -8641,7 +8633,6 @@
         "com.apple.appletv.pbs.app-info-service-access" : true,
         "com.apple.appletv.pbs.person-monitor-service-access" : true,
         "com.apple.appletv.pbs.person-monitor-service-access.write" : true,
-        "com.apple.application-identifier" : "com.apple.siri.SiriAppLaunchIntents.AppLaunchIntentExtension",
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.private.coreservices.canmaplsdatabase" : true,
@@ -9964,7 +9955,6 @@
         "com.apple.appleidsetup.agemigration.client" : true,
         "com.apple.appleidsetup.repair.client" : true,
         "com.apple.appletv.pbs.user-presentation-service-access" : true,
-        "com.apple.application-identifier" : "com.apple.appleidsetupd",
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.client.owner" : true,
         "com.apple.authkit.client.private" : true,
@@ -10679,7 +10669,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.AppleSpell",
         "com.apple.MobileAsset.LinguisticData" : true,
-        "com.apple.application-identifier" : "com.apple.AppleSpell",
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
         "com.apple.keyboardservices.textreplacement.allow" : true,
@@ -11275,7 +11264,6 @@
         "com.apple.DiagnosticExtensions.extension" : true,
         "com.apple.MobileAsset.DuetExpertCenterAsset" : true,
         "com.apple.ModeEntityScorer" : true,
-        "com.apple.application-identifier" : "com.apple.proactive.APWDiagnosticExtension",
         "com.apple.coreduetd.allow" : true,
         "com.apple.duet.appPrediction.inspection" : true,
         "com.apple.duet.expertcenter.consumer" : true,
@@ -11949,7 +11937,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.appstorecomponentsd",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.appstorecomponentsd",
         "com.apple.authkit.client.internal" : true,
         "com.apple.itunesstored.private" : true,
         "com.apple.payment.all-access" : true,
@@ -12608,7 +12595,6 @@
       ],
       "kind" : "launchd",
       "manPage" : {
-        "line" : "This line parsed for whatis database",
         "section" : "8"
       },
       "name" : "arkitd",
@@ -12631,8 +12617,6 @@
       "entitlements" : {
         "application-identifier" : "ZL6BUSYGB3.com.apple.news.articlenotificationextension",
         "aps-environment" : "development",
-        "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.news.articlenotificationextension",
-        "com.apple.developer.aps-environment" : "development",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.news.public",
@@ -12691,7 +12675,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.AppStoreDaemon.ASDAskPermissionExtension",
-        "com.apple.application-identifier" : "com.apple.AppStoreDaemon.ASDAskPermissionExtension",
         "com.apple.appstored.private" : true,
         "com.apple.private.applemediaservices" : true,
         "com.apple.private.appstored" : [
@@ -12871,7 +12854,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.CommerceKit.AskPermissionExtension",
-        "com.apple.application-identifier" : "com.apple.CommerceKit.AskPermissionExtension",
         "com.apple.security.app-sandbox" : true,
         "com.apple.security.system-container" : true
       },
@@ -14165,7 +14147,6 @@
         "allow-softwareupdated" : true,
         "application-identifier" : "com.apple.siri.metrics.AssetMetrics",
         "com.apple.MobileAsset.MobileSoftwareUpdate.UpdateBrain" : true,
-        "com.apple.application-identifier" : "com.apple.siri.metrics.AssetMetrics",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.metrics.AssetMetrics",
@@ -14512,7 +14493,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.assistant_cdmd",
-        "com.apple.application-identifier" : "com.apple.assistant_cdmd",
         "com.apple.assistant.settings" : true,
         "com.apple.frontboardservices.display-layout-monitor" : true,
         "com.apple.generativeexperiences.availabilityService" : true,
@@ -16506,7 +16486,6 @@
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.developer.accessory-transport-extension" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.healthkit" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
@@ -16999,7 +16978,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.AudioAppIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.siri.AudioAppIntentsExtension",
         "com.apple.private.appintents-attribution-override" : true,
         "com.apple.security.app-sandbox" : true
       },
@@ -18625,7 +18603,6 @@
         "aps-connection-initiate" : true,
         "aps-environment" : "serverPreferred",
         "com.apple.application-identifier" : "com.apple.avatarsd",
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.Avatars",
@@ -19017,7 +18994,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PFLMLHostPlugins.AVCPlugin",
         "com.apple.CallHistory.sync.allow" : true,
-        "com.apple.application-identifier" : "com.apple.priml.PFLMLHostPlugins.AVCPlugin",
         "com.apple.appprotectiond.read" : true,
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.developer.icloud-container-environment" : "production",
@@ -20379,7 +20355,6 @@
         "application-identifier" : "com.apple.betaenrollmentagent",
         "com.apple.MobileAsset.SoftwareUpdate" : true,
         "com.apple.accounts.appleidauthentication.defaultaccess" : true,
-        "com.apple.application-identifier" : "com.apple.betaenrollmentagent",
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
@@ -20449,7 +20424,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.betaenrollmentd",
         "com.apple.MobileAsset.SoftwareUpdate" : true,
-        "com.apple.application-identifier" : "com.apple.betaenrollmentd",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.private.allow-nsurlsession-proxy" : true,
         "com.apple.private.assets.change-daemon-config" : true,
@@ -22266,7 +22240,6 @@
         "application-identifier" : "com.apple.DiagnosticExtensions.BluetoothHeadset",
         "com.apple.BTLELoggingManager.xpc" : true,
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.DiagnosticExtensions.BluetoothHeadset",
         "com.apple.bluetooth.airpodslogging" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.security.app-sandbox" : true,
@@ -22526,7 +22499,6 @@
         "com.apple.application-identifier" : "com.apple.bluetoothuserd",
         "com.apple.authkit.client.private" : true,
         "com.apple.bluetooth.system" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
@@ -22668,6 +22640,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "Handles user context Bluetooth features",
+        "section" : "8"
+      },
       "name" : "bluetoothuserd",
       "path" : "/usr/libexec/bluetoothuserd",
       "signingIdentifier" : "com.apple.bluetoothuserd",
@@ -22966,7 +22942,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ibooks.BookLibrary.BooksAskPermissionExtension",
-        "com.apple.application-identifier" : "com.apple.ibooks.BookLibrary.BooksAskPermissionExtension",
         "com.apple.ibooks.BLService.private" : true,
         "com.apple.security.app-sandbox" : true,
         "com.apple.security.system-container" : true,
@@ -23088,7 +23063,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.iBooks.BooksNotificationContentExtension",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.iBooks.BooksNotificationContentExtension",
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.icloud-container-development-container-identifiers" : [
           "iCloud.com.apple.iBooks",
@@ -23476,7 +23450,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.bridgeOSUpdateProxy",
         "bridgeOSUpdated-access-allowed" : true,
-        "com.apple.application-identifier" : "com.apple.bridgeOSUpdateProxy",
         "com.apple.diagnosticd.diagnostic" : true,
         "com.apple.nfcd.hwmanager" : true,
         "com.apple.private.necp.drop_all_bypass" : true,
@@ -24105,7 +24078,6 @@
         "application-identifier" : "com.apple.icloud.apps.messages.business.extension",
         "com.apple.accounts.appleaccount.fullaccess" : true,
         "com.apple.accounts.appleidauthentication.defaultaccess" : true,
-        "com.apple.application-identifier" : "com.apple.icloud.apps.messages.business.extension",
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
@@ -24607,7 +24579,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.CalendarAgent",
-        "com.apple.application-identifier" : "com.apple.CalendarAgent",
         "com.apple.private.tcc.allow.overridable" : [
           "kTCCServiceCalendar"
         ],
@@ -24708,7 +24679,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.calendar.CalendarIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.calendar.CalendarIntentsExtension",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.intelligenceplatform.EntityResolution" : true,
         "com.apple.intelligenceplatform.View" : true,
@@ -25079,7 +25049,6 @@
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.coreduetd.knowledge" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
@@ -25207,7 +25176,6 @@
         ],
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.TextUnderstanding.process" : true,
-        "com.apple.application-identifier" : "com.apple.callintelligenced.service",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.assistant.client" : true,
         "com.apple.assistant.dictation.prerecorded" : true,
@@ -25525,7 +25493,6 @@
         "com.apple.appletv.pbs.mediaremote" : true,
         "com.apple.appletv.pbs.user-profiles" : true,
         "com.apple.appletv.pbs.user-profiles.select" : true,
-        "com.apple.application-identifier" : "com.apple.telephonyutilities.callservicesd",
         "com.apple.assistant.dictation.prerecorded" : true,
         "com.apple.assistant.settings" : true,
         "com.apple.backboardd.launchapplications" : true,
@@ -25549,7 +25516,6 @@
           "modify-assertion"
         ],
         "com.apple.coretelephony.Calls.allow" : true,
-        "com.apple.developer.aps-environment" : "development",
         "com.apple.developer.conversation-accessibility" : true,
         "com.apple.developer.group-session" : true,
         "com.apple.developer.hardened-process" : true,
@@ -26060,7 +26026,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.calendar.CalUIRemoteUIExtension",
-        "com.apple.application-identifier" : "com.apple.calendar.CalUIRemoteUIExtension",
         "com.apple.private.attribution.implicitly-assumed-identity" : {
           "type" : "bundleID",
           "value" : "com.apple.iCal"
@@ -27216,7 +27181,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.managedclient.pds.Certificate",
         "com.apple.appattest.spi" : true,
-        "com.apple.application-identifier" : "com.apple.managedclient.pds.Certificate",
         "com.apple.keystore.access-keychain-keys" : true,
         "com.apple.keystore.sik.access" : true,
         "com.apple.mobileactivationd.bridge" : true,
@@ -27533,7 +27497,6 @@
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.SystemConfiguration.SCDynamicStore-write-access" : true,
-        "com.apple.application-identifier" : "com.apple.chronod",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.carousel.duet_background_action_service.state" : true,
@@ -28125,7 +28088,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.cksharingmanagementd",
-        "com.apple.application-identifier" : "com.apple.cksharingmanagementd",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "*"
@@ -28462,7 +28424,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.ClockAngel",
         "com.apple.QuartzCore.secure-mode" : true,
-        "com.apple.application-identifier" : "com.apple.ClockAngel",
         "com.apple.bannerkit.post" : true,
         "com.apple.developer.weatherkit" : true,
         "com.apple.frontboard.launchapplications" : true,
@@ -28875,7 +28836,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.security.cloudkeychainproxy3",
-        "com.apple.application-identifier" : "com.apple.security.cloudkeychainproxy3",
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.security.cloudkeychainproxy3",
         "com.apple.private.security.storage.SFAnalytics" : true,
         "keychain-access-groups" : [
@@ -29503,7 +29463,6 @@
         "com.apple.StatusKit.publish.types" : [
           "com.apple.focus.status"
         ],
-        "com.apple.application-identifier" : "com.apple.cmfsyncagent",
         "com.apple.containermanagerd" : true,
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.cmfsyncagent",
         "com.apple.duet.activityscheduler.allow" : true,
@@ -31797,7 +31756,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.datadetectors.AddToRecentsService",
-        "com.apple.application-identifier" : "com.apple.datadetectors.AddToRecentsService",
         "com.apple.private.corerecents" : true,
         "com.apple.security.exception.shared-preference.read-only" : [
           "com.apple.mobilesafarishared"
@@ -34010,7 +33968,6 @@
         "com.apple.application-identifier" : "com.apple.Notes.IntentsExtension",
         "com.apple.authkit.client.internal" : true,
         "com.apple.chronoservices" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.notes"
@@ -34634,7 +34591,6 @@
       "entitlements" : {
         "application-identifier" : "AAPLPHOTOS.com.apple.Photos.CPLDiagnose",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "AAPLPHOTOS.com.apple.Photos.CPLDiagnose",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.private.MobileGestalt.AllowedProtectedKeys" : [
           "UniqueDeviceID"
@@ -35429,7 +35385,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ReminderKitUI.ReminderCreationViewService",
-        "com.apple.application-identifier" : "com.apple.ReminderKitUI.ReminderCreationViewService",
         "com.apple.private.remindd" : {
           "keepAlive" : true,
           "userInteractive" : true
@@ -38571,7 +38526,6 @@
           "com.apple.AutoWake.xml",
           "com.apple.radios.plist"
         ],
-        "com.apple.application-identifier" : "com.apple.coretelephony",
         "com.apple.backboardd.launchapplications" : true,
         "com.apple.callkit" : [
           "private-provider-api",
@@ -38579,7 +38533,6 @@
         ],
         "com.apple.coreaudio.allow-amr-decode" : true,
         "com.apple.coreaudio.allow-amr-encode" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-development-container-identifiers" : [
           "com.apple.CommCenter.prototype"
@@ -38917,7 +38870,6 @@
         "com.apple.PairingManager.Write" : true,
         "com.apple.appletv.pbs.user-presentation-service-access" : true,
         "com.apple.appletv.pbs.user-profiles" : true,
-        "com.apple.application-identifier" : "com.apple.companiond",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.authentication-services-core.allow-authentication-request-proxying" : true,
         "com.apple.authkit.authorization-bundle-identifier-proxy" : true,
@@ -39602,7 +39554,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.contacts.ContactsAppIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.contacts.ContactsAppIntentsExtension",
         "com.apple.private.appintents-attribution-override" : true,
         "com.apple.private.appintents-bundle-absolute-paths" : [
           "/System/Library/PrivateFrameworks/ContactsUICore.framework"
@@ -39924,7 +39875,6 @@
         "com.apple.QuartzCore.global-capture" : true,
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.UIKit.vends-view-services" : true,
-        "com.apple.application-identifier" : "com.apple.ContactsUI.ContactsViewService",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
@@ -40154,7 +40104,6 @@
         "com.apple.QuartzCore.global-capture" : true,
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.UIKit.vends-view-services" : true,
-        "com.apple.application-identifier" : "com.apple.ContactsUI.ContactViewViewService",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
@@ -41071,7 +41020,6 @@
         "com.apple.RemoteDisplay.Dedicated" : true,
         "com.apple.RemoteDisplay.SessionState" : true,
         "com.apple.appletv.pbs.bulletin-service-access" : true,
-        "com.apple.application-identifier" : "com.apple.ContinuityCaptureAgent",
         "com.apple.continuitycaptureagent.xpc" : true,
         "com.apple.developer.networking.multicast" : true,
         "com.apple.mediacontinuitykit.coex" : true,
@@ -42533,7 +42481,6 @@
         "com.apple.companionappd.connect.allow" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.healthkit" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
@@ -42953,7 +42900,6 @@
         "com.apple.developer.applesignin" : [
           ""
         ],
-        "com.apple.developer.aps-environment" : "development",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.appleneuralengine",
           "com.apple.coreml.modelkeystore",
@@ -43642,7 +43588,6 @@
         "com.apple.AudioAccessorySystemStateService" : true,
         "com.apple.airplay.carplayavvc" : true,
         "com.apple.aned.private.ANEAccess.allow" : true,
-        "com.apple.application-identifier" : "com.apple.corespeechd",
         "com.apple.assistant.analytics" : true,
         "com.apple.assistant.client" : true,
         "com.apple.assistant.dictation" : true,
@@ -44478,7 +44423,6 @@
         "com.apple.accounts.idms.fullaccess" : true,
         "com.apple.airplay.carplayavvc" : true,
         "com.apple.aned.private.ANEAccess.allow" : true,
-        "com.apple.application-identifier" : "",
         "com.apple.assistant.analytics" : true,
         "com.apple.assistant.client" : true,
         "com.apple.assistant.dictation" : true,
@@ -46095,7 +46039,6 @@
       "entitlements" : {
         "_CFBundleUseAppleLocalizations" : true,
         "application-identifier" : "com.apple.CloudSharingUI.CreateiCloudLinkExtension",
-        "com.apple.application-identifier" : "com.apple.CloudSharingUI.CreateiCloudLinkExtension",
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
         "com.apple.developer.auto-elect-plugin" : true,
@@ -46514,7 +46457,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.CloudSubscriptionFeatures.CSFFollowUpExtension",
-        "com.apple.application-identifier" : "com.apple.CloudSubscriptionFeatures.CSFFollowUpExtension",
         "com.apple.private.attribution.implicitly-assumed-identity" : {
           "type" : "path",
           "value" : "/System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/PlugIns/CSFFollowUpExtension.appex/Contents/MacOS/CSFFollowUpExtension"
@@ -47475,7 +47417,6 @@
         "com.apple.PerfPowerServices.data-read" : true,
         "com.apple.PerfPowerServices.data-read-xpc" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.dasd",
         "com.apple.batteryintelligenced.thermalprediction-read" : true,
         "com.apple.bulletinboard.dataprovider" : true,
         "com.apple.companionappd.connect.allow" : true,
@@ -47940,7 +47881,6 @@
           "com.apple.AutoWake.xml"
         ],
         "com.apple.account.publishedcalendar.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.dataaccess.dataaccessd",
         "com.apple.authkit.client.private" : true,
         "com.apple.chronoservices" : true,
         "com.apple.coreduetd.allow" : true,
@@ -48107,7 +48047,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.DataDetectorsActionService",
-        "com.apple.application-identifier" : "com.apple.DataDetectorsActionService",
         "com.apple.private.tcc.allow" : [
           "kTCCServiceCalendar",
           "kTCCServiceReminders",
@@ -48146,7 +48085,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.DataDetectorsLocalSources",
-        "com.apple.application-identifier" : "com.apple.DataDetectorsLocalSources",
         "com.apple.datadetectors.source-write.user" : true,
         "com.apple.private.tcc.allow" : [
           "kTCCServiceAddressBook",
@@ -48212,7 +48150,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.DataDetectorsRemoteScanner",
-        "com.apple.application-identifier" : "com.apple.DataDetectorsRemoteScanner",
         "com.apple.security.app-sandbox" : true,
         "com.apple.security.exception.shared-preference.read-only" : [
           "com.apple.CloudSubscriptionFeatures.datadetectors"
@@ -48315,7 +48252,6 @@
         "com.apple.FaceTime.NoPrompt" : true,
         "com.apple.TextUnderstanding.process" : true,
         "com.apple.accounts" : true,
-        "com.apple.application-identifier" : "com.apple.DataDetectorsViewService",
         "com.apple.calaccessd" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
@@ -48906,6 +48842,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "The APFS purge daemon",
+        "section" : "8"
+      },
       "name" : "deleted_helper",
       "path" : "/System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper",
       "signingIdentifier" : "com.apple.deleted_helper",
@@ -49557,7 +49497,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.devicecheckd",
         "com.apple.appattest.spi" : true,
-        "com.apple.application-identifier" : "com.apple.devicecheckd",
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.keystore.sik.access" : true,
         "com.apple.mkb.usersession.info" : true,
@@ -49681,7 +49620,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.DeviceConfigurationAgent",
-        "com.apple.application-identifier" : "com.apple.DeviceConfigurationAgent",
         "com.apple.private.device-configuration.consumer.private" : true,
         "com.apple.private.device-configuration.user.private" : true,
         "com.apple.private.security.protected-system-container" : true
@@ -49751,7 +49689,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.deviceconfigurationd",
-        "com.apple.application-identifier" : "com.apple.deviceconfigurationd",
         "com.apple.private.container.access" : {
           "protectedSystem" : {
             "com.apple.DeviceConfigurationAgent" : {
@@ -49861,7 +49798,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.metrics.DevicePropertiesExtension",
-        "com.apple.application-identifier" : "com.apple.siri.metrics.DevicePropertiesExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.metrics.DevicePropertiesExtension",
@@ -51954,7 +51890,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.DiagnosticExtensions.DMCDiagnostics",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.DiagnosticExtensions.DMCDiagnostics",
         "com.apple.devicemanagementclient.managedappsd.internal" : true,
         "com.apple.private.remotemanagement" : true,
         "com.apple.private.remotemanagement.observer" : true,
@@ -52849,7 +52784,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.dprivacyd",
         "com.apple.DPSubmissionService.allow" : true,
-        "com.apple.application-identifier" : "com.apple.dprivacyd",
         "com.apple.authkit.client.internal" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-services" : [
@@ -53015,7 +52949,6 @@
       "entitlements" : {
         "aps-environment" : "development",
         "com.apple.application-identifier" : "com.apple.DPSubmissionService",
-        "com.apple.developer.aps-environment" : "development",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -55101,7 +55034,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.EnergyKitService",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.EnergyKitService",
         "com.apple.developer.homekit" : true,
         "com.apple.energykit.store" : true,
         "com.apple.homekit.private-spi-access" : true,
@@ -55244,7 +55176,6 @@
         "application-identifier" : "com.apple.enhancedloggingd",
         "com.apple.EnhancedLoggingState.client" : true,
         "com.apple.appletv.pbs.bulletin-service-access" : true,
-        "com.apple.application-identifier" : "com.apple.enhancedloggingd",
         "com.apple.authkit.client.internal" : true,
         "com.apple.developer.homekit" : true,
         "com.apple.developer.homekit.background-mode" : true,
@@ -55703,7 +55634,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.calendar.EventKitUIRemoteUIExtension",
         "com.apple.CoreRoutine.LocationOfInterest" : true,
-        "com.apple.application-identifier" : "com.apple.calendar.EventKitUIRemoteUIExtension",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.communicationtrustd" : [
           "read"
@@ -55947,7 +55877,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.managedclient.pds.Exchange",
         "com.apple.accounts.inactive.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.managedclient.pds.Exchange",
         "com.apple.keystore.access-keychain-keys" : true,
         "com.apple.keystore.sik.access" : true,
         "com.apple.private.accounts.allaccounts" : true,
@@ -56980,7 +56909,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.family.FAFollowupExtension",
-        "com.apple.application-identifier" : "com.apple.family.FAFollowupExtension",
         "com.apple.authkit.client.internal" : true,
         "com.apple.family.ageRange" : true,
         "com.apple.itunesstored.private" : true,
@@ -57094,7 +57022,6 @@
       "entitlements" : {
         "AvpFairPlayUserClient.access" : true,
         "application-identifier" : "com.apple.fairplaydeviceidentityd",
-        "com.apple.application-identifier" : "com.apple.fairplaydeviceidentityd",
         "com.apple.keystore.access-keychain-keys" : true,
         "com.apple.keystore.fairplay" : true,
         "com.apple.keystore.sik.access" : true,
@@ -57320,9 +57247,7 @@
         "application-identifier" : "4WXS7A4F54.com.apple.FamilyControlsAgent",
         "aps-connection-initiate" : true,
         "aps-environment" : "serverPreferred",
-        "com.apple.application-identifier" : "4WXS7A4F54.com.apple.FamilyControlsAgent",
         "com.apple.coreduetd.allow" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-extended-share-access" : [
@@ -57731,7 +57656,6 @@
         "com.apple.appleaccount.beneficiary" : true,
         "com.apple.appleaccount.custodian" : true,
         "com.apple.appleaccount.identity.read" : true,
-        "com.apple.application-identifier" : "com.apple.Family-Settings.extension",
         "com.apple.authentication-services.credential-sharing-groups" : true,
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.writer.internal" : true,
@@ -57907,7 +57831,6 @@
         "application-identifier" : "com.apple.appleseed.fbahelperd",
         "com.apple.MobileAsset.SoftwareUpdate" : true,
         "com.apple.accounts.appleidauthentication.defaultaccess" : true,
-        "com.apple.application-identifier" : "com.apple.appleseed.fbahelperd",
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
@@ -58016,7 +57939,6 @@
         ],
         "com.apple.TapToRadarKit.service-access" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.FeatureAccessAgent",
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.icloud-services" : [
@@ -58136,6 +58058,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "iCloud Subscription Status Management",
+        "section" : "8"
+      },
       "name" : "FeatureAccessAgent",
       "path" : "/System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework/FeatureAccessAgent",
       "signingIdentifier" : "com.apple.FeatureAccessAgent",
@@ -58183,7 +58109,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PFLMLHostPlugins.FedAutoEvalPlugin",
-        "com.apple.application-identifier" : "com.apple.priml.PFLMLHostPlugins.FedAutoEvalPlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -60996,7 +60921,6 @@
         "com.apple.authkit.client.internal" : true,
         "com.apple.businessservicesd.businessmetadata" : true,
         "com.apple.cards.all-access" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.icloud-container-development-container-identifiers" : [
           "com.apple.pay.finance.development"
         ],
@@ -61231,7 +61155,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.financekit.image-processing",
-        "com.apple.application-identifier" : "com.apple.financekit.image-processing",
         "com.apple.developer.usersafety.client" : "analysis",
         "com.apple.modelcatalog.full-access" : true,
         "com.apple.modelmanager.inference" : true,
@@ -61714,11 +61637,9 @@
         "aps-environment" : "serverPreferred",
         "com.apple.TVRemoteCore" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.icloud.findmydeviced",
         "com.apple.authkit.client.private" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.chronoservices" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -61848,7 +61769,6 @@
       "entitlements" : {
         "adi-client" : "661321174",
         "application-identifier" : "com.apple.icloud.findmydeviced",
-        "com.apple.application-identifier" : "com.apple.icloud.findmydeviced",
         "com.apple.authkit.client.private" : true,
         "com.apple.developer.icloud-services" : [
           "CloudKit"
@@ -62063,7 +61983,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "identity"
         ],
-        "com.apple.application-identifier" : "com.apple.icloud.FindMyDevice.FindMyDeviceIdentityXPCService",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.keystore.access-keychain-keys" : true,
         "com.apple.keystore.sik.access" : true,
@@ -62104,7 +62023,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.icloud.FindMyDevice.FindMyDeviceSharedConfigurationXPCService",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.icloud.FindMyDevice.FindMyDeviceSharedConfigurationXPCService",
         "com.apple.authkit.client.private" : true,
         "com.apple.icloud.searchparty.beaconManager.repairdeviceaccess" : true,
         "com.apple.icloud.searchpartyd.beaconmanager" : true,
@@ -63723,7 +63641,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.fpassetmanagerd",
-        "com.apple.application-identifier" : "com.apple.fpassetmanagerd",
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.rootless.storage.fpsd" : true,
         "com.apple.security.network.client" : true
@@ -63967,7 +63884,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.pfl.frauddefensepfl",
-        "com.apple.application-identifier" : "com.apple.priml.pfl.frauddefensepfl",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -65000,7 +64916,6 @@
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.people" : true,
         "com.apple.datadetectors.source-write.user" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-database-environment" : "development",
@@ -65188,7 +65103,6 @@
         "com.apple.FaceTime.NoPrompt" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
         "com.apple.accounts.idms.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.GameOverlayUI",
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.bannerkit.post" : true,
@@ -65444,7 +65358,6 @@
         "com.apple.UIKit.vends-view-services" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
         "com.apple.accounts.facebook.defaultaccess" : true,
-        "com.apple.application-identifier" : "com.apple.GameOverlayViewService",
         "com.apple.authkit.client.internal" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.bannerkit.post" : true,
@@ -67550,7 +67463,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.GMSSELFIngestor",
-        "com.apple.application-identifier" : "com.apple.siri.GMSSELFIngestor",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "GMSLogging.StreamMapper" : {
             "Streams" : [
@@ -69428,7 +69340,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.helpd",
-        "com.apple.application-identifier" : "com.apple.helpd",
         "com.apple.corespotlight.privateindex.unsandboxed" : true,
         "com.apple.private.apd.can-use-auth-agent" : true,
         "com.apple.private.corespotlight.internal" : true,
@@ -69518,7 +69429,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.helpviewer.QuicklookExtension",
-        "com.apple.application-identifier" : "com.apple.helpviewer.QuicklookExtension",
         "com.apple.developer.hardened-process" : true,
         "com.apple.security.app-sandbox" : true,
         "com.apple.security.application-groups" : [
@@ -69872,7 +69782,6 @@
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.coremedia.endpointremotecontrolsession.xpc" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.homekit.background-mode" : true,
@@ -70238,7 +70147,6 @@
         "com.apple.application-identifier" : "com.apple.homeenergyd",
         "com.apple.chrono.invalidate-timelines" : true,
         "com.apple.chronoservices" : true,
-        "com.apple.developer.aps-environment" : "Production",
         "com.apple.developer.homekit" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
@@ -70653,7 +70561,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.Home.HomeFeedbackDiagnosticExtension",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.Home.HomeFeedbackDiagnosticExtension",
         "com.apple.security.application-groups" : [
           "com.apple.Home.group"
         ],
@@ -73391,7 +73298,6 @@
         "adi-client" : "690470489",
         "application-identifier" : "com.apple.iCloudQuota.ICQFollowup",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.iCloudQuota.ICQFollowup",
         "com.apple.asd.client" : "9824938448",
         "com.apple.authkit.client.internal" : true,
         "com.apple.coreidvd.spi" : true,
@@ -73874,7 +73780,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "spi"
         ],
-        "com.apple.application-identifier" : "com.apple.ids.idsremoteurlconnectionagent",
         "com.apple.private.dark-wake-network-reachability" : true,
         "com.apple.private.ids.messaging" : [
           "com.apple.private.alloy.idsremoteurlconnection"
@@ -73986,7 +73891,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.lighthouse.IFTelemetrySELFIngestor",
-        "com.apple.application-identifier" : "com.apple.lighthouse.IFTelemetrySELFIngestor",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "IFTelemetry" : {
             "Streams" : [
@@ -74028,7 +73932,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.lighthouse.IFTranscriptSELFIngestor",
-        "com.apple.application-identifier" : "com.apple.lighthouse.IFTranscriptSELFIngestor",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "LighthouseDataProcessor" : {
             "Streams" : [
@@ -74559,7 +74462,6 @@
           "UNDaemonShouldReceiveBackgroundResponses" : true
         },
         "application-identifier" : "com.apple.imageplaygroundd",
-        "com.apple.application-identifier" : "com.apple.imageplaygroundd",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.generativeexperiences.availabilityService" : true,
@@ -74797,7 +74699,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "spi"
         ],
-        "com.apple.application-identifier" : "com.apple.imautomatichistorydeletionagent",
         "com.apple.private.attribution.implicitly-assumed-identity" : {
           "type" : "bundleID",
           "value" : "com.apple.MobileSMS"
@@ -74912,7 +74813,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "spi"
         ],
-        "com.apple.application-identifier" : "com.apple.IMDowngradeAgent",
         "com.apple.private.aps-connection-initiate" : true,
         "com.apple.private.imcore.imdpersistence.database-access" : true,
         "com.apple.private.imcore.imremoteurlconnection" : true,
@@ -75136,7 +75036,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "spi"
         ],
-        "com.apple.application-identifier" : "com.apple.imtranscoderagent",
         "com.apple.coreaudio.allow-amr-decode" : true,
         "com.apple.coreaudio.allow-amr-encode" : true,
         "com.apple.developer.hardened-process" : true,
@@ -75186,7 +75085,6 @@
         "com.apple.CommCenter.fine-grained" : [
           "spi"
         ],
-        "com.apple.application-identifier" : "com.apple.imtranscoderagent",
         "com.apple.coreaudio.allow-amr-decode" : true,
         "com.apple.coreaudio.allow-amr-encode" : true,
         "com.apple.developer.hardened-process" : true,
@@ -75474,7 +75372,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.inboxupdaterd",
-        "com.apple.application-identifier" : "com.apple.inboxupdaterd",
         "com.apple.bluetooth.softwareupdate" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
@@ -75605,7 +75502,6 @@
         "com.apple.aned.private.allow" : true,
         "com.apple.aned.private.processModelShare.allow" : true,
         "com.apple.appattest.spi" : true,
-        "com.apple.application-identifier" : "com.apple.modelmanager.inferenceproviderservice",
         "com.apple.developer.ane.increased-model-size-limit" : true,
         "com.apple.devicecheck.extension-client" : true,
         "com.apple.generativeexperiences.availabilityService" : true,
@@ -75989,7 +75885,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.installcoordinationd",
-        "com.apple.application-identifier" : "com.apple.installcoordinationd",
         "com.apple.multitasking.termination" : true,
         "com.apple.private.CacheDelete" : [
           "CLIENT_ENTITLEMENT",
@@ -77799,7 +77694,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.intelligenceplatform.IntelligencePlatform.IntelligencePlatformDataActionsAppIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.intelligenceplatform.IntelligencePlatform.IntelligencePlatformDataActionsAppIntentsExtension",
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
@@ -79553,7 +79447,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.jetpackassetd",
         "com.apple.TapToRadarKit.service-access" : true,
-        "com.apple.application-identifier" : "com.apple.jetpackassetd",
         "com.apple.developer.aps-environment" : "development",
         "com.apple.private.applemediaservices" : true,
         "com.apple.private.aps-connection-initiate" : true,
@@ -79689,7 +79582,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.journal.widgets",
-        "com.apple.application-identifier" : "com.apple.journal.widgets",
         "com.apple.private.appintents-attribution-override" : true,
         "com.apple.private.appintents.attribution.bundle-identifier" : "com.apple.Preferences",
         "com.apple.private.attribution.implicitly-assumed-identity" : {
@@ -79734,7 +79626,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.journal.widgets.secure",
-        "com.apple.application-identifier" : "com.apple.journal.widgets.secure",
         "com.apple.developer.default-data-protection" : "NSFileProtectionCompleteUnlessOpen",
         "com.apple.private.security.restricted-application-groups" : [
           "group.com.apple.Journal",
@@ -80924,7 +80815,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.security.KeychainStasher",
-        "com.apple.application-identifier" : "com.apple.security.KeychainStasher",
         "com.apple.private.keychain.sysbound" : true,
         "com.apple.private.security.storage.SFAnalytics" : true
       },
@@ -81024,7 +80914,6 @@
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.coreduetd.people" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
@@ -81654,7 +81543,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.languageassetd",
-        "com.apple.application-identifier" : "com.apple.languageassetd",
         "com.apple.private.assets.accessible-asset-types" : [
           "com.apple.MobileAsset.DictionaryServices.dictionary3macOS",
           "com.apple.MobileAsset.DictionaryServices.dictionaryOSX",
@@ -82611,7 +82499,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.liveactivitiesd",
         "aps-connection-initiate" : true,
-        "com.apple.application-identifier" : "com.apple.liveactivitiesd",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.avfoundation.allow-system-wide-context" : true,
         "com.apple.carousel.nonmatchingsessions" : true,
@@ -83410,7 +83297,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "lockdownmoded",
-        "com.apple.application-identifier" : "lockdownmoded",
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.LockdownMode",
         "com.apple.frontboard.shutdown" : true,
         "com.apple.managedconfiguration.feature-setting.allowLockdownMode" : true,
@@ -84643,7 +84529,6 @@
         },
         "application-identifier" : "com.apple.lskdd",
         "com.apple.MobileAsset.KextDenyList" : true,
-        "com.apple.application-identifier" : "com.apple.lskdd",
         "com.apple.fp.receipt" : true,
         "com.apple.keystore.fairplay" : true,
         "com.apple.keystore.sik.access" : true,
@@ -84851,7 +84736,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.unilog.search.MacMailSearchLogProcessor",
-        "com.apple.application-identifier" : "com.apple.unilog.search.MacMailSearchLogProcessor",
         "com.apple.private.intelligenceplatform.client-identifier" : "com.apple.unilog.search.MacMailSearchLogProcessor",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "MacMailSearchLogProcessor" : {
@@ -85058,7 +84942,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.mail",
         "com.apple.accounts.inactive.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.mail",
         "com.apple.authkit.client.internal" : true,
         "com.apple.coreduetd.context" : true,
         "com.apple.developer.hardened-process" : true,
@@ -85476,7 +85359,6 @@
       "entitlements" : {
         "adi-client" : "409835401",
         "application-identifier" : "com.apple.backgroundassets.managed.helper.service",
-        "com.apple.application-identifier" : "com.apple.backgroundassets.managed.helper.service",
         "com.apple.appstored.private" : true,
         "com.apple.keystore.device" : true,
         "com.apple.private.MobileContainerManager.lookup" : {
@@ -85599,7 +85481,6 @@
       "entitlements" : {
         "adi-client" : "409835401",
         "application-identifier" : "com.apple.managedappdistributionagent",
-        "com.apple.application-identifier" : "com.apple.managedappdistributionagent",
         "com.apple.authkit.authorization-bundle-identifier-proxy" : true,
         "com.apple.authkit.client.internal" : true,
         "com.apple.backgroundassets.appstore" : true,
@@ -85769,7 +85650,6 @@
       "entitlements" : {
         "adi-client" : "409835401",
         "application-identifier" : "com.apple.managedappdistributiond",
-        "com.apple.application-identifier" : "com.apple.managedappdistributiond",
         "com.apple.devicemanagementclient.managedappsd.appconfig" : true,
         "com.apple.keystore.absinthe" : true,
         "com.apple.keystore.sik.access" : true,
@@ -85878,7 +85758,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.devicemanagementclient.managedappsd",
-        "com.apple.application-identifier" : "com.apple.devicemanagementclient.managedappsd",
         "com.apple.private.device-configuration.effective-configuration-ids.read" : [
           "com.apple.ManagedApps"
         ],
@@ -86553,7 +86432,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ManagedSettingsAgent",
-        "com.apple.application-identifier" : "com.apple.ManagedSettingsAgent",
         "com.apple.private.device-configuration.effective-configuration-ids.read" : [
           "com.apple.WebContentRestrictions",
           "com.apple.Accessibility"
@@ -87087,7 +86965,6 @@
         "application-identifier" : "com.apple.Maps.daemon",
         "aps-connection-initiate" : true,
         "com.apple.CoreRoutine.VehicleLocation" : true,
-        "com.apple.application-identifier" : "com.apple.Maps.daemon",
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.Maps",
         "com.apple.geoservices.manifestrequesttoken" : true,
@@ -90026,7 +89903,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.MediaMLPluginApp.MediaMLExtension",
-        "com.apple.application-identifier" : "com.apple.MediaMLPluginApp.MediaMLExtension",
         "com.apple.coreduetd.allow" : true,
         "com.apple.intents.extension.discovery" : true,
         "com.apple.private.rtcreportingd" : true,
@@ -90069,7 +89945,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.mediamlxpc",
-        "com.apple.application-identifier" : "com.apple.mediamlxpc",
         "com.apple.coreduetd.allow" : true,
         "com.apple.intents.extension.discovery" : true,
         "com.apple.private.rtcreportingd" : true,
@@ -90183,7 +90058,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.mediaremoteagent",
-        "com.apple.application-identifier" : "com.apple.mediaremoteagent",
         "com.apple.mediacontrol.client" : true,
         "com.apple.private.activitykit.ephemeralActivityRequester" : true,
         "com.apple.private.activitykit.unboundedActivityRequester" : true,
@@ -90327,7 +90201,6 @@
         "com.apple.appletv.pbs.allow-wake" : true,
         "com.apple.appletv.pbs.mediaremote" : true,
         "com.apple.appletv.pbs.volume-control" : true,
-        "com.apple.application-identifier" : "com.apple.mediaremoted",
         "com.apple.appprotectiond.guard.access" : true,
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.avfoundation.allow-system-wide-context" : true,
@@ -90738,7 +90611,6 @@
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.MediaRemoteUI",
         "com.apple.avfoundation.allow-identifying-output-device-details" : true,
         "com.apple.avfoundation.allow-system-wide-context" : true,
         "com.apple.avfoundation.allows-set-output-device" : true,
@@ -91410,7 +91282,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.poirot.MessagesAnalyticsWorker",
-        "com.apple.application-identifier" : "com.apple.poirot.MessagesAnalyticsWorker",
         "com.apple.private.biome.read-only" : [
           "Messages.Search.Event"
         ],
@@ -92049,7 +91920,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.migrationhelper",
-        "com.apple.application-identifier" : "com.apple.migrationhelper",
         "com.apple.private.accounts.allaccounts" : true,
         "com.apple.private.admin.writeconfig" : true,
         "com.apple.private.amfi.version-restriction" : 2,
@@ -92579,7 +92449,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.mlruntimed",
-        "com.apple.application-identifier" : "com.apple.mlruntimed",
         "com.apple.coreduetd.allow" : true,
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.photos.bourgeoisie" : true,
@@ -93559,13 +93428,11 @@
         "application-identifier" : "com.apple.mobiletimerd",
         "aps-connection-initiate" : true,
         "aps-environment" : "production",
-        "com.apple.application-identifier" : "com.apple.mobiletimerd",
         "com.apple.appprotectiond.read.access" : true,
         "com.apple.chrono.invalidate-timelines" : true,
         "com.apple.chronoservices" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "Development",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.mobiletimer.test",
@@ -94329,7 +94196,6 @@
         "application-identifier" : "com.apple.thimble.thtool",
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.aned.private.allow" : true,
-        "com.apple.application-identifier" : "com.apple.thimble.thtool",
         "com.apple.developer.ane.increased-model-size-limit" : true,
         "com.apple.modelcatalog.full-access" : true,
         "com.apple.modelmanager.inferenceprovidermanager" : true,
@@ -95108,7 +94974,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.MTLAssetUpgraderD",
-        "com.apple.application-identifier" : "com.apple.MTLAssetUpgraderD",
         "com.apple.private.MobileContainerManager.lookup" : {
           "appData" : true
         },
@@ -95360,7 +95225,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriSignals.MusicAppSelectionPFLPlugin",
-        "com.apple.application-identifier" : "com.apple.siri.SiriSignals.MusicAppSelectionPFLPlugin",
         "com.apple.private.biome.read-only" : [
           "Siri.AppSelection.Music"
         ],
@@ -96005,7 +95869,6 @@
             }
           }
         },
-        "com.apple.application-identifier" : "com.apple.nearbyd",
         "com.apple.backboardd.launchapplications" : true,
         "com.apple.backlight.allowsActivationObservation" : true,
         "com.apple.bluetooth.internal" : true,
@@ -96670,8 +96533,7 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.netbiosd",
-        "com.apple.SystemConfiguration.SCDynamicStore-write-access" : true,
-        "com.apple.application-identifier" : "com.apple.netbiosd"
+        "com.apple.SystemConfiguration.SCDynamicStore-write-access" : true
       },
       "id" : "netbiosd",
       "jobs" : [
@@ -97290,7 +97152,6 @@
         "aps-environment" : "production",
         "com.apple.accounts.appleaccount.fullaccess" : true,
         "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.news.newsd",
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.news.private.secure",
@@ -97714,7 +97575,6 @@
         "aps-environment" : "development",
         "com.apple.accounts.appleaccount.fullaccess" : true,
         "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.news.widgetintents",
-        "com.apple.developer.aps-environment" : "development",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.news.public",
@@ -97834,7 +97694,6 @@
         "com.apple.SystemConfiguration.SCDynamicStore-write-access" : true,
         "com.apple.appletv.pbs.mediaremote" : true,
         "com.apple.appletv.pbs.user-presentation-service-access" : true,
-        "com.apple.application-identifier" : "com.apple.nexusd",
         "com.apple.bluetooth.system" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.driverkit.userclient-access" : [
@@ -98730,7 +98589,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.mobile.NRDUpdated",
-        "com.apple.application-identifier" : "com.apple.mobile.NRDUpdated",
         "com.apple.private.CacheDelete" : [
           "PURGE_ENTITLEMENT",
           "CLIENT_ENTITLEMENT",
@@ -99250,7 +99108,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PFLMLHostPlugins.OBCEngagePlugin",
-        "com.apple.application-identifier" : "com.apple.priml.PFLMLHostPlugins.OBCEngagePlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -99393,7 +99250,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.ODDFeatureDigestsExtension",
-        "com.apple.application-identifier" : "com.apple.siri.ODDFeatureDigestsExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.ODDFeatureDigestsExtension",
@@ -99477,7 +99333,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.ODDIExperimentationExtension",
-        "com.apple.application-identifier" : "com.apple.siri.ODDIExperimentationExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.ODDIExperimentationExtension",
@@ -99557,7 +99412,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.ODDIMetricsExtension",
-        "com.apple.application-identifier" : "com.apple.siri.ODDIMetricsExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.ODDIMetricsExtension",
@@ -99769,7 +99623,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.online-auth-agent",
-        "com.apple.application-identifier" : "com.apple.online-auth-agent",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -99957,7 +99810,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "ZL6BUSYGB3.com.apple.news.openinnews",
-        "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.news.openinnews",
         "com.apple.developer.auto-elect-plugin" : true,
         "com.apple.itunesstored.private" : true,
         "com.apple.private.coreservices.canmaplsdatabase" : true,
@@ -100302,7 +100154,6 @@
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.PerfPowerServices.data-read" : true,
         "com.apple.PerfPowerServices.data-read-xpc" : true,
-        "com.apple.application-identifier" : "com.apple.ospredictiond",
         "com.apple.cards.all-access" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
@@ -100902,7 +100753,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.PaperKitTestApp",
-        "com.apple.application-identifier" : "com.apple.PaperKitTestApp",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.PaperKitTestApp"
         ],
@@ -102022,7 +101872,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.cloudos.PCCAgentClientExtension",
         "com.apple.PerfPowerServices.data-donation" : true,
-        "com.apple.application-identifier" : "com.apple.cloudos.PCCAgentClientExtension",
         "com.apple.modelcatalog.full-access" : true,
         "com.apple.modelmanager.inference" : true,
         "com.apple.private.assets.accessible-asset-types" : [
@@ -102366,7 +102215,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.PegasusData",
-        "com.apple.application-identifier" : "com.apple.PegasusData",
         "com.apple.private.extensionkit.host.unsandboxed-extensions-for-extension-points" : [
           "com.apple.PegasusData"
         ],
@@ -103173,6 +103021,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "supports metric monitor",
+        "section" : "1"
+      },
       "name" : "perfpowermetricd",
       "path" : "/usr/libexec/perfpowermetricd",
       "signingIdentifier" : "com.apple.perfpowermetricd",
@@ -103223,7 +103075,6 @@
           }
         },
         "com.apple.aop.user-client.full-access" : true,
-        "com.apple.application-identifier" : "com.apple.PerfPowerServices",
         "com.apple.basebandd.xpc.allow" : true,
         "com.apple.batteryintelligenced.batteryanalysis-read" : true,
         "com.apple.bluetooth.system" : true,
@@ -103996,7 +103847,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.pfl.PFLSamplePlugin",
-        "com.apple.application-identifier" : "com.apple.priml.pfl.PFLSamplePlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.priml.dev.container",
@@ -105104,7 +104954,6 @@
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.SensitiveContentAnalysis.intervention.host" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.mobileslideshow.photo-picker",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.corespotlight.search.allowed.bundleIDs" : [
           "com.apple.Photos"
@@ -105243,7 +105092,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.PhotoLibraryServices.PhotosDiagnostics",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.PhotoLibraryServices.PhotosDiagnostics",
         "com.apple.private.Photos.CPLDiagnose" : true,
         "com.apple.private.photos.service.sbextensions" : true,
         "com.apple.private.tcc.allow" : [
@@ -105367,7 +105215,6 @@
         "application-identifier" : "com.apple.mobileslideshow.photospicker",
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.mobileslideshow.photospicker",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.corespotlight.search.allowed.bundleIDs" : [
           "com.apple.Photos"
@@ -105785,7 +105632,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.PhotosIntelligence.PhotosStoryDiagnostics",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.PhotosIntelligence.PhotosStoryDiagnostics",
         "com.apple.private.photos.internaldirectory.data.read-write" : true,
         "com.apple.private.tcc.allow" : [
           "kTCCServicePhotos"
@@ -105824,7 +105670,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.PhotosViewService",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.PhotosViewService",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -106426,7 +106271,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.lighthouse.PnROnDeviceWorker",
-        "com.apple.application-identifier" : "com.apple.lighthouse.PnROnDeviceWorker",
         "com.apple.diagnosticpipeline.request" : true,
         "com.apple.private.biome.client-identifie" : "com.apple.lighthouse.PnROnDeviceWorker",
         "com.apple.private.biome.read-only" : [
@@ -106579,7 +106423,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.podcasts",
-        "com.apple.application-identifier" : "com.apple.podcasts",
         "com.apple.private.applemediaservices" : true,
         "com.apple.private.security.restricted-application-groups" : [
           "243LU875E5.groups.com.apple.podcasts"
@@ -106659,7 +106502,6 @@
       "entitlements" : {
         "aps-environment" : "serverPreferred",
         "com.apple.application-identifier" : "com.apple.contacts.postersyncd",
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
@@ -107504,7 +107346,6 @@
         "com.apple.CoreRoutine.LocationOfInterest" : true,
         "com.apple.CoreRoutine.Prediction" : true,
         "com.apple.PerfPowerServices.data-donation" : true,
-        "com.apple.application-identifier" : "com.apple.PowerUIAgent",
         "com.apple.avfoundation.allow-system-wide-context" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.bulletinboard.dataprovider" : true,
@@ -108048,7 +107889,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PRIMLCKPreemptivePing",
-        "com.apple.application-identifier" : "com.apple.priml.PRIMLCKPreemptivePing",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -108321,7 +108161,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.privatecloudcomputed",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.privatecloudcomputed",
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.private.accounts.allaccounts" : true,
         "com.apple.private.appleaccount.app-hidden-from-icloud-settings" : true,
@@ -108463,7 +108302,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PFLMLHostPlugins.PrivateEvolutionPlugin",
-        "com.apple.application-identifier" : "com.apple.priml.PFLMLHostPlugins.PrivateEvolutionPlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -108574,7 +108412,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.privatemlclient.inferenceproviderservice",
         "com.apple.PerfPowerServices.data-donation" : true,
-        "com.apple.application-identifier" : "com.apple.privatemlclient.inferenceproviderservice",
         "com.apple.cloudtelemetryd" : true,
         "com.apple.modelcatalog.full-access" : true,
         "com.apple.private.assets.accessible-asset-types" : [
@@ -108792,7 +108629,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.proactiveeventtrackerd",
-        "com.apple.application-identifier" : "com.apple.proactiveeventtrackerd",
         "com.apple.private.assets.accessible-asset-types" : [
           "com.apple.MobileAsset.ProactiveEventTrackerAssets"
         ],
@@ -108866,7 +108702,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ProductKitService",
-        "com.apple.application-identifier" : "com.apple.ProductKitService",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.productkit.b389personalization",
           "com.apple.accessorysetup",
@@ -110171,7 +110006,6 @@
         "com.apple.appletv.pbs.allow-wake" : true,
         "com.apple.appletv.pbs.mediaremote" : true,
         "com.apple.appletv.pbs.user-profiles" : true,
-        "com.apple.application-identifier" : "com.apple.rapportd",
         "com.apple.authkit.client.private" : true,
         "com.apple.avfoundation.allows-access-to-device-list" : true,
         "com.apple.bluetooth.internal" : true,
@@ -110865,7 +110699,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.VoiceMemos.RecordWidget",
-        "com.apple.application-identifier" : "com.apple.VoiceMemos.RecordWidget",
         "com.apple.private.security.restricted-application-groups" : [
           "group.com.apple.VoiceMemos.shared"
         ],
@@ -111476,7 +111309,6 @@
       ],
       "kind" : "launchd",
       "manPage" : {
-        "line" : "This line parsed for whatis database",
         "section" : "8"
       },
       "name" : "remindd",
@@ -111661,7 +111493,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.reminders.spotlightindexextension",
-        "com.apple.application-identifier" : "com.apple.reminders.spotlightindexextension",
         "com.apple.private.corespotlight.internal" : true,
         "com.apple.private.remindd" : [
           "store",
@@ -111998,7 +111829,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.CharacterPicker.RemoteGenerationViewService",
-        "com.apple.application-identifier" : "com.apple.CharacterPicker.RemoteGenerationViewService",
         "com.apple.assistant.cdm" : true,
         "com.apple.assistant.cdm.client" : true,
         "com.apple.feedbackd.remote-evaluation" : true,
@@ -112692,7 +112522,6 @@
         "com.apple.PairingManager.RemovePeer" : true,
         "com.apple.PairingManager.Write" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.MediaPlayer.RemotePlayerService",
         "com.apple.assertiond.background-view-services" : true,
         "com.apple.assistant.contextprovider" : true,
         "com.apple.atc.private" : true,
@@ -112859,7 +112688,6 @@
         "com.apple.PairingManager.RemovePeer" : true,
         "com.apple.PairingManager.Write" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.MediaPlayer.RemotePlayerService",
         "com.apple.assertiond.background-view-services" : true,
         "com.apple.assistant.contextprovider" : true,
         "com.apple.atc.private" : true,
@@ -113085,7 +112913,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.replayd",
         "com.apple.QuartzCore.get-client-port" : true,
-        "com.apple.application-identifier" : "com.apple.replayd",
         "com.apple.backboardd.replayClone" : true,
         "com.apple.backboardd.touchStreams" : true,
         "com.apple.backboardd.virtualDisplay" : true,
@@ -113281,7 +113108,6 @@
         "com.apple.PerfPowerServices.data-donation" : true,
         "com.apple.StatusKit.client" : true,
         "com.apple.SystemConfiguration.SCDynamicStore-write-access" : true,
-        "com.apple.application-identifier" : "com.apple.replicatord",
         "com.apple.authkit.client" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.coreduet.knowledge" : true,
@@ -114099,7 +113925,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ClassroomKit.ResourcesService",
-        "com.apple.application-identifier" : "com.apple.ClassroomKit.ResourcesService",
         "com.apple.private.system-keychain" : true,
         "com.apple.studentd.configuration" : true,
         "keychain-access-groups" : [
@@ -115536,7 +115361,6 @@
       "entitlements" : {
         "abs-client" : "1821501079",
         "application-identifier" : "com.apple.parsec.SafariBrowsingAssistantWorker",
-        "com.apple.application-identifier" : "com.apple.parsec.SafariBrowsingAssistantWorker",
         "com.apple.developer.networking.multipath_extended" : true,
         "com.apple.private.intelligenceplatform.use-cases" : {
           "SafariBrowsingAssistantUploader" : {
@@ -115596,7 +115420,6 @@
       "entitlements" : {
         "abs-client" : "1821501079",
         "application-identifier" : "com.apple.unilog.SafariFeatureUploadWorker",
-        "com.apple.application-identifier" : "com.apple.unilog.SafariFeatureUploadWorker",
         "com.apple.developer.networking.multipath_extended" : true,
         "com.apple.private.biome.read-only" : [
           "Unilog.SafariFeature.Aggregation"
@@ -115667,7 +115490,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.safari.SafariFeatureUsageRetentionExtension",
-        "com.apple.application-identifier" : "com.apple.safari.SafariFeatureUsageRetentionExtension",
         "com.apple.private.intelligenceplatform.client-identifier" : "com.apple.safari.SafariFeatureUsageRetentionExtension",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "SafariFeatureUsageRetention" : {
@@ -115925,7 +115747,6 @@
       "entitlements" : {
         "abs-client" : "1821501079",
         "application-identifier" : "com.apple.unilog.SafariSearchUploadWorker",
-        "com.apple.application-identifier" : "com.apple.unilog.SafariSearchUploadWorker",
         "com.apple.developer.networking.multipath_extended" : true,
         "com.apple.private.biome.read-only" : [
           "Unilog.SafariSearch.Aggregation"
@@ -115996,7 +115817,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.safari.SafariUsageRetentionExtension",
-        "com.apple.application-identifier" : "com.apple.safari.SafariUsageRetentionExtension",
         "com.apple.private.intelligenceplatform.client-identifier" : "com.apple.safari.SafariUsageRetentionExtension",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "SafariUsageRetention" : {
@@ -116435,7 +116255,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.springboard.SBRendererService",
-        "com.apple.application-identifier" : "com.apple.springboard.SBRendererService",
         "com.apple.private.sandbox.profile:embedded" : "temporary-sandbox",
         "com.apple.security.exception.files.home-relative-path.read-write" : [
           "/Library/Caches/com.apple.springboard.SBRendererService/"
@@ -116498,7 +116317,6 @@
         "application-identifier" : "com.apple.SensitiveContentAnalysis.SCARemoteView.Extension",
         "com.apple.QuartzCore.secure-mode" : true,
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.SensitiveContentAnalysis.SCARemoteView.Extension",
         "com.apple.communicationtrustd" : [
           "read",
           "write"
@@ -117272,7 +117090,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ScreenSharingLiveActivityAgent",
-        "com.apple.application-identifier" : "com.apple.ScreenSharingLiveActivityAgent",
         "com.apple.developer.ActivityKit.pushToStart" : true,
         "com.apple.private.activitykit.ephemeralActivityRequester" : true,
         "com.apple.private.activitykit.unboundedActivityRequester" : true,
@@ -117811,7 +117628,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.ScreenTimeAppIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.ScreenTimeAppIntentsExtension",
         "com.apple.chrono.open-urls-direct" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
@@ -118165,7 +117981,6 @@
         "com.apple.chronoservices" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
@@ -118989,7 +118804,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.external.searchpartner",
-        "com.apple.application-identifier" : "com.apple.external.searchpartner",
         "com.apple.private.network.system-token-fetch" : true,
         "com.apple.private.xpc.launchd.per-user-lookup" : true,
         "com.apple.security.exception.shared-preference.read-only" : [
@@ -119037,7 +118851,6 @@
         "com.apple.authkit.client.private" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.bluetoothd.can-use-adv-buffers" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-services" : [
@@ -119291,7 +119104,6 @@
         "com.apple.application-identifier" : "com.apple.icloud.searchpartyuseragent",
         "com.apple.authkit.client.private" : true,
         "com.apple.bluetooth.system" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-services" : [
@@ -120421,7 +120233,6 @@
       "entitlements" : {
         "abs-client" : "1821501079",
         "application-identifier" : "com.apple.unilog.SearchUploadWorker",
-        "com.apple.application-identifier" : "com.apple.unilog.SearchUploadWorker",
         "com.apple.developer.networking.multipath_extended" : true,
         "com.apple.private.biome.read-only" : [
           "Unilog.MailSearch.Processed"
@@ -120761,7 +120572,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.SecureMessagingAgent",
-        "com.apple.application-identifier" : "com.apple.SecureMessagingAgent",
         "com.apple.duet.activityscheduler.allow" : true,
         "com.apple.private.aps-connection-initiate" : true,
         "com.apple.private.ids.remoteurlconnection" : true,
@@ -121507,6 +121317,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "Keychain Metrics Uploader",
+        "section" : "8"
+      },
       "name" : "securityuploadd",
       "path" : "/usr/libexec/securityuploadd",
       "signingIdentifier" : "com.apple.securityuploadd",
@@ -121820,6 +121634,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "Sensing and Intelligence daemon for AirPods and other Audio Accessories",
+        "section" : "8"
+      },
       "name" : "sensingpredictd",
       "path" : "/usr/libexec/sensingpredictd",
       "signingIdentifier" : "com.apple.sensingpredictd",
@@ -123045,7 +122863,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.sharereportingd",
-        "com.apple.application-identifier" : "com.apple.sharereportingd",
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-services" : [
           "CloudKit-Anonymous",
@@ -123107,7 +122924,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.sharing.ShareSheetUI",
-        "com.apple.application-identifier" : "com.apple.sharing.ShareSheetUI",
         "com.apple.private.contactsui" : true,
         "com.apple.private.network.socket-delegate" : true,
         "com.apple.private.tcc.allow" : [
@@ -123198,10 +123014,6 @@
 
       ],
       "kind" : "extension",
-      "manPage" : {
-        "line" : "create share points for smb services",
-        "section" : "8"
-      },
       "name" : "Sharing",
       "path" : "/System/Library/ExtensionKit/Extensions/Sharing.appex/Contents/MacOS/Sharing",
       "signingIdentifier" : "com.apple.Sharing-Settings.extension",
@@ -123707,7 +123519,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.SharingXPCHelper",
         "com.apple.Contacts.database-allow" : true,
-        "com.apple.application-identifier" : "com.apple.SharingXPCHelper",
         "com.apple.private.attribution.implicitly-assumed-identity" : {
           "type" : "path",
           "value" : "/usr/libexec/sharingd"
@@ -123875,7 +123686,6 @@
       "entitlements" : {
         "adi-client" : "628765583",
         "application-identifier" : "com.apple.shazameventsd",
-        "com.apple.application-identifier" : "com.apple.shazameventsd",
         "com.apple.private.applemediaservices" : true,
         "com.apple.security.exception.mach-lookup.global-name" : [
           "com.apple.adid",
@@ -125642,7 +125452,6 @@
         "com.apple.amp.devices.client" : true,
         "com.apple.apfs.unlock" : true,
         "com.apple.app-distribution.private" : true,
-        "com.apple.application-identifier" : "com.apple.campo",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.assistant.client" : true,
         "com.apple.assistant.request-dispatcher.uibridge-service" : true,
@@ -126634,7 +126443,6 @@
         "com.apple.chronoservices" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.device-information.user-assigned-device-name" : true,
         "com.apple.developer.homekit" : true,
         "com.apple.developer.homekit.background-mode" : true,
@@ -127224,7 +127032,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siriappintentsd",
-        "com.apple.application-identifier" : "com.apple.siriappintentsd",
         "com.apple.assistant.cdm.client" : true,
         "com.apple.assistant.client" : true,
         "com.apple.assistant.settings" : true,
@@ -127333,7 +127140,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.agenticfeedback.siri.asrscoring",
-        "com.apple.application-identifier" : "com.apple.agenticfeedback.siri.asrscoring",
         "com.apple.modelmanager.inference" : true,
         "com.apple.private.siriappintentsd.orchestrator" : true,
         "com.apple.security.exception.mach-lookup.global-name" : [
@@ -127641,7 +127447,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.PFLMLHostPlugins.SiriAutoEvalPlugin",
-        "com.apple.application-identifier" : "com.apple.priml.PFLMLHostPlugins.SiriAutoEvalPlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.pfl.container",
@@ -127758,7 +127563,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.Lighthouse.DeepThought.SiriCoreMetrics.SiriCoreMetricsPlugin",
-        "com.apple.application-identifier" : "com.apple.Lighthouse.DeepThought.SiriCoreMetrics.SiriCoreMetricsPlugin",
         "com.apple.assistant.settings" : true,
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
@@ -127899,7 +127703,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriExtensionsDigestExtension",
-        "com.apple.application-identifier" : "com.apple.siri.SiriExtensionsDigestExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.SiriExtensionsDigestExtension",
@@ -128471,7 +128274,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.siri.inference.SiriInference.SiriInferenceRuntimeDiagnostics",
         "com.apple.DiagnosticExtensions.extension" : true,
-        "com.apple.application-identifier" : "com.apple.siri.inference.SiriInference.SiriInferenceRuntimeDiagnostics",
         "com.apple.private.biome.read-only" : [
           "App.Intents.Transcript",
           "IntelligenceEngine.Interaction.Donation",
@@ -129589,7 +129391,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriNotificationsAppIntentsExtension",
-        "com.apple.application-identifier" : "com.apple.siri.SiriNotificationsAppIntentsExtension",
         "com.apple.private.appintents-attribution-override" : true,
         "com.apple.private.appintents-bundle-absolute-paths" : [
           "/System/Library/FlowTools/Tools/SiriNotificationsFlowTools.flowtool"
@@ -130235,7 +130036,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.agenticfeedback.siri.transcriptscoring",
-        "com.apple.application-identifier" : "com.apple.agenticfeedback.siri.transcriptscoring",
         "com.apple.modelmanager.inference" : true,
         "com.apple.private.siriappintentsd.orchestrator" : true,
         "com.apple.security.exception.mach-lookup.global-name" : [
@@ -130267,7 +130067,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriTransparencyExtension",
-        "com.apple.application-identifier" : "com.apple.siri.SiriTransparencyExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.SiriTransparencyExtension",
@@ -130538,7 +130337,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.SiriMetrics.SiriTurnRestatementExtension",
-        "com.apple.application-identifier" : "com.apple.SiriMetrics.SiriTurnRestatementExtension",
         "com.apple.private.biome.read-only" : [
           "Siri.SELFProcessedEvent"
         ],
@@ -130654,7 +130452,6 @@
       "entitlements" : {
         "abs-client" : "1821501079",
         "application-identifier" : "com.apple.unilog.SiriUploadWorker",
-        "com.apple.application-identifier" : "com.apple.unilog.SiriUploadWorker",
         "com.apple.developer.networking.multipath_extended" : true,
         "com.apple.private.biome.read-only" : [
           "Unilog.Siri.Processed"
@@ -130767,7 +130564,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriPrivateLearningAnalytics.SiriUserSegmentation",
-        "com.apple.application-identifier" : "com.apple.siri.SiriPrivateLearningAnalytics.SiriUserSegmentation",
         "com.apple.private.biome.client-identifier" : "com.apple.siri.SiriPrivateLearningAnalytics.SiriUserSegmentation",
         "com.apple.private.biome.read-only" : [
           "Siri.SELFProcessedEvent"
@@ -130898,7 +130694,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.StoreKit.SKAskPermissionExtension",
-        "com.apple.application-identifier" : "com.apple.StoreKit.SKAskPermissionExtension",
         "com.apple.security.app-sandbox" : true,
         "com.apple.security.system-container" : true,
         "com.apple.storekit.client-override" : true
@@ -131150,7 +130945,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.smbd",
-        "com.apple.application-identifier" : "com.apple.smbd",
         "com.apple.private.security.clear-library-validation" : true,
         "com.apple.private.vfs.disallow-rw-for-o-evtonly" : true,
         "com.apple.private.vfs.file-leases" : true,
@@ -131278,7 +131072,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.pfl.SNCFeaturesPlugin",
-        "com.apple.application-identifier" : "com.apple.priml.pfl.SNCFeaturesPlugin",
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.priml.dev.container",
@@ -131667,7 +131460,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.mobile.softwareupdated",
-        "com.apple.application-identifier" : "com.apple.mobile.softwareupdated",
         "com.apple.private.CacheDelete" : [
           "PURGE_ENTITLEMENT",
           "CLIENT_ENTITLEMENT",
@@ -132362,7 +132154,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.remotespatialpreviewd",
-        "com.apple.application-identifier" : "com.apple.remotespatialpreviewd",
         "com.apple.developer.team-identifier" : "Apple",
         "com.apple.private.application-service-browse" : true,
         "com.apple.private.arkit.authorization" : [
@@ -132444,7 +132235,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.OnDeviceAnalytics.SpeakerIdSamplingExtension",
-        "com.apple.application-identifier" : "com.apple.siri.OnDeviceAnalytics.SpeakerIdSamplingExtension",
         "com.apple.assistant.settings" : true,
         "com.apple.private.assistant.settings" : true,
         "com.apple.private.biome.client-identifier" : "com.apple.siri.OnDeviceAnalytics.SpeakerIdSamplingExtension",
@@ -133217,7 +133007,6 @@
         "adi-client" : "166430402",
         "aps-connection-initiate" : true,
         "aps-environment" : "Production",
-        "com.apple.developer.aps-environment" : "Production",
         "com.apple.private.applemediaservices" : true,
         "com.apple.private.aps-connection-initiate" : true,
         "com.apple.private.dark-wake-push" : true,
@@ -135711,7 +135500,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "ZL6BUSYGB3.com.apple.StocksKitService",
-        "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.StocksKitService",
         "com.apple.itunesstored.private" : true,
         "com.apple.private.accounts.allaccounts" : true,
         "com.apple.private.applemediaservices" : true,
@@ -135780,7 +135568,6 @@
         ],
         "com.apple.application-identifier" : "ZL6BUSYGB3.com.apple.stocks.widget",
         "com.apple.companionappd.connect.allow" : true,
-        "com.apple.developer.aps-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
           "com.apple.stocks.private",
           "com.apple.news.public.staging",
@@ -137736,7 +137523,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.SuggestedActions.SuggestedActionsRemoteUI",
-        "com.apple.application-identifier" : "com.apple.SuggestedActions.SuggestedActionsRemoteUI",
         "com.apple.duetexpertd.assistant-actions" : true,
         "com.apple.runningboard.trustedtarget" : true,
         "com.apple.security.app-sandbox" : true,
@@ -137774,7 +137560,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.SuggestedActions.SuggestedActionsRemoteUI",
-        "com.apple.application-identifier" : "com.apple.SuggestedActions.SuggestedActionsRemoteUI",
         "com.apple.duetexpertd.assistant-actions" : true,
         "com.apple.runningboard.trustedtarget" : true,
         "com.apple.security.app-sandbox" : true,
@@ -137886,7 +137671,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.swcd",
-        "com.apple.application-identifier" : "com.apple.swcd",
         "com.apple.private.security.daemon-container" : true,
         "com.apple.rootless.storage.com.apple.swc.data-vault" : true
       },
@@ -138167,7 +137951,6 @@
         "application-identifier" : "com.apple.symptomsd",
         "aps-connection-initiate" : true,
         "com.apple.CoreRoutine.LocationOfInterest" : true,
-        "com.apple.application-identifier" : "com.apple.symptomsd",
         "com.apple.awdd.manager-access" : true,
         "com.apple.locationd.activity" : true,
         "com.apple.locationd.effective_bundle" : true,
@@ -138434,7 +138217,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.symptomsd-distributed",
-        "com.apple.application-identifier" : "com.apple.symptomsd-distributed",
         "com.apple.developer.networking.multicast" : true,
         "com.apple.private.application-service-browse" : true,
         "com.apple.security.script-restrictions" : true
@@ -138707,7 +138489,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.sysdiagnose_helper",
         "com.apple.aiml.rapidresourcedelivery.read-config" : true,
-        "com.apple.application-identifier" : "com.apple.sysdiagnose_helper",
         "com.apple.centaurid.xpc" : true,
         "com.apple.corecapture.manager-access" : true,
         "com.apple.generativeexperiences.sysdiagnose" : true,
@@ -141051,7 +140832,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.devicemanagementclient.cloudconfigd",
-        "com.apple.application-identifier" : "com.apple.devicemanagementclient.cloudconfigd",
         "com.apple.keystore.sik.access" : true,
         "com.apple.mobileactivationd.bridge" : true,
         "com.apple.mobileactivationd.device-identifiers" : true,
@@ -141919,7 +141699,6 @@
         "com.apple.aned.private.allow" : true,
         "com.apple.aned.private.processModelShare.allow" : true,
         "com.apple.appattest.spi" : true,
-        "com.apple.application-identifier" : "com.apple.tgondeviceinferenceproviderservice",
         "com.apple.developer.ane.increased-model-size-limit" : true,
         "com.apple.devicecheck.extension-client" : true,
         "com.apple.keystore.sik.access" : true,
@@ -142844,7 +142623,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.siri.SiriTimeInternal",
-        "com.apple.application-identifier" : "com.apple.siri.SiriTimeInternal",
         "com.apple.coreduetd.allow" : true,
         "com.apple.private.mobileinstall.allowedSPI" : [
           "WaitForSystemAppMigrationToComplete"
@@ -142995,7 +142773,6 @@
           "spi"
         ],
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.tipsd",
         "com.apple.bluetooth.system" : true,
         "com.apple.cards.overview-access" : true,
         "com.apple.chronoservices" : true,
@@ -143962,7 +143739,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.Translation.TranslationAPIExtension",
-        "com.apple.application-identifier" : "com.apple.Translation.TranslationAPIExtension",
         "com.apple.private.security.restricted-application-groups" : [
           "group.com.apple.private.translation"
         ],
@@ -144000,7 +143776,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.Translation.TranslationAPISupportExtension",
-        "com.apple.application-identifier" : "com.apple.Translation.TranslationAPISupportExtension",
         "com.apple.private.security.restricted-application-groups" : [
           "group.com.apple.private.translation"
         ],
@@ -144068,7 +143843,6 @@
         "com.apple.aned.private.ANEAccess.allow" : true,
         "com.apple.aned.private.processModelShare.allow" : true,
         "com.apple.aned.private.secondaryANECompilerServiceAccess.allow" : true,
-        "com.apple.application-identifier" : "translationd",
         "com.apple.assistant.dictation.prerecorded" : true,
         "com.apple.assistant.settings" : true,
         "com.apple.coreaudio.allow-opus-codec" : true,
@@ -144700,7 +144474,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.trial.TrialArchivingService",
         "com.apple.accounts.appleaccount.fullaccess" : true,
-        "com.apple.application-identifier" : "com.apple.trial.TrialArchivingService",
         "com.apple.geoservices.experiments.bucket-id.read" : true,
         "com.apple.private.modelPurgeInAllPartitions.allow" : true,
         "com.apple.private.osanalytics.defaults.allow" : true,
@@ -145724,7 +145497,6 @@
         "com.apple.appletv.pbs.topshelf-content-service-access" : true,
         "com.apple.appletv.pbs.user-profiles" : true,
         "com.apple.appletv.pbs.user-profiles.select" : true,
-        "com.apple.application-identifier" : "com.apple.tvremoted",
         "com.apple.assistant.settings" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.bluetooth.doap" : true,
@@ -146279,7 +146051,6 @@
           "public-cellular-plan"
         ],
         "com.apple.accessoryupdater.launchauhelper.entitled" : true,
-        "com.apple.application-identifier" : "com.apple.uarpassetmanagerd",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -146419,7 +146190,6 @@
           "cellular-plan",
           "public-cellular-plan"
         ],
-        "com.apple.application-identifier" : "com.apple.MobileAccessoryUpdater.fudHelperAgent",
         "com.apple.developer.icloud-services" : [
           "CloudKit"
         ],
@@ -146486,7 +146256,6 @@
           "cellular-plan",
           "public-cellular-plan"
         ],
-        "com.apple.application-identifier" : "com.apple.UARPAssetManagerServiceMobileAsset",
         "com.apple.private.MobileGestalt.AllowedProtectedKeys" : [
           "InverseDeviceID"
         ],
@@ -147396,7 +147165,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.UnilogAnalytics",
-        "com.apple.application-identifier" : "com.apple.UnilogAnalytics",
         "com.apple.private.extensionkit.host.unsandboxed-extensions-for-extension-points" : [
           "com.apple.UnilogAnalytics"
         ],
@@ -147516,7 +147284,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.aiml.UnilogTelemetryWorker",
-        "com.apple.application-identifier" : "com.apple.aiml.UnilogTelemetryWorker",
         "com.apple.private.intelligenceplatform.client-identifier" : "com.apple.unilog.UnilogTelemetryWorker",
         "com.apple.private.intelligenceplatform.use-cases" : {
           "com.apple.aiml.unilog.healthTelemetry" : {
@@ -148151,7 +147918,6 @@
         "com.apple.application-identifier" : "com.apple.UsageTrackingAgent",
         "com.apple.coreduetd.allow" : true,
         "com.apple.coreduetd.context" : true,
-        "com.apple.developer.aps-environment" : "serverPreferred",
         "com.apple.developer.hardened-process" : true,
         "com.apple.developer.icloud-container-environment" : "Production",
         "com.apple.developer.icloud-extended-share-access" : [
@@ -148457,6 +148223,10 @@
         }
       ],
       "kind" : "launchd",
+      "manPage" : {
+        "line" : "Daemon used for collecting USB Type-C Analytics",
+        "section" : "8"
+      },
       "name" : "usbctelemetryd",
       "path" : "/usr/libexec/usbctelemetryd",
       "signingIdentifier" : "com.apple.usbctelemetryd",
@@ -148758,7 +148528,6 @@
       "entitlements" : {
         "application-identifier" : "com.apple.coreservices.useractivityd",
         "com.apple.PowerManagement.control" : true,
-        "com.apple.application-identifier" : "com.apple.coreservices.useractivityd",
         "com.apple.backboardd.lastUserEventTime" : true,
         "com.apple.bluetooth.system" : true,
         "com.apple.developer.device-information.user-assigned-device-name" : true,
@@ -150422,7 +150191,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.priml.pfl.Vermillion",
-        "com.apple.application-identifier" : "com.apple.priml.pfl.Vermillion",
         "com.apple.developer.healthkit" : true,
         "com.apple.developer.icloud-container-environment" : "production",
         "com.apple.developer.icloud-container-identifiers" : [
@@ -150983,7 +150751,6 @@
         "com.apple.aned.private.adapterWeight.allow" : true,
         "com.apple.aned.private.allow" : true,
         "com.apple.aned.private.processModelShare.allow" : true,
-        "com.apple.application-identifier" : "com.apple.VisualGeneration.inference",
         "com.apple.developer.ane.increased-model-size-limit" : true,
         "com.apple.devicecheck.extension-client" : true,
         "com.apple.mobileactivationd.device-identifiers" : true,
@@ -153529,7 +153296,6 @@
         "com.apple.appletv.pbs.bulletin-service-access" : true,
         "com.apple.appletv.pbs.user-presentation-service-access" : true,
         "com.apple.appletv.pbs.user-profiles" : true,
-        "com.apple.application-identifier" : "watchlistd",
         "com.apple.appstored.install-system-apps" : true,
         "com.apple.authkit.client.private" : true,
         "com.apple.bulletinboard.dataprovider" : true,
@@ -153739,7 +153505,6 @@
         "adi-client" : "628765583",
         "application-identifier" : "com.apple.weather",
         "com.apple.CoreRoutine.LocationOfInterest" : true,
-        "com.apple.application-identifier" : "com.apple.weather",
         "com.apple.chronoservices" : true,
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.weather",
         "com.apple.locationd.effective_bundle" : true,
@@ -153807,7 +153572,6 @@
         "application-identifier" : "com.apple.weatherd",
         "aps-connection-initiate" : true,
         "com.apple.CoreRoutine.LocationOfInterest" : true,
-        "com.apple.application-identifier" : "com.apple.weatherd",
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.weather",
         "com.apple.developer.usernotifications.time-sensitive" : true,
         "com.apple.locationd.effective_bundle" : true,
@@ -153941,7 +153705,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.weather",
-        "com.apple.application-identifier" : "com.apple.weather",
         "com.apple.developer.ubiquity-kvstore-identifier" : "com.apple.weather",
         "com.apple.locationd.effective_bundle" : true,
         "com.apple.private.security.container-required" : true,
@@ -156074,7 +155837,6 @@
       "cryptex" : false,
       "entitlements" : {
         "application-identifier" : "com.apple.security.XPCAcmeService",
-        "com.apple.application-identifier" : "com.apple.security.XPCAcmeService",
         "com.apple.private.sandbox.profile:embedded" : "temporary-sandbox",
         "com.apple.security.network.client" : true,
         "platform-application" : true

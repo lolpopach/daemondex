@@ -1,0 +1,20 @@
+{
+  "program": "cloudd",
+  "statements": [
+    {
+      "text": "The background part of CloudKit, which apps use to keep data in iCloud.",
+      "basis": "man",
+      "source": "man:cloudd(8)"
+    },
+    {
+      "text": "Apple describes CloudKit as storage for app and user data shared across an app's users.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/cloudkit"
+    },
+    {
+      "text": "People ask why it wants to use the Local Items keychain.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/172247"
+    }
+  ]
+}

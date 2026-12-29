@@ -1,0 +1,15 @@
+{
+  "program": "transparencyd",
+  "statements": [
+    {
+      "text": "Checks that the encryption keys used by Messages match a public log, so that a swapped key can be noticed.",
+      "basis": "man",
+      "source": "man:transparencyd(8)"
+    },
+    {
+      "text": "Apple explains the idea behind it as Contact Key Verification.",
+      "basis": "apple",
+      "source": "https://security.apple.com/blog/imessage-contact-key-verification/"
+    }
+  ]
+}

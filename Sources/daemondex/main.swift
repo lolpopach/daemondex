@@ -49,12 +49,13 @@ let width: Int = {
 }()
 
 func wrap(_ text: String, indent: String) -> String {
+    let hanging = text.hasPrefix("- ") ? indent + "  " : indent
     var lines: [String] = [], line = ""
     for word in text.split(separator: " ") {
         if !line.isEmpty, indent.count + line.count + 1 + word.count > width { lines.append(line); line = "" }
         line += (line.isEmpty ? "" : " ") + word
     }
-    return (lines + [line]).map { indent + $0 }.joined(separator: "\n")
+    return (lines + [line]).enumerated().map { ($0 == 0 ? indent : hanging) + $1 }.joined(separator: "\n")
 }
 
 func readable(_ statement: Note.Statement) -> String {
@@ -69,7 +70,7 @@ func readable(_ statement: Note.Statement) -> String {
 struct Explanation: Encodable {
     var schema = 1
     var macOS: Build
-    var program: Program
+    var program: Program?
     var note: Note?
     var running: [RunningProcess]
 }
@@ -126,7 +127,7 @@ func explain(_ query: String) throws {
     guard let (p, running) = try find(query, services) else {
         // Only a note exists: kernel_task has no file to read.
         let note = Notes.note(for: query == "0" ? "kernel_task" : query.lowercased())!
-        if json { try sayJSON(["note": note]) } else { say(strong(note.program)); say(statements: note.statements) }
+        if json { try sayJSON(Explanation(macOS: Extractor.build(), program: nil, note: note, running: [])) } else { say(strong(note.program)); say(statements: note.statements) }
         return
     }
     let note = Notes.note(for: p.name)

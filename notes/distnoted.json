@@ -1,0 +1,15 @@
+{
+  "program": "distnoted",
+  "statements": [
+    {
+      "text": "Passes announcements between programs, so one can tell many that something happened.",
+      "basis": "man",
+      "source": "man:distnoted(8)"
+    },
+    {
+      "text": "People report it using much processor time or memory; the cause can be another program.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/111197"
+    }
+  ]
+}

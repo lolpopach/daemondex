@@ -1,0 +1,10 @@
+{
+  "program": "pboard",
+  "statements": [
+    {
+      "text": "Provides the pasteboard, which holds what you copy.",
+      "basis": "man",
+      "source": "man:pboard(8)"
+    }
+  ]
+}

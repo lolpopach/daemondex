@@ -1,0 +1,10 @@
+{
+  "program": "captiveagent",
+  "statements": [
+    {
+      "text": "Checks whether a network has a login page, as in hotels, and can sign in to it.",
+      "basis": "man",
+      "source": "man:captiveagent(8)"
+    }
+  ]
+}

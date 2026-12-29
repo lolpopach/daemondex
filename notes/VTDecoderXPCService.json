@@ -1,0 +1,20 @@
+{
+  "program": "VTDecoderXPCService",
+  "statements": [
+    {
+      "text": "A helper inside VideoToolbox, Apple's framework for hardware video encoding and decoding.",
+      "basis": "system",
+      "source": "cmd:ls /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices"
+    },
+    {
+      "text": "Apple documents the framework, not this helper.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/videotoolbox"
+    },
+    {
+      "text": "People report high processor use while a video plays.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/170807"
+    }
+  ]
+}

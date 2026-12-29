@@ -1,0 +1,10 @@
+{
+  "program": "opendirectoryd",
+  "statements": [
+    {
+      "text": "Looks up users, groups and passwords, both on this Mac and on network directories such as Active Directory.",
+      "basis": "man",
+      "source": "man:opendirectoryd(8)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "quicklookd",
+  "statements": [
+    {
+      "text": "Makes thumbnails and previews of files, using a plug-in for each file type.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2024/04/05/a-quick-look-at-quicklook-and-its-problems/"
+    }
+  ]
+}

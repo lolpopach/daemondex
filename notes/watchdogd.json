@@ -1,0 +1,10 @@
+{
+  "program": "watchdogd",
+  "statements": [
+    {
+      "text": "Checks that the system is still making progress. If it is stuck, it can restart the Mac.",
+      "basis": "man",
+      "source": "man:watchdogd(8)"
+    }
+  ]
+}

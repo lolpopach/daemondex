@@ -1,0 +1,10 @@
+{
+  "program": "pkd",
+  "statements": [
+    {
+      "text": "Manages app extensions, the small add-ons that apps provide to the system.",
+      "basis": "man",
+      "source": "man:pkd(8)"
+    }
+  ]
+}

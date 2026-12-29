@@ -1,0 +1,10 @@
+{
+  "program": "systemstats",
+  "statements": [
+    {
+      "text": "Collects statistics on the Mac's power use.",
+      "basis": "man",
+      "source": "man:systemstats(8)"
+    }
+  ]
+}

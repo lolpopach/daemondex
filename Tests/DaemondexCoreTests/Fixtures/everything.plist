@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Written by hand for the tests. It uses every key daemondex explains. -->
+<dict>
+	<key>Label</key><string>com.example.everything</string>
+	<key>ProgramArguments</key><array><string>/usr/libexec/exampled</string><string>--quiet</string></array>
+	<key>UserName</key><string>_example</string>
+	<key>LimitLoadToSessionType</key><array><string>LoginWindow</string><string>Aqua</string></array>
+	<key>KeepAlive</key>
+	<dict>
+		<key>PathState</key><dict><key>/etc/example</key><true/><key>/etc/absent</key><false/></dict>
+		<key>SuccessfulExit</key><false/>
+		<key>Undocumented</key><true/>
+	</dict>
+	<key>RunAtLoad</key><dict><key>#IfFeatureFlagEnabled</key><string>Example/early</string><key>#Then</key><true/><key>#Else</key><false/></dict>
+	<key>StartInterval</key><integer>90</integer>
+	<key>StartCalendarInterval</key><dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>5</integer><key>Weekday</key><integer>7</integer></dict>
+	<key>WatchPaths</key><array><string>/Library/Example</string></array>
+	<key>QueueDirectories</key><array><string>/var/example</string></array>
+	<key>StartOnMount</key><true/>
+	<key>Sockets</key><dict><key>Listeners</key><dict><key>SockServiceName</key><string>631</string></dict></dict>
+	<key>MachServices</key><dict><key>com.example.b</key><true/><key>com.example.a</key><dict><key>ResetAtClose</key><true/></dict><key>com.example.off</key><false/></dict>
+	<key>LaunchEvents</key>
+	<dict>
+		<key>com.apple.notifyd.matching</key><dict><key>x</key><dict><key>Notification</key><string>com.example.changed</string></dict></dict>
+		<key>com.apple.xpc.activity</key><dict><key>com.example.daily</key><dict><key>Interval</key><integer>86400</integer><key>RequiresExternalPower</key><true/></dict></dict>
+	</dict>
+</dict>
+</plist>

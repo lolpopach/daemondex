@@ -1,0 +1,10 @@
+{
+  "program": "configd",
+  "statements": [
+    {
+      "text": "Keeps the current and wanted settings of the system, such as the network, and tells programs when they change.",
+      "basis": "man",
+      "source": "man:configd(8)"
+    }
+  ]
+}

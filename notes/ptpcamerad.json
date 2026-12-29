@@ -1,0 +1,10 @@
+{
+  "program": "ptpcamerad",
+  "statements": [
+    {
+      "text": "Talks to cameras that use PTP, a common protocol for transferring pictures.",
+      "basis": "man",
+      "source": "man:ptpcamerad(8)"
+    }
+  ]
+}

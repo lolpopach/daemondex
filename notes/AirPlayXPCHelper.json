@@ -1,0 +1,13 @@
+{
+  "program": "AirPlayXPCHelper",
+  "statements": [
+    {
+      "text": "Publishes services for AirPlay and for choosing where media plays.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.AirPlayXPCHelper.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it."
+  ]
+}

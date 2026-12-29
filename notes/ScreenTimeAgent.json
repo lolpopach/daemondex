@@ -1,0 +1,10 @@
+{
+  "program": "ScreenTimeAgent",
+  "statements": [
+    {
+      "text": "Supports Screen Time.",
+      "basis": "man",
+      "source": "man:ScreenTimeAgent(8)"
+    }
+  ]
+}

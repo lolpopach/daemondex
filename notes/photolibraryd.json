@@ -1,0 +1,10 @@
+{
+  "program": "photolibraryd",
+  "statements": [
+    {
+      "text": "Answers every request that programs make to the Photos library.",
+      "basis": "man",
+      "source": "man:photolibraryd(8)"
+    }
+  ]
+}

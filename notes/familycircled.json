@@ -1,0 +1,13 @@
+{
+  "program": "familycircled",
+  "statements": [
+    {
+      "text": "Ships inside the private FamilyCircle framework and refreshes a \"family\" cache about once a day.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.familycircled.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it. The names point to Family Sharing."
+  ]
+}

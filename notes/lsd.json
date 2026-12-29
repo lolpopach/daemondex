@@ -1,0 +1,13 @@
+{
+  "program": "lsd",
+  "statements": [
+    {
+      "text": "Serves the CoreServices frameworks. Its manual page says it must not be stopped.",
+      "basis": "man",
+      "source": "man:lsd(8)"
+    }
+  ],
+  "unknown": [
+    "Its exact duties. The manual page does not list them."
+  ]
+}

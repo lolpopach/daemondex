@@ -1,0 +1,10 @@
+{
+  "program": "siriactionsd",
+  "statements": [
+    {
+      "text": "Runs shortcuts made in the Shortcuts app and keeps them in sync.",
+      "basis": "man",
+      "source": "man:siriactionsd(1)"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "program": "spotlightknowledged",
+  "statements": [
+    {
+      "text": "Its importer was logged creating text embeddings, lists of numbers that let search compare meaning, while new files were being indexed.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/"
+    },
+    {
+      "text": "Most of its scheduled tasks run about once a day and wait for external power.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.spotlightknowledged.plist"
+    }
+  ],
+  "unknown": [
+    "Everything it derives from the index, and which features use the result."
+  ]
+}

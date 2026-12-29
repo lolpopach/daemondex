@@ -1,0 +1,15 @@
+{
+  "program": "UniversalControl",
+  "statements": [
+    {
+      "text": "Runs Universal Control.",
+      "basis": "man",
+      "source": "man:UniversalControl(8)"
+    },
+    {
+      "text": "Apple describes Universal Control as using one keyboard and pointer across nearby Macs and iPads.",
+      "basis": "apple",
+      "source": "https://support.apple.com/en-us/102459"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "appstored",
+  "statements": [
+    {
+      "text": "Supports the App Store.",
+      "basis": "man",
+      "source": "man:appstored(8)"
+    }
+  ]
+}

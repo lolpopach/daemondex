@@ -1,0 +1,10 @@
+{
+  "program": "parsec-fbf",
+  "statements": [
+    {
+      "text": "Sends usage statistics about Siri Search from time to time.",
+      "basis": "man",
+      "source": "man:parsec-fbf(8)"
+    }
+  ]
+}

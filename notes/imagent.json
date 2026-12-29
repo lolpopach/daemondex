@@ -1,0 +1,13 @@
+{
+  "program": "imagent",
+  "statements": [
+    {
+      "text": "Ships inside the private IMCore framework. launchd starts it again if it ends with an error.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.imagent.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it. A sourced description of its duties is welcome."
+  ]
+}

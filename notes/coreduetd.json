@@ -1,0 +1,18 @@
+{
+  "program": "coreduetd",
+  "statements": [
+    {
+      "text": "Publishes services named for \"knowledge\", \"people\" and suggested contacts for calls and calendar events.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.coreduetd.plist"
+    },
+    {
+      "text": "People ask what it is.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/297391"
+    }
+  ],
+  "unknown": [
+    "A documented description of what it records and for how long."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "program": "coreaudiod",
+  "statements": [
+    {
+      "text": "Its manual page says only that it is used for Core Audio, the sound system of macOS.",
+      "basis": "man",
+      "source": "man:coreaudiod(8)"
+    },
+    {
+      "text": "People report losing all sound when it is stopped.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/187983"
+    },
+    {
+      "text": "People also ask why it uses the processor while nothing seems to play.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/24913"
+    }
+  ]
+}

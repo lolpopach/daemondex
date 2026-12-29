@@ -1,0 +1,13 @@
+{
+  "program": "thermalmonitord",
+  "statements": [
+    {
+      "text": "Restarted by launchd if it ends with an error, and has one weekly task named thermalMonitor.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.thermalmonitord.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it for the Mac."
+  ]
+}

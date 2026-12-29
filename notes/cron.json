@@ -1,0 +1,10 @@
+{
+  "program": "cron",
+  "statements": [
+    {
+      "text": "Runs commands at set times. launchd starts it only when a cron table exists.",
+      "basis": "man",
+      "source": "man:cron(8)"
+    }
+  ]
+}

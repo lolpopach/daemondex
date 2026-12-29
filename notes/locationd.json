@@ -1,0 +1,10 @@
+{
+  "program": "locationd",
+  "statements": [
+    {
+      "text": "Works out where the Mac is, and keeps track of which apps may know.",
+      "basis": "man",
+      "source": "man:locationd(8)"
+    }
+  ]
+}

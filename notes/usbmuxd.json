@@ -1,0 +1,10 @@
+{
+  "program": "usbmuxd",
+  "statements": [
+    {
+      "text": "Lets the Mac talk to iPhones and iPads over USB or Wi-Fi.",
+      "basis": "man",
+      "source": "man:usbmuxd(8)"
+    }
+  ]
+}

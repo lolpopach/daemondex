@@ -1,0 +1,13 @@
+{
+  "program": "searchpartyd",
+  "statements": [
+    {
+      "text": "Its manual page says only that it is a daemon.",
+      "basis": "man",
+      "source": "man:searchpartyd(8)"
+    }
+  ],
+  "unknown": [
+    "What it does. Apple does not say."
+  ]
+}

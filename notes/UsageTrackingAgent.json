@@ -1,0 +1,10 @@
+{
+  "program": "UsageTrackingAgent",
+  "statements": [
+    {
+      "text": "Watches the limits set in Screen Time and reports on them.",
+      "basis": "man",
+      "source": "man:UsageTrackingAgent(8)"
+    }
+  ]
+}

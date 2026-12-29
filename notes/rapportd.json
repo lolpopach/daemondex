@@ -1,0 +1,10 @@
+{
+  "program": "rapportd",
+  "statements": [
+    {
+      "text": "Connects your Apple devices to each other, for example to hand a phone call over to the Mac.",
+      "basis": "man",
+      "source": "man:rapportd(8)"
+    }
+  ]
+}

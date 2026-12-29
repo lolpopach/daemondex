@@ -1,0 +1,10 @@
+{
+  "program": "iconservicesagent",
+  "statements": [
+    {
+      "text": "Draws the icons you see for apps and files.",
+      "basis": "man",
+      "source": "man:iconservicesagent(1)"
+    }
+  ]
+}

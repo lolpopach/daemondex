@@ -1,0 +1,13 @@
+{
+  "program": "corebrightnessd",
+  "statements": [
+    {
+      "text": "Manages Night Shift.",
+      "basis": "man",
+      "source": "man:corebrightnessd(8)"
+    }
+  ],
+  "unknown": [
+    "Whether it also controls display brightness, as the name suggests. The manual page names only Night Shift."
+  ]
+}

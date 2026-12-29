@@ -1,0 +1,10 @@
+{
+  "program": "bootpd",
+  "statements": [
+    {
+      "text": "Gives network addresses to other devices, as a DHCP server.",
+      "basis": "man",
+      "source": "man:bootpd(8)"
+    }
+  ]
+}

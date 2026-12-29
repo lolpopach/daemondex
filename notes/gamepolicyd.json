@@ -1,0 +1,15 @@
+{
+  "program": "gamepolicyd",
+  "statements": [
+    {
+      "text": "Watches for running games and adjusts system resources for them.",
+      "basis": "man",
+      "source": "man:gamepolicyd(8)"
+    },
+    {
+      "text": "It is what switches Game Mode on when a game fills the screen.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/"
+    }
+  ]
+}

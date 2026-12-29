@@ -1,0 +1,20 @@
+{
+  "program": "accountsd",
+  "statements": [
+    {
+      "text": "Ships inside the Accounts framework, which lets apps use accounts you have set up without asking for the password again.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/accounts"
+    },
+    {
+      "text": "Its job file publishes a service named accountmanager.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist"
+    },
+    {
+      "text": "People report high processor use; others ask why it wants to use the login keychain.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/182059"
+    }
+  ]
+}

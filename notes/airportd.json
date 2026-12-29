@@ -1,0 +1,10 @@
+{
+  "program": "airportd",
+  "statements": [
+    {
+      "text": "Manages Wi-Fi. \"AirPort\" is Apple's old name for it.",
+      "basis": "man",
+      "source": "man:airportd(8)"
+    }
+  ]
+}

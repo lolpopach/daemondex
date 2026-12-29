@@ -1,0 +1,13 @@
+{
+  "program": "authd",
+  "statements": [
+    {
+      "text": "Listed as a related program in securityd's manual page, and shipped as a helper inside the Security framework.",
+      "basis": "man",
+      "source": "man:securityd(1)"
+    }
+  ],
+  "unknown": [
+    "Apple refers to a manual page authd(8) that is not included in this version of macOS."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "installd",
+  "statements": [
+    {
+      "text": "Installs software packages.",
+      "basis": "man",
+      "source": "man:installd(8)"
+    }
+  ]
+}

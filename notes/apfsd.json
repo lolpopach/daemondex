@@ -1,0 +1,10 @@
+{
+  "program": "apfsd",
+  "statements": [
+    {
+      "text": "Looks after APFS disks: encrypting, decrypting, defragmenting and other upkeep.",
+      "basis": "man",
+      "source": "man:apfsd(8)"
+    }
+  ]
+}

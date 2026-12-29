@@ -1,0 +1,10 @@
+{
+  "program": "syncdefaultsd",
+  "statements": [
+    {
+      "text": "Keeps small settings of an app the same on all your devices through iCloud.",
+      "basis": "man",
+      "source": "man:syncdefaultsd(8)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "amfid",
+  "statements": [
+    {
+      "text": "Checks the integrity of files that run on the system.",
+      "basis": "man",
+      "source": "man:amfid(8)"
+    }
+  ]
+}

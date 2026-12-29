@@ -1,0 +1,10 @@
+{
+  "program": "translationd",
+  "statements": [
+    {
+      "text": "Runs Apple's translation features.",
+      "basis": "man",
+      "source": "man:translationd(8)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<!-- Every value has the wrong type. Nothing here may crash the reader. -->
+<dict>
+	<key>Label</key><integer>1</integer>
+	<key>Program</key><dict/>
+	<key>ProgramArguments</key><string>one string</string>
+	<key>UserName</key><array/>
+	<key>KeepAlive</key><string>yes</string>
+	<key>RunAtLoad</key><array><true/></array>
+	<key>StartInterval</key><string>soon</string>
+	<key>StartCalendarInterval</key><array><dict><key>Hour</key><integer>-9223372036854775808</integer><key>Weekday</key><integer>99</integer></dict><string>noon</string></array>
+	<key>WatchPaths</key><dict/>
+	<key>Sockets</key><array><string>x</string></array>
+	<key>MachServices</key><string>x</string>
+	<key>LaunchEvents</key><dict><key>com.apple.notifyd.matching</key><string>x</string><key>com.apple.xpc.activity</key><dict><key>y</key><integer>3</integer></dict></dict>
+	<key>LimitLoadToSessionType</key><dict><key>#IfFeatureFlagEnabled</key><array/><key>#Then</key><dict><key>#IfFuture</key><string>z</string></dict></dict>
+</dict>
+</plist>

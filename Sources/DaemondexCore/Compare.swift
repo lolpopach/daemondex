@@ -3,8 +3,8 @@ import Foundation
 /// What changed between two datasets, one line per change, sorted. Programs are matched by path.
 public enum Compare {
     public static func lines(_ old: Dataset, _ new: Dataset) -> [String] {
-        let a = Dictionary(uniqueKeysWithValues: old.programs.map { ($0.path, $0) })
-        let b = Dictionary(uniqueKeysWithValues: new.programs.map { ($0.path, $0) })
+        let a = Dictionary(old.programs.map { ($0.path, $0) }, uniquingKeysWith: { a, _ in a })
+        let b = Dictionary(new.programs.map { ($0.path, $0) }, uniquingKeysWith: { a, _ in a })
         var out: [String] = []
         for path in Set(a.keys).union(b.keys).sorted() {
             switch (a[path], b[path]) {

@@ -1,0 +1,10 @@
+{
+  "program": "logd",
+  "statements": [
+    {
+      "text": "Collects and stores the messages of the unified log.",
+      "basis": "man",
+      "source": "man:logd(8)"
+    }
+  ]
+}

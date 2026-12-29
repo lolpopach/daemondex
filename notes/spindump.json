@@ -1,0 +1,15 @@
+{
+  "program": "spindump",
+  "statements": [
+    {
+      "text": "Records what programs were doing when one stopped responding and was forced to quit.",
+      "basis": "man",
+      "source": "man:spindump(8)"
+    },
+    {
+      "text": "People ask whether it is safe to stop it.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/308507"
+    }
+  ]
+}

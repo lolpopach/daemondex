@@ -1,0 +1,18 @@
+{
+  "program": "remindd",
+  "statements": [
+    {
+      "text": "Its manual page is still Apple's blank template, with placeholder text such as \"Description of item a\".",
+      "basis": "system",
+      "source": "cmd:man remindd"
+    },
+    {
+      "text": "Its job file is com.apple.remindd.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.remindd.plist"
+    }
+  ],
+  "unknown": [
+    "A sourced description. The name points to Reminders, but a name is not evidence."
+  ]
+}

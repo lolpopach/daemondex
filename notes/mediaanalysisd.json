@@ -1,1 +1,28 @@
-{"program":"mediaanalysisd","statements":[{"text":"x.","basis":"man","source":"man:mediaanalysisd(8)"}]}
+{
+  "program": "mediaanalysisd",
+  "statements": [
+    {
+      "text": "Analyses the content of pictures, including reading text inside images so that Spotlight can find it.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/"
+    },
+    {
+      "text": "Its job file lists services named for Photos and HomeKit, and an hourly background task that waits until nobody is using the Mac.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.mediaanalysisd.plist"
+    },
+    {
+      "text": "People see it use a lot of processor time.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/477679"
+    },
+    {
+      "text": "A journalist who saw it use up to 150% found others blaming the analysis of their photo library.",
+      "basis": "reported",
+      "source": "https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/"
+    }
+  ],
+  "unknown": [
+    "Which analyses run for Photos, which for Spotlight, and what makes one run take hours."
+  ]
+}

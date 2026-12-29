@@ -1,0 +1,10 @@
+{
+  "program": "appstoreagent",
+  "statements": [
+    {
+      "text": "Supports the App Store.",
+      "basis": "man",
+      "source": "man:appstoreagent(8)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "AssetCache",
+  "statements": [
+    {
+      "text": "Keeps copies of Apple downloads so that other devices on your network can get them faster.",
+      "basis": "man",
+      "source": "man:AssetCache(8)"
+    }
+  ]
+}

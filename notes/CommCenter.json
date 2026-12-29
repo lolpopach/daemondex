@@ -1,0 +1,10 @@
+{
+  "program": "CommCenter",
+  "statements": [
+    {
+      "text": "Lets the Mac make and receive phone calls.",
+      "basis": "man",
+      "source": "man:CommCenter(8)"
+    }
+  ]
+}

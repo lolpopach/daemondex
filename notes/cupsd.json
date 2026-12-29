@@ -1,0 +1,10 @@
+{
+  "program": "cupsd",
+  "statements": [
+    {
+      "text": "Manages printing and the queue of print jobs.",
+      "basis": "man",
+      "source": "man:cupsd(8)"
+    }
+  ]
+}

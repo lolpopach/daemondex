@@ -1,0 +1,10 @@
+{
+  "program": "notifyd",
+  "statements": [
+    {
+      "text": "Passes short system messages between programs. These are not the notifications you see on screen.",
+      "basis": "man",
+      "source": "man:notifyd(8)"
+    }
+  ]
+}

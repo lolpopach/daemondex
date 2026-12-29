@@ -1,0 +1,10 @@
+{
+  "program": "usernoted",
+  "statements": [
+    {
+      "text": "Provides the notification service that other programs use.",
+      "basis": "man",
+      "source": "man:usernoted(8)"
+    }
+  ]
+}

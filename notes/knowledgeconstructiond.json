@@ -1,0 +1,10 @@
+{
+  "program": "knowledgeconstructiond",
+  "statements": [
+    {
+      "text": "Does the heavy processing behind the map of facts that intelligenceplatformd serves.",
+      "basis": "man",
+      "source": "man:knowledgeconstructiond(8)"
+    }
+  ]
+}

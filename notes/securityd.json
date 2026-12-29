@@ -1,0 +1,10 @@
+{
+  "program": "securityd",
+  "statements": [
+    {
+      "text": "Guards keychain items and carries out cryptographic work, so that private keys never enter other programs' memory.",
+      "basis": "man",
+      "source": "man:securityd(1)"
+    }
+  ]
+}

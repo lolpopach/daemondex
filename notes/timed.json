@@ -1,0 +1,10 @@
+{
+  "program": "timed",
+  "statements": [
+    {
+      "text": "Keeps the clock right by comparing it with time servers.",
+      "basis": "man",
+      "source": "man:timed(8)"
+    }
+  ]
+}

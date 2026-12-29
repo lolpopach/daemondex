@@ -1,0 +1,10 @@
+{
+  "program": "mdworker_shared",
+  "statements": [
+    {
+      "text": "Reads new and changed files for Spotlight. Several copies start within about a second of new files appearing, and each works only briefly.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/"
+    }
+  ]
+}

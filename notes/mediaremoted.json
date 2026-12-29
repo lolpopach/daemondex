@@ -1,0 +1,13 @@
+{
+  "program": "mediaremoted",
+  "statements": [
+    {
+      "text": "Publishes the services mediaremoted and mediacontrol, and wakes for mute and volume notifications named \"AirTunes\".",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.mediaremoted.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it."
+  ]
+}

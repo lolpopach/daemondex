@@ -1,0 +1,13 @@
+{
+  "program": "duetexpertd",
+  "statements": [
+    {
+      "text": "The manual page says only that it \"powers personalized system experiences\".",
+      "basis": "man",
+      "source": "man:duetexpertd(8)"
+    }
+  ],
+  "unknown": [
+    "Which suggestions it makes and what they are based on."
+  ]
+}

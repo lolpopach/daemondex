@@ -1,0 +1,10 @@
+{
+  "program": "cfprefsd",
+  "statements": [
+    {
+      "text": "Reads and saves the settings of programs.",
+      "basis": "man",
+      "source": "man:cfprefsd(8)"
+    }
+  ]
+}

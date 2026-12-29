@@ -1,0 +1,10 @@
+{
+  "program": "naturallanguaged",
+  "statements": [
+    {
+      "text": "Checks text on behalf of apps that ask for it.",
+      "basis": "man",
+      "source": "man:naturallanguaged(8)"
+    }
+  ]
+}

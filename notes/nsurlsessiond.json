@@ -1,0 +1,20 @@
+{
+  "program": "nsurlsessiond",
+  "statements": [
+    {
+      "text": "Downloads and uploads in the background for other programs, so its traffic usually belongs to one of them.",
+      "basis": "man",
+      "source": "man:nsurlsessiond(8)"
+    },
+    {
+      "text": "Apps ask for this with a background session.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/foundation/urlsessionconfiguration/background(withidentifier:)"
+    },
+    {
+      "text": "People ask how to find out which program a download belongs to.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/205249"
+    }
+  ]
+}

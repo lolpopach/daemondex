@@ -1,0 +1,10 @@
+{
+  "program": "Firewall",
+  "statements": [
+    {
+      "text": "Handles user authentication for the application firewall.",
+      "basis": "man",
+      "source": "man:Firewall(8)"
+    }
+  ]
+}

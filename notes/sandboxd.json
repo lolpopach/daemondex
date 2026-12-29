@@ -1,0 +1,10 @@
+{
+  "program": "sandboxd",
+  "statements": [
+    {
+      "text": "Works for the sandbox, the part of the kernel that restricts what programs may touch.",
+      "basis": "man",
+      "source": "man:sandboxd(8)"
+    }
+  ]
+}

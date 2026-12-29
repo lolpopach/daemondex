@@ -1,0 +1,13 @@
+{
+  "program": "SystemUIServer",
+  "statements": [
+    {
+      "text": "Shows status items at the right of the menu bar.",
+      "basis": "man",
+      "source": "man:SystemUIServer(8)"
+    }
+  ],
+  "unknown": [
+    "Which items it still shows. The manual page is from 2018, and ControlCenter now shows many of them."
+  ]
+}

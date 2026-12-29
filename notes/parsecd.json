@@ -1,0 +1,10 @@
+{
+  "program": "parsecd",
+  "statements": [
+    {
+      "text": "Fetches suggestions for Siri, Spotlight, Safari and Look Up, and results for #images and Apple News search.",
+      "basis": "man",
+      "source": "man:parsecd(8)"
+    }
+  ]
+}

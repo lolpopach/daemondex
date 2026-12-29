@@ -1,0 +1,15 @@
+{
+  "program": "chronod",
+  "statements": [
+    {
+      "text": "Manages the timelines of widgets, so that they update at the right moments.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2025/07/21/what-does-runningboard-do-3-xpc-services-chronod-and-widget-timelines/"
+    },
+    {
+      "text": "It publishes services for widgets and Control Center, and wakes when an app is installed or removed.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.chronod.plist"
+    }
+  ]
+}

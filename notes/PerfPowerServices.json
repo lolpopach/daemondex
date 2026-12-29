@@ -1,0 +1,10 @@
+{
+  "program": "PerfPowerServices",
+  "statements": [
+    {
+      "text": "Keeps archives of power and performance data.",
+      "basis": "man",
+      "source": "man:PerfPowerServices(8)"
+    }
+  ]
+}

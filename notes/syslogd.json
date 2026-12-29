@@ -1,0 +1,10 @@
+{
+  "program": "syslogd",
+  "statements": [
+    {
+      "text": "Receives messages for the older system log.",
+      "basis": "man",
+      "source": "man:syslogd(8)"
+    }
+  ]
+}

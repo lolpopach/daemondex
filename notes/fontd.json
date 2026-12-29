@@ -1,0 +1,10 @@
+{
+  "program": "fontd",
+  "statements": [
+    {
+      "text": "Makes fonts available to programs.",
+      "basis": "man",
+      "source": "man:fontd(8)"
+    }
+  ]
+}

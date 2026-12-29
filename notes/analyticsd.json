@@ -1,0 +1,10 @@
+{
+  "program": "analyticsd",
+  "statements": [
+    {
+      "text": "Collects diagnostic and usage data on this Mac if you agreed to share it.",
+      "basis": "man",
+      "source": "man:analyticsd(1)"
+    }
+  ]
+}

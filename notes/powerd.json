@@ -1,0 +1,10 @@
+{
+  "program": "powerd",
+  "statements": [
+    {
+      "text": "Manages the energy settings.",
+      "basis": "man",
+      "source": "man:powerd(1)"
+    }
+  ]
+}

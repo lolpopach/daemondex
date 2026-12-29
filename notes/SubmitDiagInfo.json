@@ -1,0 +1,10 @@
+{
+  "program": "SubmitDiagInfo",
+  "statements": [
+    {
+      "text": "Sends diagnostic data to Apple if you agreed to share it, and removes data older than a month.",
+      "basis": "man",
+      "source": "man:SubmitDiagInfo(8)"
+    }
+  ]
+}

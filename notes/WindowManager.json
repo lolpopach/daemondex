@@ -1,0 +1,13 @@
+{
+  "program": "WindowManager",
+  "statements": [
+    {
+      "text": "Ships in CoreServices and publishes services named \"windowmanager\", including one for dragging.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.WindowManager.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document what it does."
+  ]
+}

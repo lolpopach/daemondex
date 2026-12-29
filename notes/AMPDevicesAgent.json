@@ -1,0 +1,10 @@
+{
+  "program": "AMPDevicesAgent",
+  "statements": [
+    {
+      "text": "Manages an iPhone, iPad or iPod connected to this Mac.",
+      "basis": "man",
+      "source": "man:AMPDevicesAgent(8)"
+    }
+  ]
+}

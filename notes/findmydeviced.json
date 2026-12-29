@@ -1,0 +1,10 @@
+{
+  "program": "findmydeviced",
+  "statements": [
+    {
+      "text": "Runs Find My for this Mac.",
+      "basis": "man",
+      "source": "man:findmydeviced(8)"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "program": "kernel_task",
+  "statements": [
+    {
+      "text": "Stands for the kernel, the core of macOS. One of its jobs is to keep the processor cool by leaving less processor time for programs that are working it hard.",
+      "basis": "apple",
+      "source": "https://support.apple.com/en-us/102172"
+    },
+    {
+      "text": "Apple says it responds to heat and does not cause it, so high processor use here can be a sign of the Mac protecting itself.",
+      "basis": "apple",
+      "source": "https://support.apple.com/en-us/102172"
+    },
+    {
+      "text": "People ask how to find the cause of its high processor use.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/363337"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "WiFiAgent",
+  "statements": [
+    {
+      "text": "Does the parts of airportd's Wi-Fi work that need the logged-in user.",
+      "basis": "man",
+      "source": "man:WiFiAgent(8)"
+    }
+  ]
+}

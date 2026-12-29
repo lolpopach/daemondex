@@ -1,0 +1,20 @@
+{
+  "program": "bluetoothd",
+  "statements": [
+    {
+      "text": "Provides Bluetooth. A related manual page says it runs as root and leaves features tied to a user to bluetoothuserd.",
+      "basis": "man",
+      "source": "man:bluetoothuserd(8)"
+    },
+    {
+      "text": "In Game Mode it switches to settings with less delay for controllers and sound.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/"
+    },
+    {
+      "text": "People report it using a full processor core.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/388929"
+    }
+  ]
+}

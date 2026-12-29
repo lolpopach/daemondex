@@ -1,0 +1,15 @@
+{
+  "program": "syspolicyd",
+  "statements": [
+    {
+      "text": "Decides which software may be installed, loaded or opened, and keeps the database of those rules.",
+      "basis": "man",
+      "source": "man:syspolicyd(8)"
+    },
+    {
+      "text": "People report heavy disk reading and processor use.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/392521"
+    }
+  ]
+}

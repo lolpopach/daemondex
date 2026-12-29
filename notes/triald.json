@@ -1,0 +1,18 @@
+{
+  "program": "triald",
+  "statements": [
+    {
+      "text": "Appears to deliver and update machine learning models and settings used by system features.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2022/04/06/triald-is-all-about-machine-learning/"
+    },
+    {
+      "text": "People have reported high processor use and gigabytes of storage in ~/Library/Trial.",
+      "basis": "reported",
+      "source": "https://eclecticlight.co/2022/03/31/what-is-triald-and-why-is-it-taking-so-much-disk-space/"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it. The description above is an outside researcher's reading from 2022."
+  ]
+}

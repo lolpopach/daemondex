@@ -1,0 +1,10 @@
+{
+  "program": "icdd",
+  "statements": [
+    {
+      "text": "Finds devices that hold pictures and matches each with the right driver.",
+      "basis": "man",
+      "source": "man:icdd(8)"
+    }
+  ]
+}

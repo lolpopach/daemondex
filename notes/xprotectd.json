@@ -1,0 +1,15 @@
+{
+  "program": "xprotectd",
+  "statements": [
+    {
+      "text": "Part of XProtect, which detects known malware and stops it from running.",
+      "basis": "man",
+      "source": "man:xprotectd(8)"
+    },
+    {
+      "text": "Apple's security guide explains when XProtect checks an app.",
+      "basis": "apple",
+      "source": "https://support.apple.com/guide/security/protecting-against-malware-sec469d47bd8/web"
+    }
+  ]
+}

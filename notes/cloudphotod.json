@@ -1,0 +1,13 @@
+{
+  "program": "cloudphotod",
+  "statements": [
+    {
+      "text": "Named in the job file com.apple.cloudphotod. The manual page of photolibraryd points to it as a related program.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.cloudphotod.plist"
+    }
+  ],
+  "unknown": [
+    "A sourced description of what it does. The name suggests iCloud Photos, but a name is not evidence."
+  ]
+}

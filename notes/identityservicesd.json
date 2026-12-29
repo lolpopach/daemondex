@@ -1,0 +1,18 @@
+{
+  "program": "identityservicesd",
+  "statements": [
+    {
+      "text": "Messages and similar apps rely on it. The manual page of transparencyd describes checking the public keys used by this service and iMessage.",
+      "basis": "man",
+      "source": "man:transparencyd(8)"
+    },
+    {
+      "text": "People ask what it is.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/356622"
+    }
+  ],
+  "unknown": [
+    "Its full role. Apple documents the Identity Directory Service, not this program by name."
+  ]
+}

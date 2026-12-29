@@ -1,0 +1,10 @@
+{
+  "program": "nesessionmanager",
+  "statements": [
+    {
+      "text": "Starts and stops VPN connections and content filters.",
+      "basis": "man",
+      "source": "man:nesessionmanager(8)"
+    }
+  ]
+}

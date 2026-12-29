@@ -1,0 +1,10 @@
+{
+  "program": "ReportCrash",
+  "statements": [
+    {
+      "text": "Writes a report when a program crashes.",
+      "basis": "man",
+      "source": "man:ReportCrash(8)"
+    }
+  ]
+}

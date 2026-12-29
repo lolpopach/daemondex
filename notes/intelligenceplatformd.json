@@ -1,0 +1,10 @@
+{
+  "program": "intelligenceplatformd",
+  "statements": [
+    {
+      "text": "Builds a map of facts about you and your device from content stored on it, and lets other parts of macOS query it.",
+      "basis": "man",
+      "source": "man:intelligenceplatformd(8)"
+    }
+  ]
+}

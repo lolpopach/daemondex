@@ -1,0 +1,15 @@
+{
+  "program": "fseventsd",
+  "statements": [
+    {
+      "text": "Notes which folders changed and tells programs that asked to know, such as backup and sync tools. Apple's guide describes the daemon without naming it.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/library/archive/documentation/Darwin/Conceptual/FSEvents_ProgGuide/TechnologyOverview/TechnologyOverview.html"
+    },
+    {
+      "text": "Its job file publishes the service com.apple.FSEvents.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.fseventsd.plist"
+    }
+  ]
+}

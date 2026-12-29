@@ -1,0 +1,10 @@
+{
+  "program": "SecurityAgent",
+  "statements": [
+    {
+      "text": "Shows the window that asks for your password when a program needs permission for a protected action.",
+      "basis": "man",
+      "source": "man:SecurityAgent(8)"
+    }
+  ]
+}

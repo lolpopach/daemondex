@@ -1,0 +1,13 @@
+{
+  "program": "akd",
+  "statements": [
+    {
+      "text": "Ships inside Apple's private AuthKit framework. Its services have names such as \"auth\", \"appleidpasskey\" and \"authorizationservices\".",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.akd.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it. A sourced description of its part in signing in to an Apple Account is welcome."
+  ]
+}

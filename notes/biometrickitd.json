@@ -1,0 +1,13 @@
+{
+  "program": "biometrickitd",
+  "statements": [
+    {
+      "text": "Supports biometric operations.",
+      "basis": "man",
+      "source": "man:biometrickitd(8)"
+    }
+  ],
+  "unknown": [
+    "The manual page gives no detail beyond that one line."
+  ]
+}

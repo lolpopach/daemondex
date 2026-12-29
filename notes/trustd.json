@@ -1,0 +1,15 @@
+{
+  "program": "trustd",
+  "statements": [
+    {
+      "text": "Decides whether certificates can be trusted, for every program on the Mac.",
+      "basis": "man",
+      "source": "man:trustd(8)"
+    },
+    {
+      "text": "People ask whether its network connections reveal which software they use.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/406431"
+    }
+  ]
+}

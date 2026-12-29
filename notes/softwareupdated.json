@@ -1,0 +1,10 @@
+{
+  "program": "softwareupdated",
+  "statements": [
+    {
+      "text": "Runs software updates.",
+      "basis": "man",
+      "source": "man:softwareupdated(8)"
+    }
+  ]
+}

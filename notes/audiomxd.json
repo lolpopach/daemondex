@@ -1,0 +1,10 @@
+{
+  "program": "audiomxd",
+  "statements": [
+    {
+      "text": "Decides where sound goes when several of your Apple devices are near each other.",
+      "basis": "man",
+      "source": "man:audiomxd(1)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "secd",
+  "statements": [
+    {
+      "text": "Controls reading and changing keychain items.",
+      "basis": "man",
+      "source": "man:secd(8)"
+    }
+  ]
+}

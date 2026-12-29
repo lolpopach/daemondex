@@ -1,0 +1,10 @@
+{
+  "program": "diskarbitrationd",
+  "statements": [
+    {
+      "text": "Announces disks when they are connected and decides how they are mounted.",
+      "basis": "man",
+      "source": "man:diskarbitrationd(8)"
+    }
+  ]
+}

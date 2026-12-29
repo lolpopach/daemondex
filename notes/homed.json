@@ -1,0 +1,10 @@
+{
+  "program": "homed",
+  "statements": [
+    {
+      "text": "Keeps the state of your home and controls HomeKit accessories.",
+      "basis": "man",
+      "source": "man:homed(8)"
+    }
+  ]
+}

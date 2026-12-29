@@ -1,0 +1,15 @@
+{
+  "program": "aned",
+  "statements": [
+    {
+      "text": "Prepares machine learning models for the Neural Engine: it compiles, signs and stores each one before it runs.",
+      "basis": "research",
+      "source": "https://arxiv.org/html/2606.17090"
+    },
+    {
+      "text": "launchd can start it when a matching device or driver appears.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.aned.plist"
+    }
+  ]
+}

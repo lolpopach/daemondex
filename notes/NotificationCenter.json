@@ -1,0 +1,10 @@
+{
+  "program": "NotificationCenter",
+  "statements": [
+    {
+      "text": "Displays notifications on screen.",
+      "basis": "man",
+      "source": "man:NotificationCenter(8)"
+    }
+  ]
+}

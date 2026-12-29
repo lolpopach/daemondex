@@ -1,0 +1,10 @@
+{
+  "program": "runningboardd",
+  "statements": [
+    {
+      "text": "Keeps processes in the state that other programs need, for example running and not suspended.",
+      "basis": "man",
+      "source": "man:runningboardd(8)"
+    }
+  ]
+}

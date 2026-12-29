@@ -1,0 +1,23 @@
+{
+  "program": "photoanalysisd",
+  "statements": [
+    {
+      "text": "Works through photo libraries in the background so that Memories, People and searching for scenes or objects can work.",
+      "basis": "man",
+      "source": "man:photoanalysisd(8)"
+    },
+    {
+      "text": "Apple's research describes the grouping of faces as a periodic task, typically run overnight while the device charges. It does not name this program.",
+      "basis": "research",
+      "source": "https://machinelearning.apple.com/research/recognizing-people-photos"
+    },
+    {
+      "text": "People notice it using a large share of the processor.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/310594"
+    }
+  ],
+  "unknown": [
+    "How its work is divided with mediaanalysisd on this version of macOS."
+  ]
+}

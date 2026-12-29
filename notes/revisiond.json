@@ -1,0 +1,10 @@
+{
+  "program": "revisiond",
+  "statements": [
+    {
+      "text": "Stores the earlier versions of your documents.",
+      "basis": "man",
+      "source": "man:revisiond(8)"
+    }
+  ]
+}

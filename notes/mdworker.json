@@ -1,0 +1,10 @@
+{
+  "program": "mdworker",
+  "statements": [
+    {
+      "text": "Reads files for Spotlight when a disk is connected or a file changes, on behalf of mds.",
+      "basis": "man",
+      "source": "man:mdworker(8)"
+    }
+  ]
+}

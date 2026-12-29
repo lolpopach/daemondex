@@ -1,0 +1,10 @@
+{
+  "program": "apsd",
+  "statements": [
+    {
+      "text": "Keeps the connection for Apple push notifications.",
+      "basis": "man",
+      "source": "man:apsd(8)"
+    }
+  ]
+}

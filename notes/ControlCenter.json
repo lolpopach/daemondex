@@ -1,0 +1,10 @@
+{
+  "program": "ControlCenter",
+  "statements": [
+    {
+      "text": "Provides the system controls in the menu bar.",
+      "basis": "man",
+      "source": "man:ControlCenter(8)"
+    }
+  ]
+}

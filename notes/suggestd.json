@@ -1,0 +1,15 @@
+{
+  "program": "suggestd",
+  "statements": [
+    {
+      "text": "Looks through content from Mail, Messages, Spotlight and other apps to find contacts and events, and to personalise typing suggestions, Siri and News.",
+      "basis": "man",
+      "source": "man:suggestd(8)"
+    },
+    {
+      "text": "People report it crashing repeatedly.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/211062"
+    }
+  ]
+}

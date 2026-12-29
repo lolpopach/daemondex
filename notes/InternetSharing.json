@@ -1,0 +1,10 @@
+{
+  "program": "InternetSharing",
+  "statements": [
+    {
+      "text": "Sets up Internet Sharing.",
+      "basis": "man",
+      "source": "man:InternetSharing(8)"
+    }
+  ]
+}

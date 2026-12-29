@@ -51,25 +51,44 @@ struct Signature {
               SecCodeCopySigningInformation(code, SecCSFlags(rawValue: kSecCSSigningInformation), &info) == errSecSuccess,
               let d = info as? [String: Any] else { state = .unreadable; return }
         identifier = d[kSecCodeInfoIdentifier as String] as? String
-        entitlements = d[kSecCodeInfoEntitlementsDict as String] as? [String: Any] ?? [:]
+        // The ready-made dictionary is not what the file says: Security adds com.apple.-prefixed copies of application-identifier and
+        // aps-environment to it. The raw blob is 8 bytes of header and then the property list as signed.
+        if let blob = d[kSecCodeInfoEntitlements as String] as? Data, blob.count > 8,
+           let raw = try? PropertyListSerialization.propertyList(from: Data(blob.dropFirst(8)), format: nil) as? [String: Any] {
+            entitlements = raw
+        } else {
+            entitlements = d[kSecCodeInfoEntitlementsDict as String] as? [String: Any] ?? [:]
+        }
         state = identifier == nil ? .unsigned : .read
     }
 }
 
 public enum ManPages {
     /// Only /usr/share/man on the system volume; `man -w` would also find Homebrew's pages.
-    public static func path(for name: String) -> (path: String, section: String)? {
-        for section in ["8", "1", "7", "5"] {
-            for suffix in ["", ".gz"] {
-                let p = "/usr/share/man/man\(section)/\(name).\(section)\(suffix)"
-                if FileManager.default.fileExists(atPath: p) { return (p, section) }
-            }
-        }
-        return nil
+    /// Apple files a few section 8 pages under man1, so every section folder is searched for each section.
+    public static func path(for name: String) -> (path: String, section: String)? { index[name] }
+    /// SpotlightHelper's page is spotlighthelper.8. Only for launchd programs: the extension Sharing is not sharing(8).
+    static func pathIgnoringCase(for name: String) -> (path: String, section: String)? {
+        index[name] ?? index.keys.sorted().first { $0.lowercased() == name.lowercased() }.flatMap { index[$0] }
     }
 
-    static func page(for name: String) -> ManPage? {
-        guard let (path, section) = path(for: name) else { return nil }
+    private static let index: [String: (path: String, section: String)] = {
+        let root = "/usr/share/man", order = ["8", "1", "7", "5"]
+        let files = ["man8", "man1", "man7", "man5"].flatMap { d in ((try? FileManager.default.contentsOfDirectory(atPath: "\(root)/\(d)")) ?? []).sorted().map { (d, $0) } }
+        var found: [String: (path: String, section: String)] = [:]
+        for section in order {
+            for (folder, file) in files {
+                for suffix in [".\(section)", ".\(section).gz"] where file.hasSuffix(suffix) {
+                    let name = String(file.dropLast(suffix.count))
+                    if found[name] == nil { found[name] = ("\(root)/\(folder)/\(file)", section) }
+                }
+            }
+        }
+        return found
+    }()
+
+    static func page(for name: String, anyCase: Bool) -> ManPage? {
+        guard let (path, section) = anyCase ? pathIgnoringCase(for: name) : path(for: name) else { return nil }
         let source = path.hasSuffix(".gz") ? "" : (try? String(decoding: Data(contentsOf: URL(fileURLWithPath: path)), as: UTF8.self)) ?? ""
         return ManPage(section: section, line: oneLine(source))
     }
@@ -90,6 +109,7 @@ public enum ManPages {
         }
         t = t.replacingOccurrences(of: #"^(Nm|Tn|Xr)\s+"#, with: "", options: .regularExpression).trimmingCharacters(in: CharacterSet(charactersIn: " \t-."))
         // A quotation, not a copy: one short line or nothing.
-        return t.isEmpty || t.count > 140 || t.contains("\\") ? nil : t
+        // "This line parsed for whatis database" is Apple's blank template, left in arkitd(8) and remindd(8).
+        return t.isEmpty || t.count > 140 || t.contains("\\") || t.contains("whatis database") ? nil : t
     }
 }

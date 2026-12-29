@@ -1,0 +1,13 @@
+{
+  "program": "symptomsd",
+  "statements": [
+    {
+      "text": "Serves Apple's private Symptoms framework.",
+      "basis": "man",
+      "source": "man:symptomsd(8)"
+    }
+  ],
+  "unknown": [
+    "What it measures. The manual page does not say."
+  ]
+}

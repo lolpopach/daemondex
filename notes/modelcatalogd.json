@@ -1,0 +1,10 @@
+{
+  "program": "modelcatalogd",
+  "statements": [
+    {
+      "text": "Keeps the catalogue of machine learning models that system features can use.",
+      "basis": "man",
+      "source": "man:modelcatalogd(8)"
+    }
+  ]
+}

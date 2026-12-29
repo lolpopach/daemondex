@@ -1,0 +1,15 @@
+{
+  "program": "mDNSResponder",
+  "statements": [
+    {
+      "text": "Turns names such as apple.com into network addresses, and finds devices on your local network (Bonjour).",
+      "basis": "man",
+      "source": "man:mDNSResponder(8)"
+    },
+    {
+      "text": "People report continuous high processor use.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/386721"
+    }
+  ]
+}

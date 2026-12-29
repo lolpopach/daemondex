@@ -1,0 +1,15 @@
+{
+  "program": "coreauthd",
+  "statements": [
+    {
+      "text": "Handles requests to confirm it is you, and shows the window for it.",
+      "basis": "man",
+      "source": "man:coreauthd(8)"
+    },
+    {
+      "text": "The framework it serves lets apps use biometrics or a passphrase.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/localauthentication"
+    }
+  ]
+}

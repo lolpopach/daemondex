@@ -1,0 +1,15 @@
+{
+  "program": "deleted",
+  "statements": [
+    {
+      "text": "Frees storage when a disk runs low by asking other programs to remove files they can do without. It keeps count of that purgeable space.",
+      "basis": "man",
+      "source": "man:deleted(8)"
+    },
+    {
+      "text": "People ask what it is because of its name.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/254810"
+    }
+  ]
+}

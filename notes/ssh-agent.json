@@ -1,0 +1,10 @@
+{
+  "program": "ssh-agent",
+  "statements": [
+    {
+      "text": "Holds your SSH keys while you are logged in, so that you need not type their passphrases again.",
+      "basis": "man",
+      "source": "man:ssh-agent(1)"
+    }
+  ]
+}

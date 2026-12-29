@@ -1,0 +1,18 @@
+{
+  "program": "sysextd",
+  "statements": [
+    {
+      "text": "Named as a related program in the manual page of the tool that lists and manages system extensions.",
+      "basis": "man",
+      "source": "man:systemextensionsctl(8)"
+    },
+    {
+      "text": "Apple documents the System Extensions framework that it ships inside.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/systemextensions"
+    }
+  ],
+  "unknown": [
+    "Apple refers to a manual page sysextd(8) that is not included in this version of macOS."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "program": "routined",
+  "statements": [
+    {
+      "text": "Learns the places you visit often and predicts your next visits.",
+      "basis": "man",
+      "source": "man:routined(8)"
+    }
+  ]
+}

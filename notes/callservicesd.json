@@ -1,0 +1,13 @@
+{
+  "program": "callservicesd",
+  "statements": [
+    {
+      "text": "Keeps track of the state of calls.",
+      "basis": "man",
+      "source": "man:callservicesd(8)"
+    }
+  ],
+  "unknown": [
+    "Which kinds of call it covers. The manual page does not say."
+  ]
+}

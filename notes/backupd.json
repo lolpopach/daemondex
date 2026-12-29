@@ -1,0 +1,15 @@
+{
+  "program": "backupd",
+  "statements": [
+    {
+      "text": "Makes Time Machine backups and manages the older ones.",
+      "basis": "man",
+      "source": "man:backupd(8)"
+    },
+    {
+      "text": "People report high processor use during backups.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/392475"
+    }
+  ]
+}

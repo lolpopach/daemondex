@@ -1,0 +1,13 @@
+{
+  "program": "com.apple.WebKit.GPU",
+  "statements": [
+    {
+      "text": "WebKit's separate process for graphics. WebKit's guide names it as one of its child processes.",
+      "basis": "research",
+      "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md"
+    }
+  ],
+  "unknown": [
+    "A page that lists its exact duties."
+  ]
+}

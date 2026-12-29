@@ -1,0 +1,15 @@
+{
+  "program": "mds",
+  "statements": [
+    {
+      "text": "The metadata server behind Spotlight. Programs that search file metadata talk to it.",
+      "basis": "man",
+      "source": "man:mds(8)"
+    },
+    {
+      "text": "People ask why it stays busy together with mds_stores.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/144474"
+    }
+  ]
+}

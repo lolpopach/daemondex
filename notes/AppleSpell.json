@@ -1,0 +1,13 @@
+{
+  "program": "AppleSpell",
+  "statements": [
+    {
+      "text": "Ships as a system service named AppleSpell.service and is started when a program connects to it.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.applespell.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document it. The name points to spell checking, but a name is not evidence."
+  ]
+}

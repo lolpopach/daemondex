@@ -145,7 +145,7 @@ public enum Extractor {
         access = access.filter { $0.how == .allow || !access.contains(Access(service: $0.service, how: .allow)) }
         return Program(id: name.lowercased(), name: name, path: path, kind: kind, cryptex: Sealed.isCryptex(path),
                        state: signature?.state ?? .unsealed, signingIdentifier: signature?.identifier, bundle: bundle,
-                       manPage: ManPages.page(for: name), access: access.sorted { $0.service < $1.service },
+                       manPage: ManPages.page(for: name, anyCase: kind == .launchd), access: access.sorted { $0.service < $1.service },
                        unrecognisedAccess: unknown.sorted(), jobs: jobs, entitlements: raw.mapValues(JSONValue.init(plist:)))
     }
 

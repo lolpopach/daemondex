@@ -1,0 +1,10 @@
+{
+  "program": "AEServer",
+  "statements": [
+    {
+      "text": "Lets other computers send commands to apps on this Mac, when Remote Apple Events is on.",
+      "basis": "man",
+      "source": "man:AEServer(8)"
+    }
+  ]
+}

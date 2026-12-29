@@ -1,0 +1,10 @@
+{
+  "program": "coresymbolicationd",
+  "statements": [
+    {
+      "text": "Keeps the names of functions in system libraries at hand, so that reports show names and not numbers.",
+      "basis": "man",
+      "source": "man:coresymbolicationd(8)"
+    }
+  ]
+}

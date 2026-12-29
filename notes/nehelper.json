@@ -1,0 +1,10 @@
+{
+  "program": "nehelper",
+  "statements": [
+    {
+      "text": "Stores and applies the settings of VPNs and other network extensions.",
+      "basis": "man",
+      "source": "man:nehelper(8)"
+    }
+  ]
+}

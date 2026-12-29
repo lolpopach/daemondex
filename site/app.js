@@ -1,6 +1,6 @@
 // Front page only: search, the access marker, arrow keys and the reader bar. Without it every link still works.
 const $ = (s) => document.querySelector(s);
-const names = [...document.querySelectorAll(".names a")], programs = names.filter((a) => !a.closest("details"));
+const names = [...document.querySelectorAll(".names a")], programs = names.filter((a) => !a.closest("details, .aside"));
 const search = $("#q"), title = $("#title"), kinds = [...document.querySelectorAll(".kinds a")];
 const reader = $(".reader"), helpers = $("details.group"), plain = title.textContent, plainTitle = document.title;
 let access = "";
@@ -11,19 +11,20 @@ function show() {
   let hits = 0, extra = 0, first = null;
   for (const a of names) {
     const name = a.textContent.toLowerCase();
-    const hit = (q || kind) && (!q || name.includes(q)) && (!kind || (a.dataset.a || "").split(" ").includes(access));
+    const named = name.includes(q), told = q.length > 2 && (a.dataset.d || "").toLowerCase().includes(q);
+    const hit = (q || kind) && (!q || named || told) && (!kind || (a.dataset.a || "").split(" ").includes(access));
     a.classList.toggle("hit", !!hit);
     if (!hit) continue;
     if (a.closest("details")) extra++; else hits++;
-    const rank = name === q ? 0 : name.startsWith(q) ? 1 : 2;
+    const rank = name === q ? 0 : name.startsWith(q) ? 1 : named ? 2 : 3;
     if (!first || rank < first.rank) first = { a, rank };
   }
   document.body.classList.toggle("filtering", !!(q || kind));
   for (const k of kinds) { k.classList.toggle("on", k === kind); k.toggleAttribute("aria-current", k === kind); }
   const more = extra ? ` ${extra} XPC services and extensions too, below.` : "";
   $("#also").textContent = kind && !q ? "Apple's signature on them already says yes, so macOS does not ask you. That is permission, not proof that they use it." + more
-    : q ? (first ? `Return opens ${first.a.textContent}.` + more : "Nothing macOS ships in the background has that in its name. An app you installed may have.") : $("#also").dataset.plain;
-  title.textContent = q ? `${hits + extra} name${hits + extra === 1 ? "" : "s"} contain${hits + extra === 1 ? "s" : ""} “${search.value.trim()}”${kind ? " and may use " + kind.dataset.p : ""}.`
+    : q ? (first ? `Return opens ${first.a.textContent}.` + more : "No background program that ships with macOS matches. It may belong to an app you installed.") : $("#also").dataset.plain;
+  title.textContent = q ? `${hits + extra} program${hits + extra === 1 ? " matches" : "s match"} “${search.value.trim()}”${kind ? " and may use " + kind.dataset.p : ""}.`
     : kind ? `${hits} of ${programs.length} background programs may use ${kind.dataset.p} without asking you.` : plain;
   document.title = kind && !q ? title.textContent : plainTitle;
   if (extra && q) helpers.open = true;

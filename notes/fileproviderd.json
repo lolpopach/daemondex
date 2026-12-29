@@ -1,0 +1,15 @@
+{
+  "program": "fileproviderd",
+  "statements": [
+    {
+      "text": "Connects cloud storage services with the Finder, through extensions that each service supplies.",
+      "basis": "man",
+      "source": "man:fileproviderd(8)"
+    },
+    {
+      "text": "Apple describes such an extension as a way for other apps to reach files synced with remote storage.",
+      "basis": "apple",
+      "source": "https://developer.apple.com/documentation/fileprovider"
+    }
+  ]
+}

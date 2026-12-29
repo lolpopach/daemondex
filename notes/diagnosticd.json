@@ -1,0 +1,10 @@
+{
+  "program": "diagnosticd",
+  "statements": [
+    {
+      "text": "Passes live log messages to Console and to the log command.",
+      "basis": "man",
+      "source": "man:diagnosticd(8)"
+    }
+  ]
+}

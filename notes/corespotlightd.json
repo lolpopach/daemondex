@@ -1,0 +1,18 @@
+{
+  "program": "corespotlightd",
+  "statements": [
+    {
+      "text": "Belongs to Core Spotlight, the separate index to which apps hand their own content, as opposed to files on disk.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/07/04/spotlight-and-core-spotlight-are-different/"
+    },
+    {
+      "text": "Its job file publishes services for indexing and searching.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.corespotlightd.plist"
+    }
+  ],
+  "unknown": [
+    "Apple does not document its exact duties. The article calls its role in rebuilding an app's index likely, not confirmed."
+  ]
+}

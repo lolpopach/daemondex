@@ -1,0 +1,15 @@
+{
+  "program": "Dock",
+  "statements": [
+    {
+      "text": "Shows the Dock.",
+      "basis": "man",
+      "source": "man:Dock(8)"
+    },
+    {
+      "text": "The description in its manual page reads, in full, \"Dock dock goose\".",
+      "basis": "system",
+      "source": "cmd:man Dock"
+    }
+  ]
+}

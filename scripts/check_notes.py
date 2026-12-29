@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Check every file in notes/. Exits 1 and says what to fix if something is wrong.
+
+  python3 scripts/check_notes.py            format, sources, names, wording
+  python3 scripts/check_notes.py --links    also open every web address (needs a network)
+
+On a Mac it also checks that manual pages and files named as sources exist, and that no
+statement repeats eight or more words in a row from the manual page it cites.
+"""
+import concurrent.futures, json, pathlib, re, subprocess, sys, urllib.request
+from common import ROOT, datasets, man_reference
+
+BASES = {"man", "apple", "system", "observed", "research", "reported"}
+APPLE = re.compile(r"https://([\w-]+\.)*apple\.com/")
+# Words that a source can rarely support, or that turn a permission into an accusation.
+AVOID = re.compile(r"\b(spy|spies|spying|spyware|bloatware|secretly|probably|presumably|simply disable|you should disable|safe to disable)\b", re.I)
+NO_FILE = {"kernel_task", "launchd", "usbmuxd"}  # real programs without a job file on the sealed volume
+
+
+def problems(path, names):
+    try:
+        note = json.loads(path.read_text())
+    except ValueError as error:
+        return [f"is not valid JSON: {error}"]
+    if not isinstance(note, dict):
+        return ["must be one JSON object"]
+    out = []
+    if extra := set(note) - {"program", "statements", "unknown"}:
+        out.append(f"has unknown fields: {', '.join(sorted(extra))}")
+    if note.get("program") != path.stem:
+        out.append(f'"program" must be "{path.stem}", the same as the file name')
+    if path.stem not in names | NO_FILE:
+        out.append("names a program that is in no build under data/")
+    statements = note.get("statements")
+    if not isinstance(statements, list) or not statements:
+        return out + ['"statements" must be a list with at least one statement']
+    if isinstance(statements[0], dict) and statements[0].get("basis") == "reported":
+        out.append("the first statement is the summary, so it cannot be something people report")
+    unknown = note.get("unknown", [])
+    if not isinstance(unknown, list) or not all(isinstance(u, str) and u.strip() for u in unknown):
+        out.append('"unknown" must be a list of sentences')
+    for i, s in enumerate(statements, 1):
+        if not isinstance(s, dict) or set(s) != {"text", "basis", "source"} or not all(isinstance(v, str) and v.strip() for v in s.values()):
+            out.append(f'statement {i} needs exactly "text", "basis" and "source", none empty')
+            continue
+        text, basis, source = s["text"], s["basis"], s["source"]
+        if basis not in BASES:
+            out.append(f"statement {i}: basis must be one of {', '.join(sorted(BASES))}")
+        if not 10 <= len(text) <= 320:
+            out.append(f"statement {i}: text must be 10 to 320 characters, it is {len(text)}")
+        if bad := AVOID.search(text):
+            out.append(f'statement {i}: avoid "{bad[0]}"; say what the source shows')
+        good = {"man": bool(man_reference(source)), "apple": bool(APPLE.match(source)), "system": source.startswith("cmd:"), "observed": source.startswith("cmd:"),
+                "research": source.startswith("https://"), "reported": source.startswith("https://")}.get(basis, True)
+        if not good:
+            out.append(f'statement {i}: "{source}" does not fit the basis "{basis}" (see CONTRIBUTING.md)')
+        elif sys.platform == "darwin":
+            out += [f"statement {i}: {p}" for p in local(text, source)]
+    return out
+
+
+def words(text):
+    return re.findall(r"[a-z0-9]+", text.lower())
+
+
+def local(text, source):
+    if reference := man_reference(source):
+        name, section = reference
+        file = next(pathlib.Path("/usr/share/man").glob(f"man*/{name}.{section}"), None)  # Apple files a few under the wrong section
+        if not file:
+            return [f"this Mac has no manual page {name}({section})"]
+        raw = subprocess.run(["mandoc", "-T", "ascii", file], capture_output=True, text=True).stdout
+        page, mine = words(re.sub(r".\x08|(?<=\w)-\n\s*", "", raw)), words(text)
+        runs = {tuple(page[i:i + 8]) for i in range(len(page) - 7)}
+        for i in range(len(mine) - 7):
+            if tuple(mine[i:i + 8]) in runs:
+                return [f'repeats the manual page: "{" ".join(mine[i:i + 8])}". Use your own words']
+    for file in re.findall(r"/System/Library/\S+", source if source.startswith("cmd:") else ""):
+        if not pathlib.Path(file).exists():
+            return [f"{file} does not exist on this Mac"]
+    return []
+
+
+def link_state(url):
+    # Stack Exchange turns scripts away from its pages but answers the same question through its API.
+    if m := re.fullmatch(r"https://apple\.stackexchange\.com/q/(\d+)", url):
+        url = f"https://api.stackexchange.com/2.3/questions/{m[1]}?site=apple&filter=total"
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (daemondex source check)"})
+    for _ in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=20) as answer:
+                return None if answer.status == 200 else f"status {answer.status}"
+        except Exception as error:
+            state = str(error)
+    return state
+
+
+def main():
+    names = {p["name"] for d in datasets() for p in d["programs"]}
+    files = sorted((ROOT / "notes").glob("*.json"))
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        found = [(f.name, p) for f, ps in zip(files, pool.map(lambda f: problems(f, names), files)) for p in ps]
+        print("\n".join(f"notes/{name}: {p}" for name, p in found) or f"{len(files)} notes, no problems.")
+        if "--links" in sys.argv:
+            urls = {}
+            for f in files:
+                for s in json.loads(f.read_text()).get("statements", []):
+                    if s["source"].startswith("http"):
+                        urls.setdefault(s["source"], []).append(f.stem)
+            services = json.loads((ROOT / "Sources/DaemondexCore/services.json").read_text())["services"]
+            for s in services:
+                if s["source"].startswith("http"):
+                    urls.setdefault(s["source"], []).append("services.json")
+            bad = [(u, state) for u, state in zip(urls, pool.map(link_state, urls)) if state]
+            # A site that refuses scripts is not a dead link; a person has to look.
+            refused = [b for b in bad if re.search(r"\b(403|429)\b", b[1])]
+            dead = [b for b in bad if b not in refused]
+            for url, state in refused:
+                print(f"look by hand: {url} ({state})")
+            for url, state in dead:
+                print(f"broken: {url} ({state}), used by {', '.join(urls[url])}")
+            print(f"{len(urls)} addresses, {len(dead)} broken, {len(refused)} refused the check.")
+            found += dead
+    sys.exit(bool(found))
+
+
+if __name__ == "__main__":
+    main()

@@ -49,7 +49,7 @@ def page(path, title, description, body, base, *, index=True, script=False, crum
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a class="home" href="{up or './'}">daemondex</a><nav aria-label="Site"><a href="{up}method/">How it is known</a></nav><a href="{REPO}">Source and data</a></header>
+<header class="top"><a class="home" href="{up or './'}">daemondex</a><nav aria-label="Site"><a href="{up}method/">How it is known</a> <a href="{REPO}">Source</a></nav></header>
 {body}
 <footer>{FOOT}</footer>
 {f'<script src="{up}app.js" type="module"></script>' if script else ''}
@@ -104,16 +104,22 @@ def front(d, N, counts, base):
             groups += (f'<section class="group"><div><h2>{title}</h2><p>{len(members)}. {text}</p></div><p class="names">'
                        + "\n".join(name_link(p, N.get(p["name"]), "", True) for p in members) + "</p></section>\n")
     extra = "\n".join(name_link(p, None, "", False) for p in sorted(helpers, key=by_name))
-    also = "Every name is one of them. The heavier the name, the more kinds of protected data it may use without asking you. Pick a kind to mark who may use it."
-    title = f"macOS runs {len(launchd)} programs in the background. This is all of them."
-    body = f"""<div class="lead"><h1 id="title" aria-live="polite">macOS ships {len(launchd)} background programs. This is all of them.</h1>
+    nofile = [n for n in N if n not in {p["name"] for p in d["programs"]}]
+    links = "\n".join(f'<a href="p/{n.lower()}/" data-d="{e(N[n]["statements"][0]["text"])}">{e(n)}</a>' for n in nofile)
+    also = "Each has a job file that tells macOS when to start it. The heavier the name, the more kinds of protected data it may use without asking you. Pick a kind to mark who may use it."
+    data = {"@context": "https://schema.org", "@type": "Dataset", "name": "daemondex: the background programs of macOS", "url": base + "/", "license": "https://opensource.org/license/mit",
+            "description": f"What starts each of {len(launchd)} background programs in macOS {d['macOS']['version']} ({d['macOS']['build']}), and which protected data its code signature lets it use.",
+            "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base}/data/{d['macOS']['build']}.json"}]}
+    body = f"""<div class="lead"><h1 id="title" aria-live="polite">{len(launchd)} programs stand ready in the background of macOS.</h1>
 <p id="also" data-plain="{also}">{also}</p></div>
 <main id="main">
 <div class="tools"><input id="q" type="search" placeholder="Find a name you saw" aria-label="Find a program by name" autocomplete="off" autocapitalize="off" spellcheck="false">
 {kinds_nav(counts, "")}</div>
-{groups}<details class="group"><summary>And {len(helpers):,} XPC services and app extensions</summary><p class="names">{extra}</p></details>
+{groups}<section class="group aside"><div><h2>Not started by a job file here</h2><p>Names you may see in Activity Monitor all the same.</p></div><p class="names">{links}</p></section>
+<details class="group"><summary>And {len(helpers):,} XPC services and app extensions</summary><p class="names">{extra}</p></details>
 </main>
-<div class="reader" aria-hidden="true"><b></b><i></i><span></span></div>"""
+<div class="reader" aria-hidden="true"><b></b><i></i><span></span></div>
+<script type="application/ld+json">{json.dumps(data).replace("<", chr(92) + "u003c")}</script>"""
     return page("", f"The {len(launchd)} background programs of macOS, explained from the system itself",
                 f"What each of the {len(launchd)} background programs in macOS {d['macOS']['version']} does, what starts it, and what it may access without asking you. Every statement has a source.",
                 body, base, script=True)
@@ -124,27 +130,32 @@ def statement_html(s, up, cls=""):
     return f'<p{cls}>{e(s["text"])}<span class="src">{label}{source_html(s["source"], up)}</span></p>'
 
 
+def row(title, inner):
+    return f'<section class="row"><h2>{title}</h2><div>{inner}</div></section>'
+
+
+def said_and_unknown(note, up):
+    said = [s for s in (note or {}).get("statements", []) if s["basis"] == "reported"]
+    return ((row("People report", "".join(statement_html(s, up) for s in said)) if said else "")
+            + (row("Not known", "".join(f'<p class="unknown">{e(u)}</p>' for u in note["unknown"])) if (note or {}).get("unknown") else ""))
+
+
+def told(note, up):
+    return "".join(statement_html(s, up, ' class="say"' if i == 0 else "") for i, s in enumerate(s for s in (note or {}).get("statements", []) if s["basis"] != "reported"))
+
+
 def program_page(p, note, d, base):
     path, up = f"p/{p['id']}/", "../../"
     may = access(p)
     raw = [a["service"] for a in p["access"] if a["service"] not in {s["service"] for s in SERVICES}]
     out = [f'<main id="main" class="page"><h1>{e(p["name"])}</h1><p class="where"><code>{e(p["path"])}</code></p>']
-    row = lambda title, inner: out.append(f'<section class="row"><h2>{title}</h2><div>{inner}</div></section>')
-
-    told = [s for s in (note or {}).get("statements", []) if s["basis"] != "reported"]
-    said = [s for s in (note or {}).get("statements", []) if s["basis"] == "reported"]
     edit = f"{REPO}/edit/main/notes/{urllib.parse.quote(p['name'])}.json" if note else f"{REPO}/blob/main/CONTRIBUTING.md"
-    if told:
-        row("What it does", "".join(statement_html(s, up, ' class="say"' if i == 0 else "") for i, s in enumerate(told)))
+    if note:
+        out.append(row("What it does", told(note, up)))
     else:
         line = p.get("manPage", {}).get("line")
         inner = (f'<p class="say">“{e(line)}”<span class="src">That is all its one-line description says. {source_html("man:%s(%s)" % (p["name"], p["manPage"]["section"]), up)}</span></p>' if line else "")
-        row("What it does", inner + f'<p class="unknown">{"No fuller explanation with a source yet." if line else "Unknown. Nobody has written an explanation with a source yet."} <a href="{edit}">Add one</a>, it is one small text file.</p>')
-    if said:
-        row("People report", "".join(statement_html(s, up) for s in said))
-    if (note or {}).get("unknown"):
-        row("Not known", "".join(f'<p class="unknown">{e(u)}</p>' for u in note["unknown"]))
-
+        out.append(row("What it does", inner + f'<p class="unknown">{"No fuller explanation with a source yet." if line else "Unknown. Nobody has written an explanation with a source yet."} <a href="{edit}">Add one</a>, it is one small text file.</p>'))
     if p["kind"] == "launchd":
         inner = ""
         for j in p["jobs"]:
@@ -168,12 +179,12 @@ def program_page(p, note, d, base):
             if j["limits"]:
                 inner += f'<p class="soft">Limited by {e("; ".join(j["limits"]))}</p>'
             inner += f'<span class="src">Read from <code>{e(j["file"])}</code></span>'
-        row("What starts it", inner)
+        starts = row("What starts it", inner)
     else:
         b = p.get("bundle", {})
         text = ("It is an XPC service. launchd starts it when a program that is allowed to use it connects to it." if p["kind"] == "xpc"
                 else "It is an app extension" + (f' for <code>{e(b["extensionPoint"])}</code>' if b.get("extensionPoint") else "") + ". The system starts it when something uses that kind of extension.")
-        row("What starts it", f'<p>{text}</p>' + (f'<span class="src">Bundle identifier <code>{e(b["identifier"])}</code></span>' if b.get("identifier") else ""))
+        starts = row("What starts it", f'<p>{text}</p>' + (f'<span class="src">Bundle identifier <code>{e(b["identifier"])}</code></span>' if b.get("identifier") else ""))
 
     state = {"missing": "The job file names a program that this build does not contain.", "unreadable": "Unknown. Only the root user can read this file, and daemondex does not run as root.",
              "unsigned": "Nothing of its own. It is a script with no code signature of its own to carry permissions.",
@@ -181,22 +192,22 @@ def program_page(p, note, d, base):
     if state:
         inner = f"<p>{state}</p>"
     else:
-        items = "".join(f'<li><a href="{up}access/{s["key"]}/"><b>{e(s["title"])}</b></a>: {e(s["phrase"])}{" <span class=soft>(macOS can override this one)</span>" if how == "overridable" else ""}</li>' for s, how in may)
+        items = "".join(f'<li><a href="{up}access/{s["key"]}/"><mark>{e(s["title"])}</mark></a> {e(s["phrase"])}{" <span class=soft>(macOS can override this one)</span>" if how == "overridable" else ""}</li>' for s, how in may)
         items += "".join(f'<li><code>{e(r)}</code> <span class="soft">no public explanation found</span></li>' for r in raw)
         inner = f"<ul>{items}</ul><p>Its code signature pre-approves these, so macOS does not ask you first. That is permission, not proof that it uses them.</p>" if items else "<p>Its code signature pre-approves no protected data. It can still reach data through other programs, or through other kinds of permission.</p>"
         if p["unrecognisedAccess"]:
             inner += f'<p class="soft">It also lists <code>{e(", ".join(p["unrecognisedAccess"]))}</code>, a name that does not appear in this build\'s privacy system, <code>tccd</code>. What that does is unknown.</p>'
         inner += f'<span class="src">Read from its entitlements. <a href="{up}method/#entitlements">What that means</a></span>'
-    row("What it may access without asking you", inner)
+    out += [row("What it may access without asking you", inner), said_and_unknown(note, up), starts]
 
     if p["entitlements"]:
-        row("Everything it is entitled to", f'<details><summary>{len(p["entitlements"])} entitlements</summary><pre>{e(json.dumps(p["entitlements"], indent=1, sort_keys=True))}</pre></details>')
+        out.append(row("Everything it is entitled to", f'<details><summary>{len(p["entitlements"])} entitlements</summary><pre>{e(json.dumps(p["entitlements"], indent=1, sort_keys=True))}</pre></details>'))
     q = re.sub(r"([ ()&'])", r"\\\1", p["path"])
     commands = f"daemondex {p['name'] if ' ' not in p['name'] else chr(39) + p['name'] + chr(39)}\ncodesign -d --entitlements - {q}"
-    commands += "".join(f"\nplutil -p {j['file']}" for j in p["jobs"]) + (f"\nman {p['manPage']['section']} {p['name']}" if "manPage" in p else "")
-    row("Check it yourself", f"<pre>{e(commands)}</pre>")
+    commands += "".join(f"\nplutil -p {j['file']}" for j in p["jobs"]) + (f"\nman {p['name']}" if "manPage" in p else "")
+    out.append(row("Check it yourself", f"<pre>{e(commands)}</pre>"))
     if note:
-        row("Wrong or incomplete?", f'<p><a href="{edit}">Edit this text</a>. It is one small file, and every statement needs a source.</p>')
+        out.append(row("Wrong or incomplete?", f'<p><a href="{edit}">Edit this text</a>. It is one small file, and every statement needs a source.</p>'))
     out.append("</main>")
 
     description = about(p, note) or f"{p['name']} is a background program in macOS."
@@ -266,9 +277,8 @@ def main():
     for name, note in N.items():  # names people see that are not files, such as kernel_task
         if name not in names:
             path = f"p/{name.lower()}/"
-            body = (f'<main id="main" class="page"><h1>{e(name)}</h1><section class="row"><h2>What it does</h2><div>'
-                    + "".join(statement_html(s, "../../", ' class="say"' if i == 0 else "") for i, s in enumerate(note["statements"])) + "</div></section>"
-                    + (f'<section class="row"><h2>Not known</h2><div>{"".join(f"<p class=unknown>{e(u)}</p>" for u in note["unknown"])}</div></section>' if note.get("unknown") else "") + "</main>")
+            body = (f'<main id="main" class="page"><h1>{e(name)}</h1><p class="where">No job file on the sealed system volume names this program, so there are no extracted facts to show.</p>'
+                    + row("What it does", told(note, "../../")) + said_and_unknown(note, "../../") + "</main>")
             pages[path] = page(path, f"{name} on macOS: what it is", note["statements"][0]["text"], body, base)
     for s in SERVICES:
         if counts[s["key"]]:

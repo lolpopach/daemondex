@@ -1,0 +1,10 @@
+{
+  "program": "screensharingd",
+  "statements": [
+    {
+      "text": "Accepts Screen Sharing connections. It is used only when Screen Sharing or Remote Management is on.",
+      "basis": "man",
+      "source": "man:screensharingd(8)"
+    }
+  ]
+}

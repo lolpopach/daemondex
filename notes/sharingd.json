@@ -1,0 +1,10 @@
+{
+  "program": "sharingd",
+  "statements": [
+    {
+      "text": "Runs AirDrop, Handoff, Instant Hotspot and connections to shared computers.",
+      "basis": "man",
+      "source": "man:sharingd(8)"
+    }
+  ]
+}

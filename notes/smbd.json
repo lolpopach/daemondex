@@ -1,0 +1,10 @@
+{
+  "program": "smbd",
+  "statements": [
+    {
+      "text": "Shares files from this Mac with other computers over SMB.",
+      "basis": "man",
+      "source": "man:smbd(8)"
+    }
+  ]
+}

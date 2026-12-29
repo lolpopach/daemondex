@@ -1,0 +1,10 @@
+{
+  "program": "Spotlight",
+  "statements": [
+    {
+      "text": "The search window that opens with Command-Space. The index behind it is built by other programs, such as mds.",
+      "basis": "apple",
+      "source": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac"
+    }
+  ]
+}
