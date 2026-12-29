@@ -14,7 +14,7 @@ text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="22" y="115"><tspan class="b">What it does</tspan></text>
 <text x="22" y="134"><tspan>  Analyses pictures and reads the text in them. That is heavy work, so it normally waits</tspan></text>
 <text x="22" y="153"><tspan>  for a moment when it disturbs you little.</tspan></text>
-<text x="22" y="172"><tspan class="d">    In plain words (our reading) of:</tspan></text>
+<text x="22" y="172"><tspan class="d">    In plain words (our reading). The source says:</tspan></text>
 <text x="22" y="191"><tspan>    “Image analysis and text extraction performed by CGPDFServices and mediaanalysisd …</tspan></text>
 <text x="22" y="210"><tspan>    are computationally intensive, and normally deferred until they can be performed with</tspan></text>
 <text x="22" y="229"><tspan>    minimal disruption to the user.”</tspan></text>
@@ -55,6 +55,6 @@ text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="22" y="894"><tspan class="d">  Pre-approved in its code signature. Permission, not proof that it does so.</tspan></text>
 <text x="22" y="913"></text>
 <text x="22" y="932"><tspan class="b">Right now</tspan></text>
-<text x="22" y="951"><tspan>  Running as you, process 1249, up 06-03:22:44, 0.0% CPU, 52 MB resident memory</tspan></text>
+<text x="22" y="951"><tspan>  Running as you, process 1249, up 06-03:24:31, 0.0% CPU, 81 MB resident memory</tspan></text>
 </g>
 </svg>
