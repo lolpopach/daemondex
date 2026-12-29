@@ -2,7 +2,8 @@
   "program": "coresymbolicationd",
   "statements": [
     {
-      "text": "Keeps a cache of the names of functions in system libraries.",
+      "quote": "coresymbolicationd manages the system cache of symbol information for OS libraries.",
+      "plain": "Symbols are the names of the functions in a program. This program keeps those of macOS ready for tools that need them.",
       "basis": "man",
       "source": "man:coresymbolicationd(8)"
     }

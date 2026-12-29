@@ -2,17 +2,13 @@
   "program": "com.apple.WebKit.GPU",
   "statements": [
     {
-      "text": "The GPU process of WebKit, the web engine used by Safari and other apps. WebKit's guide mentions it without saying what it does.",
-      "basis": "research",
-      "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md",
-      "date": "undated",
-      "also": {
-        "basis": "system",
-        "source": "cmd:ls /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices"
-      }
+      "quote": "com.apple.WebKit.GPU.xpc",
+      "plain": "The GPU process of WebKit, the web engine of Safari. GPU stands for the graphics processor.",
+      "basis": "system",
+      "source": "cmd:ls /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices"
     }
   ],
   "unknown": [
-    "A page that lists its exact duties."
+    "What it does. WebKit's own guide mentions a GPU process without explaining it."
   ]
 }

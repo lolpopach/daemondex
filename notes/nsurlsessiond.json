@@ -2,19 +2,23 @@
   "program": "nsurlsessiond",
   "statements": [
     {
-      "text": "Carries out uploads and downloads in the background for programs that have asked for that.",
+      "quote": "nsurlsessiond is a per-user daemon that performs tasks for background-configured NSURLSessions.",
+      "plain": "Downloads and uploads in the background for other programs.",
       "basis": "man",
-      "source": "man:nsurlsessiond(8)",
-      "also": {
-        "basis": "apple",
-        "source": "https://developer.apple.com/documentation/foundation/urlsessionconfiguration/background(withidentifier:)"
-      }
+      "source": "man:nsurlsessiond(8)"
     },
     {
-      "text": "One person asked in 2015 how to find out what it was downloading, over 400 MB at a time. For another it was a WhatsApp backup in iCloud.",
+      "quote": "But still nsurlsessiond downloads over 400 MBs every time it runs",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/205249",
       "date": "2015-09"
+    },
+    {
+      "quote": "every time WhatsApp backs up, the WHOLE file is re-downloaded, from what I can see. This is what nsurlsessiond is doing.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/205249",
+      "date": "2016-05",
+      "macOS": "10.11"
     }
   ]
 }

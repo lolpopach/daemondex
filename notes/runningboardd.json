@@ -2,7 +2,8 @@
   "program": "runningboardd",
   "statements": [
     {
-      "text": "Keeps processes in the state that other programs have asked for, for as long as they ask.",
+      "quote": "runningboardd is a daemon that manages process assertions to ensure those processes are kept in the appropriate state while assertions are in effect.",
+      "plain": "Keeps programs in the state that was asked for. An assertion is such a request, for example to stay awake while work is unfinished.",
       "basis": "man",
       "source": "man:runningboardd(8)"
     }

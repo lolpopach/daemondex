@@ -2,7 +2,8 @@
   "program": "audiomxd",
   "statements": [
     {
-      "text": "Decides where sound goes when several of your Apple devices are near each other.",
+      "quote": "audiomxd is a daemon that manages audio route arbitration on macOS along with other nearby Apple devices such as iPhones and iPads.",
+      "plain": "Works out where sound should go, together with nearby Apple devices.",
       "basis": "man",
       "source": "man:audiomxd(1)"
     }

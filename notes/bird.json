@@ -2,12 +2,19 @@
   "program": "bird",
   "statements": [
     {
-      "text": "One of the programs behind Documents in the Cloud, the feature that keeps documents in iCloud.",
+      "quote": "bird is one of the system daemons backing the Documents in the Cloud feature.",
+      "plain": "One of the programs behind keeping documents in iCloud.",
       "basis": "man",
       "source": "man:bird(8)"
     },
     {
-      "text": "In 2016 one person found it using more than 150% of a processor core without a break. It kept failing to upload one item to iCloud Drive, and stopped once that item's folder was gone.",
+      "quote": "iCloud Drive Bird Service always running",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/222859",
+      "date": "2016-01"
+    },
+    {
+      "quote": "I got rid of the problem by removing the folder that contained the file over the terminal.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/222859",
       "date": "2016-01"

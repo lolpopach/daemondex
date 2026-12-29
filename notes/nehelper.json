@@ -2,7 +2,8 @@
   "program": "nehelper",
   "statements": [
     {
-      "text": "Hands out the configuration of Apple's Network Extension framework to the programs that use it, and applies changes to it.",
+      "quote": "It is responsible for vending the Network Extension configuration to Network Extension clients and applying changes to the Network Extension configuration.",
+      "plain": "Hands out and changes the settings of network extensions, such as VPNs and content filters.",
       "basis": "man",
       "source": "man:nehelper(8)"
     }

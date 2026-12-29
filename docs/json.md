@@ -9,7 +9,7 @@
 | `schema` | 1 |
 | `macOS` | `version`, `build`, `architecture` (the code-signature slice that was read) |
 | `program` | the facts, see below. Missing for names without a file, such as `kernel_task` |
-| `note` | the file from `notes/`: `program`, `statements`, `unknown`. A statement has `text`, `basis`, `source`; for forum posts and research also `date` (`2016-01`, `2016` or `undated`) and, if known, `macOS`, the version it is about; and sometimes `also`, a second source with the same fields except `text`. Missing if there is none |
+| `note` | the file from `notes/`: `program`, `statements`, `unknown`. A statement has `quote`, the exact words of its `source`, and `basis`; often `plain`, this project's reading of it in plain words; for forum posts and research also `date` (`2016-01`, `2016` or `undated`) and, if known, `macOS`, the version it is about. Missing if there is none |
 | `running` | one entry per process: `pid`, `user`, `cpuPercent` and `residentBytes` from `ps`, `elapsed`, `path` |
 
 ### `program`

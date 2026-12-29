@@ -2,7 +2,7 @@
   "program": "findmydeviced",
   "statements": [
     {
-      "text": "Runs Find My for this Mac.",
+      "quote": "findmydeviced is the daemon for Find My Mac.",
       "basis": "man",
       "source": "man:findmydeviced(8)"
     }

@@ -2,18 +2,20 @@
   "program": "WindowServer",
   "statements": [
     {
-      "text": "Manages windows, combines what they show into the picture on your screen, and routes events.",
+      "quote": "WindowServer is a system daemon that provides various UI services such as window management, content compositing, and event routing.",
+      "plain": "Puts together what you see on screen from the windows of all programs, and passes clicks and keys on to them.",
       "basis": "man",
       "source": "man:WindowServer(8)"
     },
     {
-      "text": "It runs from the moment the login window appears until the Mac shuts down, and is normally near the top of Activity Monitor's lists.",
+      "quote": "Open Activity Monitor, and you'll see WindowServer close to the top of the lists of CPU, Memory and Energy users",
       "basis": "research",
       "source": "https://eclecticlight.co/2025/12/13/explainer-windowserver-2/",
-      "date": "2025-12"
+      "date": "2025-12",
+      "macOS": "26"
     },
     {
-      "text": "One person asked in 2020 why it used 10 to 20% of the processor with little else running. The answers name different causes, such as the scaling of an external display.",
+      "quote": "WindowServer is eating a lot of CPU, idling at 10-20%-ish even with nothing much running.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/390492",
       "date": "2020-05",

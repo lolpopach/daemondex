@@ -2,7 +2,8 @@
   "program": "securityd",
   "statements": [
     {
-      "text": "Controls access to keychain items and cryptographic work, to keep private keys out of other programs' memory.",
+      "quote": "Access to keychain items is routed through securityd to enforce access controls and to keep private keys out of user process address space.",
+      "plain": "Guards the keychain, which keeps passwords and keys. Private keys stay out of the memory of other programs.",
       "basis": "man",
       "source": "man:securityd(1)"
     }

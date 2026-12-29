@@ -2,14 +2,17 @@
   "program": "com.apple.WebKit.WebContent",
   "statements": [
     {
-      "text": "Loads and runs the content of web pages. Each tab in Safari typically has its own process, to keep every tab responsive and to protect websites from one another.",
+      "quote": "This process loads & runs code loaded from websites.",
+      "plain": "Runs web pages in Safari and other apps that use WebKit, Apple's web engine.",
       "basis": "research",
       "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md",
-      "date": "undated",
-      "also": {
-        "basis": "system",
-        "source": "cmd:ls /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices"
-      }
+      "date": "undated"
+    },
+    {
+      "quote": "Each tab in Safari typically has its own WebContent process.",
+      "basis": "research",
+      "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md",
+      "date": "undated"
     }
   ]
 }

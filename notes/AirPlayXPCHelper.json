@@ -2,12 +2,13 @@
   "program": "AirPlayXPCHelper",
   "statements": [
     {
-      "text": "Publishes services named for AirPlay and for media \"endpoints\", such as an endpoint picker.",
+      "quote": "\"com.apple.coremedia.endpointpicker.xpc\" => true",
+      "plain": "Its job file offers services whose names mention media \"endpoints\".",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.AirPlayXPCHelper.plist"
     }
   ],
   "unknown": [
-    "Apple does not document it."
+    "What it does. Apple does not document it. The name points to AirPlay, but a name is not evidence."
   ]
 }

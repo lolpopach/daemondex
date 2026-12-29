@@ -2,16 +2,13 @@
   "program": "cloudd",
   "statements": [
     {
-      "text": "The background program behind CloudKit, which apps use to store data in iCloud.",
+      "quote": "cloudd is the system daemon backing the CloudKit feature.",
+      "plain": "The program behind CloudKit, which apps use to keep data in iCloud.",
       "basis": "man",
-      "source": "man:cloudd(8)",
-      "also": {
-        "basis": "apple",
-        "source": "https://developer.apple.com/documentation/cloudkit"
-      }
+      "source": "man:cloudd(8)"
     },
     {
-      "text": "One person asked in 2015 why it kept asking for the password of the Local Items keychain. After a restart the request was gone.",
+      "quote": "Cloudd wants to use the \"Local items\" keychain",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/172247",
       "date": "2015-02"

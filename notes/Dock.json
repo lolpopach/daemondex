@@ -2,14 +2,14 @@
   "program": "Dock",
   "statements": [
     {
-      "text": "Shows the Dock.",
+      "quote": "Provides the Dock interface for the system",
       "basis": "man",
       "source": "man:Dock(8)"
     },
     {
-      "text": "The description in its manual page begins with \"Dock dock goose\".",
-      "basis": "system",
-      "source": "cmd:man Dock"
+      "quote": "Dock dock goose",
+      "basis": "man",
+      "source": "man:Dock(8)"
     }
   ]
 }

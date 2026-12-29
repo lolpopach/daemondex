@@ -2,12 +2,13 @@
   "program": "PowerChime",
   "statements": [
     {
-      "text": "launchd can start it when the power source changes.",
+      "quote": "/System/Library/CoreServices/PowerChime.app/Contents/MacOS/PowerChime",
+      "plain": "One of the programs in CoreServices, a folder of programs that belong to macOS itself.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.powerchime.plist"
     }
   ],
   "unknown": [
-    "Apple does not document it. The name points to the sound a Mac makes when the charger is connected."
+    "What it does. Apple does not document it. The name points to the sound a Mac makes when the charger is connected."
   ]
 }

@@ -2,15 +2,22 @@
   "program": "UserEventAgent",
   "statements": [
     {
-      "text": "Loads system plug-ins that watch for events launchd cannot see itself.",
+      "quote": "a daemon that loads system-provided plugins to handle high-level system events which cannot be monitored directly by launchd(8)",
+      "plain": "Watches for events that launchd, the program that starts others, cannot see itself.",
       "basis": "man",
       "source": "man:UserEventAgent(8)"
     },
     {
-      "text": "One person asked in 2015 why it used 100% of the processor for 10 to 30 minutes at a time. In the accepted answer, from someone else, the driver of a Wacom tablet seemed to be the cause.",
+      "quote": "The activity monitor tells me, that this is because of the UserEventAgent, which runs with 100% CPU usage.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/221091",
       "date": "2015-12"
+    },
+    {
+      "quote": "In my case it seemed to be the Wacom tablet driver.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/221091",
+      "date": "2016-03"
     }
   ]
 }

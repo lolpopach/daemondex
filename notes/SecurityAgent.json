@@ -2,7 +2,8 @@
   "program": "SecurityAgent",
   "statements": [
     {
-      "text": "Shows the window that asks you to authorise something, and handles what you enter there.",
+      "quote": "It is responsible for displaying Authorization Services prompts, processing user input and performing user-mode tasks.",
+      "plain": "Shows the window that asks for your password or approval, and handles what you enter.",
       "basis": "man",
       "source": "man:SecurityAgent(8)"
     }

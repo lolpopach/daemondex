@@ -2,12 +2,13 @@
   "program": "spindump",
   "statements": [
     {
-      "text": "Records what programs were doing when one stopped responding and was forced to quit.",
+      "quote": "spindump is used by various system components to create reports when an unresponsive application is force quit.",
+      "plain": "Writes a report when an app that stopped responding is forced to quit.",
       "basis": "man",
       "source": "man:spindump(8)"
     },
     {
-      "text": "One person wrote in 2017 that it blocked an old Mac for almost 10 minutes when an app was slow to open, and later that it had stopped doing so for that app.",
+      "quote": "the spindump kicks in, completely disabling the machine for close to 10 minutes",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/308507",
       "date": "2017-12"

@@ -2,12 +2,20 @@
   "program": "distnoted",
   "statements": [
     {
-      "text": "Passes announcements between programs, so one can tell many that something happened.",
+      "quote": "distnoted provides distributed notification services.",
+      "plain": "Passes on short messages from one program to all others that asked for them. These are not the notifications you see on screen.",
       "basis": "man",
       "source": "man:distnoted(8)"
     },
     {
-      "text": "One person wrote in 2013 that it took a full processor core and a lot of memory a few times a day. Another found that it calmed down when they quit Emacs.",
+      "quote": "Sometimes I see a distnoted process suddenly spin up and chew up 100% CPU (on one core) and a ton of memory",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/111197",
+      "date": "2013-11",
+      "macOS": "10.9"
+    },
+    {
+      "quote": "I've found that the distnoted process calms down within seconds after I quit out of Emacs.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/111197",
       "date": "2013-11",

@@ -1,6 +1,6 @@
 # Accuracy record
 
-Dataset 26C91, checked 2026-12-30 by the same AI that wrote it. An independent check is still missing.
+Dataset 26C91, checked 2026-12-30 by the AI that wrote it. A second AI model also counted programs and access entries itself, from the job files and `codesign`, and got the same numbers. No person has checked it yet.
 
 ## Extracted facts
 
@@ -18,24 +18,23 @@ What was wrong:
 - **7 manual pages were missed**, because Apple files a few section 8 pages in the folder for section 1. One page was wrongly assigned: the app extension `Sharing` is not `sharing(8)`.
 - **2 programs quoted template text** as their description. `remindd(8)` and `arkitd(8)` are blank templates.
 
+- **Turned-off programs were listed as running.** 30 programs are turned off in every job file, and 13 depend on a feature flag. They now have their own groups.
+- **Some access was not certain.** A few entries are also covered by an entitlement named after a prompt. They are named, but no longer counted: contacts went from 112 to 110, photos from 42 to 41.
+
 What this cannot show: whether both readings share a misunderstanding of a job file key. The meanings follow `launchd.plist(5)`; keys it does not document are shown as written.
 
 ## Notes
 
-**Independent check, 2026-12-30.** A different AI model compared all 219 statements of the first version with their sources: 155 supported, 61 said more than the source, 2 were wrong, 1 was not in its source. That is 64 of 219, or 29%. The author's own rereading before that had found far fewer. Three "not known" entries were also wrong, because a manual page existed.
+Every statement is a quote: the exact words of its source, or the exact line of a system file. A script looks each one up. It also requires that the source names the program, and for forum posts that the quoted post was written in the month given.
 
-What caused them, and what stops them now:
-
-- **Old forum posts written as present facts** (27 of the 64). Every forum, news and research source now has a date, shown on the page and in the command. The check refuses a report without its year in the sentence.
-- **Explanations added from general knowledge**, true or not, under a source that does not contain them. A statement can now cite a second source; what was found to have no source was taken out.
-- **Manual pages overlooked.** The check fails if macOS has a manual page for a program and its note does not cite it.
-
-**New sample after the corrections.** 60 of the 213 statements, chosen at random and compared with their reopened sources by the AI that wrote them:
-
-| statements | false | more than the source |
+| on 2026-12-30, macOS 27.3.1 (26C91) | quotes | found word for word |
 |---|---|---|
-| 60 | 1 | 7 |
+| manual pages and system files on this Mac | 156 | 156 |
+| web pages | 63 | 63 |
+| not checked by the script | 0 | |
 
-That is 8 of 60, or 13%. False: the order of two log lines in the `spotlightknowledged` note. More than the source, for example: "clicks and keys" in the `WindowServer` note, where the manual page says events. All eight were corrected, but the rest of the notes were not sampled, so expect a similar share there. Please report what you find.
+`python3 scripts/check_notes.py --links` repeats this. Without `--links`, or on a Mac with another build, it says which quotes it skipped. Quotation marks, dashes and line breaks are treated as equal, and "…" marks words left out.
 
-`python3 scripts/check_notes.py --links` opens all cited addresses. On 2026-12-30: 0 broken.
+**What this does not prove.** A quote can be exact and its source wrong or out of date. 137 statements also have a line "In plain words (our reading)". It explains terms and may rest on general knowledge, and no script can check it. If the two disagree, trust the quote, and please report it.
+
+**Why it is built this way.** The first version said everything in its own words. Two independent checks by another AI model found that 64 of 219 statements, and after rewording 74 of 213, said more than their source or were wrong. Many were helpful explanations that the source did not contain. So the words of the source and our explanation are now kept apart.

@@ -2,7 +2,7 @@
   "program": "WiFiAgent",
   "statements": [
     {
-      "text": "Performs Wi-Fi tasks on behalf of airportd.",
+      "quote": "WiFiAgent is the User Agent to perform Wi-Fi tasks on behalf of airportd(8).",
       "basis": "man",
       "source": "man:WiFiAgent(8)"
     }

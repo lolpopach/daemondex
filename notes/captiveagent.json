@@ -2,7 +2,8 @@
   "program": "captiveagent",
   "statements": [
     {
-      "text": "Checks whether a network has a web page where you must log in, and can log in and out there.",
+      "quote": "This daemon issues HTTP requests to determine whether the network contains a captive web portal.",
+      "plain": "Checks whether a network first wants you to log in on a web page, as in many hotels.",
       "basis": "man",
       "source": "man:captiveagent(8)"
     }

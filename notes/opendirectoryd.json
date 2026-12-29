@@ -2,7 +2,8 @@
   "program": "opendirectoryd",
   "statements": [
     {
-      "text": "Lets macOS look up users and groups, in the database on this Mac or in a network directory such as Active Directory. Its modules also verify and change passwords.",
+      "quote": "is a launchd(8) job for client access to local or remote directory systems",
+      "plain": "Lets programs look up users and groups, kept on this Mac or on a server of an organisation.",
       "basis": "man",
       "source": "man:opendirectoryd(8)"
     }

@@ -2,14 +2,10 @@
   "program": "coreauthd",
   "statements": [
     {
-      "text": "Handles requests to confirm it is you, and shows the window for it.",
+      "quote": "provides LocalAuthentication services. It maintains the authenticated contexts and presents the authentication user interface.",
+      "plain": "Serves apps that ask you to confirm it is you, for example with Touch ID, and shows what you see then.",
       "basis": "man",
       "source": "man:coreauthd(8)"
-    },
-    {
-      "text": "The framework it serves lets apps use biometrics or a passphrase.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/documentation/localauthentication"
     }
   ]
 }

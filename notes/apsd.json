@@ -2,7 +2,8 @@
   "program": "apsd",
   "statements": [
     {
-      "text": "The background program for the Apple Push Notification service.",
+      "quote": "ApplePushService daemon for Apple Push Notification service.",
+      "plain": "Belongs to Apple's push notification service, through which apps receive messages from their servers.",
       "basis": "man",
       "source": "man:apsd(8)"
     }

@@ -2,7 +2,7 @@
   "program": "duetexpertd",
   "statements": [
     {
-      "text": "The manual page says only that it \"powers personalized system experiences\".",
+      "quote": "duetexpertd powers personalized system experiences.",
       "basis": "man",
       "source": "man:duetexpertd(8)"
     }

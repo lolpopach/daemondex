@@ -2,7 +2,7 @@
   "program": "fontd",
   "statements": [
     {
-      "text": "Makes fonts available to programs.",
+      "quote": "fontd is a system daemon which makes fonts available to the system.",
       "basis": "man",
       "source": "man:fontd(8)"
     }

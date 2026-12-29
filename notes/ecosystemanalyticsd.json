@@ -2,7 +2,13 @@
   "program": "ecosystemanalyticsd",
   "statements": [
     {
-      "text": "Works out which Apple interfaces the apps from other developers use. Its manual page says the reports help Apple improve its products.",
+      "quote": "ecosystemanalyticsd analyzes 3rd party applications to determine API usage.",
+      "plain": "Works out which ready-made functions of the system the apps from other developers use.",
+      "basis": "man",
+      "source": "man:ecosystemanalyticsd(8)"
+    },
+    {
+      "quote": "The reports are used by Apple to improve its products.",
       "basis": "man",
       "source": "man:ecosystemanalyticsd(8)"
     }

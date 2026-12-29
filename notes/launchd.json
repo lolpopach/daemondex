@@ -2,7 +2,13 @@
   "program": "launchd",
   "statements": [
     {
-      "text": "The first process macOS starts. It starts, watches and stops background programs, where possible only when one is needed.",
+      "quote": "launchd manages processes, both for the system as a whole and for individual users.",
+      "plain": "Starts and looks after the programs that run in the background.",
+      "basis": "man",
+      "source": "man:launchd(8)"
+    },
+    {
+      "quote": "During boot launchd is invoked by the kernel to run as the first process on the system",
       "basis": "man",
       "source": "man:launchd(8)"
     }

@@ -2,7 +2,8 @@
   "program": "naturallanguaged",
   "statements": [
     {
-      "text": "Checks text on behalf of apps that ask for it.",
+      "quote": "Handles post editing requests from applications to check user text.",
+      "plain": "Checks text that you wrote, when an app asks for it.",
       "basis": "man",
       "source": "man:naturallanguaged(8)"
     }

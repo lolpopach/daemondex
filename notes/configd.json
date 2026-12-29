@@ -2,7 +2,8 @@
   "program": "configd",
   "statements": [
     {
-      "text": "Keeps the current and wanted settings of the system, such as the network, and tells programs when they change.",
+      "quote": "configd maintains data reflecting the desired and current state of the system, provides notifications to applications when this data changes",
+      "plain": "Keeps a record of how the system is set up and how it should be, and tells programs when that changes.",
       "basis": "man",
       "source": "man:configd(8)"
     }

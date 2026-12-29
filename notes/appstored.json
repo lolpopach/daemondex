@@ -2,7 +2,7 @@
   "program": "appstored",
   "statements": [
     {
-      "text": "Supports the App Store.",
+      "quote": "appstored provides support for App Store.",
       "basis": "man",
       "source": "man:appstored(8)"
     }

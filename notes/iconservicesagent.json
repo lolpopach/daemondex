@@ -2,7 +2,8 @@
   "program": "iconservicesagent",
   "statements": [
     {
-      "text": "Draws the icons you see for apps and files.",
+      "quote": "iconservicesagent is used by the system read icon resources such as icns files and generate icon images for display.",
+      "plain": "Draws icons for the screen from the files that contain them.",
       "basis": "man",
       "source": "man:iconservicesagent(1)"
     }

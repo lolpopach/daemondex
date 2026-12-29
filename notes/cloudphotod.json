@@ -2,7 +2,7 @@
   "program": "cloudphotod",
   "statements": [
     {
-      "text": "The agent for iCloud Photos, responsible for everything that iCloud Photos does.",
+      "quote": "It is responsible for all iCloud Photos activity.",
       "basis": "man",
       "source": "man:cloudphotod(8)"
     }

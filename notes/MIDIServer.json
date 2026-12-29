@@ -2,7 +2,8 @@
   "program": "MIDIServer",
   "statements": [
     {
-      "text": "The central part of Core MIDI. It loads drivers, and passes MIDI data between those drivers and programs.",
+      "quote": "MIDIServer provides a central implementation of the CoreMIDI framework API's, loading driver plug-ins and facilitating MIDI I/O between client applications and drivers.",
+      "plain": "Passes MIDI data between programs and the drivers of devices. MIDI connects electronic instruments and computers.",
       "basis": "man",
       "source": "man:MIDIServer(8)"
     }

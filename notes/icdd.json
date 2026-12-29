@@ -2,7 +2,8 @@
   "program": "icdd",
   "statements": [
     {
-      "text": "Finds devices that hold pictures and matches each with the right driver.",
+      "quote": "icdd is a system daemon responsible for matching devices containing images with the appropriate driver modules.",
+      "plain": "Finds the right driver for cameras and other devices that hold pictures.",
       "basis": "man",
       "source": "man:icdd(8)"
     }

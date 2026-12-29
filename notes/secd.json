@@ -2,7 +2,8 @@
   "program": "secd",
   "statements": [
     {
-      "text": "Controls reading and changing keychain items.",
+      "quote": "secd controls access to and modification of keychain items.",
+      "plain": "Controls who may see or change what is in the keychain, which keeps passwords and keys.",
       "basis": "man",
       "source": "man:secd(8)"
     }

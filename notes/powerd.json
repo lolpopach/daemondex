@@ -2,7 +2,7 @@
   "program": "powerd",
   "statements": [
     {
-      "text": "Manages the energy settings.",
+      "quote": "Daemon that manages Energy Preferences.",
       "basis": "man",
       "source": "man:powerd(1)"
     }

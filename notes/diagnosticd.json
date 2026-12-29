@@ -2,7 +2,8 @@
   "program": "diagnosticd",
   "statements": [
     {
-      "text": "Passes live log messages to Console and to the log command.",
+      "quote": "It helps serve live debugging information. For example, it manages and delivers data to Console.app and the log(1) utility's stream command.",
+      "plain": "Helps show log messages live, for example in the Console app.",
       "basis": "man",
       "source": "man:diagnosticd(8)"
     }

@@ -2,7 +2,8 @@
   "program": "airportd",
   "statements": [
     {
-      "text": "Manages the wireless network interfaces.",
+      "quote": "airportd manages wireless interfaces.",
+      "plain": "Manages the parts of the Mac that make wireless connections, such as Wi-Fi.",
       "basis": "man",
       "source": "man:airportd(8)"
     }

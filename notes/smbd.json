@@ -2,7 +2,8 @@
   "program": "smbd",
   "statements": [
     {
-      "text": "Shares files from this Mac with other computers over SMB.",
+      "quote": "smbd runs on a server machine to service SMB protocol requests from SMB client machines.",
+      "plain": "Answers other computers that connect to this Mac over SMB, a common way to share files.",
       "basis": "man",
       "source": "man:smbd(8)"
     }

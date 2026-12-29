@@ -2,7 +2,7 @@
   "program": "translationd",
   "statements": [
     {
-      "text": "Runs Apple's translation features.",
+      "quote": "Daemon that enables Translation features.",
       "basis": "man",
       "source": "man:translationd(8)"
     }

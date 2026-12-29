@@ -2,16 +2,19 @@
   "program": "dasd",
   "statements": [
     {
-      "text": "Decides when background tasks may run. It gives each waiting task a score, checks conditions such as time since startup, and lets tasks go when the moment is good.",
+      "quote": "They include the DAS service dasd",
+      "plain": "Decides when background tasks may run. DAS is short for Duet Activity Scheduler.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2025/01/29/watch-your-background-background-activities-with-das-cts/",
-      "date": "2025-01",
-      "macOS": "15"
+      "source": "https://eclecticlight.co/2026/02/22/last-week-on-my-mac-a-log-statistician/",
+      "date": "2026-02",
+      "macOS": "26"
     },
     {
-      "text": "Its job file publishes the service com.apple.duetactivityscheduler.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.dasd-OSX.plist"
+      "quote": "for DAS to use when rescoring activities to determine which should proceed, and which should not",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/07/16/fix-background-activities-that-dont-run/",
+      "date": "2026-07",
+      "macOS": "26"
     }
   ]
 }

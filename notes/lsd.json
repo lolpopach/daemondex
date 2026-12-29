@@ -2,7 +2,13 @@
   "program": "lsd",
   "statements": [
     {
-      "text": "Serves the CoreServices frameworks. Its manual page says it must not be stopped.",
+      "quote": "lsd provides various services for CoreServices frameworks.",
+      "plain": "Serves CoreServices, a set of basic functions that many programs use.",
+      "basis": "man",
+      "source": "man:lsd(8)"
+    },
+    {
+      "quote": "it must not be terminated",
       "basis": "man",
       "source": "man:lsd(8)"
     }

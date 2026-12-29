@@ -2,7 +2,7 @@
   "program": "syslogd",
   "statements": [
     {
-      "text": "Receives and processes log messages, as the server of the Apple System Log.",
+      "quote": "The syslogd server receives and processes log messages.",
       "basis": "man",
       "source": "man:syslogd(8)"
     }

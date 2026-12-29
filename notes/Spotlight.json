@@ -2,13 +2,10 @@
   "program": "Spotlight",
   "statements": [
     {
-      "text": "The search window that opens with Command-Space. Behind it works the metadata server, mds.",
+      "quote": "To open Spotlight, press Command-Space bar and start typing.",
+      "plain": "The search window of macOS.",
       "basis": "apple",
-      "source": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac",
-      "also": {
-        "basis": "man",
-        "source": "man:mds(8)"
-      }
+      "source": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac"
     }
   ]
 }

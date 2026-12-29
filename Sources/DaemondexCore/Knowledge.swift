@@ -15,24 +15,21 @@ public enum Services {
     public static let byName = Dictionary(uniqueKeysWithValues: all.map { ($0.service, $0) })
 }
 
-/// The human part: one file per program in notes/. Every statement names its source.
+/// The human part: one file per program in notes/. Every statement is a quote with its source.
 public struct Note: Codable, Equatable {
     public struct Statement: Codable, Equatable {
         public enum Basis: String, Codable { case man, apple, system, observed, research, reported }
-        public var text: String
+        /// The words of the source. scripts/check_notes.py looks them up there.
+        public var quote: String
+        /// The same in plain words, if the quote needs that. This part is the project's own reading.
+        public var plain: String?
         public var basis: Basis
         public var source: String
         /// When the source was written, "2016-01", "2016" or "undated", and the macOS it is about. Required for `reported` and `research`.
         public var date: String?
         public var macOS: String?
-        public var also: Second?
-    }
-    /// A second source for the same statement.
-    public struct Second: Codable, Equatable {
-        public var basis: Statement.Basis
-        public var source: String
-        public var date: String?
-        public var macOS: String?
+        /// For lists: the plain words if there are any, else the quote.
+        public var line: String { plain ?? "“\(quote)”" }
     }
     public var program: String
     public var statements: [Statement]

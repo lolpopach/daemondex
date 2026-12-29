@@ -2,19 +2,15 @@
   "program": "mds_stores",
   "statements": [
     {
-      "text": "Compresses the text taken from files and adds it to each volume's Spotlight index.",
+      "quote": "Text extracted from the files is then compressed by mds_stores before adding it to that volume's Spotlight indexes",
+      "plain": "Adds text from your files to the index that Spotlight searches.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/",
       "date": "2026-02",
       "macOS": "26"
     },
     {
-      "text": "Two job files name it. The second, for a read-only index, is turned off unless an internal switch of macOS is on.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.metadata.mds.index.readonly.plist"
-    },
-    {
-      "text": "One person asked in 2014 why mds and mds_stores each used 10 to 12% of the processor all the time. The accepted answer suggests an app that keeps changing files.",
+      "quote": "mds and mds_stores are constant CPU consumers even when I think nothing should have changed on the hard drive.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/144474",
       "date": "2014-09"

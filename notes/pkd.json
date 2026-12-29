@@ -2,7 +2,8 @@
   "program": "pkd",
   "statements": [
     {
-      "text": "Manages plug-ins for PlugInKit, a part of macOS.",
+      "quote": "pkd manages plug-ins for the PlugInKit subsystem.",
+      "plain": "Manages plug-ins, small additions to macOS and to apps.",
       "basis": "man",
       "source": "man:pkd(8)"
     }

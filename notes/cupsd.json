@@ -2,7 +2,8 @@
   "program": "cupsd",
   "statements": [
     {
-      "text": "Runs the printing system.",
+      "quote": "It implements a printing system based upon the Internet Printing Protocol",
+      "plain": "Runs the printing system, called CUPS.",
       "basis": "man",
       "source": "man:cupsd(8)"
     }

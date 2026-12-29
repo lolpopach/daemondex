@@ -2,7 +2,16 @@
   "program": "loginwindow",
   "statements": [
     {
-      "text": "Shows the login window and handles your login. launchd starts it late in startup.",
+      "quote": "Its most obvious task is to prepare, display, handle and destroy the user login window.",
+      "plain": "Shows the login window.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2023/03/18/loginwindow-does-more-than-log-you-in/",
+      "date": "2023-03",
+      "macOS": "13"
+    },
+    {
+      "quote": "loginwindow gets to work creating the user environment, loading up user processes, configuring all user settings, and loading key apps",
+      "plain": "Sets up your session after you log in.",
       "basis": "research",
       "source": "https://eclecticlight.co/2023/03/18/loginwindow-does-more-than-log-you-in/",
       "date": "2023-03",

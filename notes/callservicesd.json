@@ -2,7 +2,7 @@
   "program": "callservicesd",
   "statements": [
     {
-      "text": "Keeps track of the state of calls.",
+      "quote": "callservicesd is the system daemon responsible for maintaining call state.",
       "basis": "man",
       "source": "man:callservicesd(8)"
     }

@@ -2,7 +2,8 @@
   "program": "knowledgeconstructiond",
   "statements": [
     {
-      "text": "Analyses the content on this Mac and does some of the heavy processing for the map of facts about the device and its user that it builds with intelligenceplatformd.",
+      "quote": "knowledgeconstructiond analyzes the content on this device to help build a knowledge graph representing the device and the user.",
+      "plain": "Helps collect facts about you and this device, and how they are connected, from the content stored on it.",
       "basis": "man",
       "source": "man:knowledgeconstructiond(8)"
     }

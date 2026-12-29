@@ -2,7 +2,7 @@
   "program": "UsageTrackingAgent",
   "statements": [
     {
-      "text": "Watches the limits set in Screen Time and reports on them.",
+      "quote": "UsageTrackingAgent monitors and reports limits set by Screen Time.",
       "basis": "man",
       "source": "man:UsageTrackingAgent(8)"
     }

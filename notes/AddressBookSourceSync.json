@@ -2,7 +2,7 @@
   "program": "AddressBookSourceSync",
   "statements": [
     {
-      "text": "Syncs contacts with iCloud, CardDAV and Exchange servers.",
+      "quote": "AddressBookSourceSync syncs Contacts data with iCloud, CardDAV, and Exchange servers.",
       "basis": "man",
       "source": "man:AddressBookSourceSync(8)"
     }

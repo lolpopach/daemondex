@@ -2,7 +2,8 @@
   "program": "diskarbitrationd",
   "statements": [
     {
-      "text": "Announces disks when they are connected and decides how they are mounted.",
+      "quote": "notifies clients of the appearance of disks and filesystems, and governs the mounting of filesystems and the claiming of disks amongst clients",
+      "plain": "Tells programs when a disk appears, and controls how disks are made available.",
       "basis": "man",
       "source": "man:diskarbitrationd(8)"
     }

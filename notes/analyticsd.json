@@ -2,7 +2,8 @@
   "program": "analyticsd",
   "statements": [
     {
-      "text": "Collects diagnostic and usage data on this Mac if you agreed to share it.",
+      "quote": "analyticsd is a system daemon that collects diagnostics and usage data locally for users that have opted in.",
+      "plain": "Collects data about problems and use on this Mac, if you agreed to it.",
       "basis": "man",
       "source": "man:analyticsd(1)"
     }

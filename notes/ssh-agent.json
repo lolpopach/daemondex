@@ -2,7 +2,8 @@
   "program": "ssh-agent",
   "statements": [
     {
-      "text": "Holds your private SSH keys, so that ssh can use them when you connect to other computers.",
+      "quote": "ssh-agent is a program to hold private keys used for public key authentication.",
+      "plain": "Keeps your secret SSH keys ready, so that you can connect to other computers with them.",
       "basis": "man",
       "source": "man:ssh-agent(1)"
     }

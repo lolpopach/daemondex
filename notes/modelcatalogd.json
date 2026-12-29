@@ -2,7 +2,8 @@
   "program": "modelcatalogd",
   "statements": [
     {
-      "text": "Keeps the catalogue of machine learning models that system features can use.",
+      "quote": "modelcatalogd provides a catalog of models, adapters, and tokenizers for use by the system",
+      "plain": "Keeps a catalogue of AI models, and of parts that go with them, for macOS to use.",
       "basis": "man",
       "source": "man:modelcatalogd(8)"
     }

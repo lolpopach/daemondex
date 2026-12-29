@@ -2,7 +2,8 @@
   "program": "homed",
   "statements": [
     {
-      "text": "Keeps the state of your home and controls HomeKit accessories.",
+      "quote": "homed is a daemon that manages home state and controls HomeKit accessories.",
+      "plain": "Keeps track of your smart home, and controls the devices in it.",
       "basis": "man",
       "source": "man:homed(8)"
     }

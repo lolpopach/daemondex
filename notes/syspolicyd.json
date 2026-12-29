@@ -2,12 +2,13 @@
   "program": "syspolicyd",
   "statements": [
     {
-      "text": "Decides which software may be installed, loaded or opened, and keeps the database of those rules.",
+      "quote": "syspolicyd embodies the system policy controlling what may be installed, loaded, executed, or otherwise used on the system.",
+      "plain": "Holds the rules for which software may be installed or opened on this Mac.",
       "basis": "man",
       "source": "man:syspolicyd(8)"
     },
     {
-      "text": "One person measured in 2020 that it read 2 to 3 TB from the disk in 24 hours. An answer from 2021 suspects that it kept checking program files.",
+      "quote": "syspolicyd is producing about 2-3TB of read on my SSD every 24 hours",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/392521",
       "date": "2020-05",

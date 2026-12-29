@@ -122,9 +122,12 @@ func find(_ query: String, _ services: Set<String>) throws -> (Program, [Running
 
 func say(statements: [Note.Statement]) {
     for s in statements {
-        say(wrap(s.text, indent: "  "))
+        if let plain = s.plain {
+            say(wrap(plain, indent: "  "))
+            say(faint("    In plain words (our reading). The source says:"))
+        }
+        say(wrap(s.basis == .system ? s.quote : "“\(s.quote)”", indent: s.plain == nil ? "  " : "    "))
         say(faint(wrap(readable(s.source, s.date, s.macOS), indent: "    ")))
-        if let a = s.also { say(faint(wrap("and " + readable(a.source, a.date, a.macOS), indent: "    "))) }
     }
 }
 
@@ -240,7 +243,7 @@ func access(_ kind: String?) throws {
     say(faint("Pre-approved in their code signatures. Permission, not proof of use.") + "\n")
     let column = min(34, (hits.map(\.0.name.count).max() ?? 0) + 2)
     for (p, how) in hits {
-        let about = Notes.note(for: p.name)?.statements.first?.text ?? p.manPage?.line.map { "“\($0)”" } ?? ""
+        let about = Notes.note(for: p.name)?.statements.first?.line ?? p.manPage?.line.map { "“\($0)”" } ?? ""
         let line = about.isEmpty && how == .allow ? p.name : p.name.padding(toLength: max(column, p.name.count + 2), withPad: " ", startingAt: 0) + (how == .overridable ? "[can be overridden] " : "") + about
         say(line.count > width && isatty(STDOUT_FILENO) != 0 ? line.prefix(width - 1) + "…" : line)
     }

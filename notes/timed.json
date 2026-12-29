@@ -2,7 +2,8 @@
   "program": "timed",
   "statements": [
     {
-      "text": "Keeps the clock right by comparing it with time servers.",
+      "quote": "timed maintains system clock accuracy by synchronizing the clock with reference clocks via technologies like NTP.",
+      "plain": "Keeps the clock of the Mac right by comparing it with others over the network.",
       "basis": "man",
       "source": "man:timed(8)"
     }

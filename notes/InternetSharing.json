@@ -2,7 +2,8 @@
   "program": "InternetSharing",
   "statements": [
     {
-      "text": "Sets up Internet Sharing.",
+      "quote": "InternetSharing is a system daemon which sets up Internet Sharing.",
+      "plain": "Sets up Internet Sharing, with which other devices use the internet connection of this Mac.",
       "basis": "man",
       "source": "man:InternetSharing(8)"
     }

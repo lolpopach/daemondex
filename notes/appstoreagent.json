@@ -2,7 +2,7 @@
   "program": "appstoreagent",
   "statements": [
     {
-      "text": "Supports the App Store.",
+      "quote": "appstoreagent provides support for App Store.",
       "basis": "man",
       "source": "man:appstoreagent(8)"
     }

@@ -2,7 +2,14 @@
   "program": "watchdogd",
   "statements": [
     {
-      "text": "Checks that the system is healthy and making progress. If it is not, it tries to correct that, and in the end may force a kernel panic so that the Mac becomes usable again.",
+      "quote": "watchdogd ensures that the system is healthy and able to make forward progress throughout the system lifecycle.",
+      "plain": "Checks that the Mac is working and has not got stuck.",
+      "basis": "man",
+      "source": "man:watchdogd(8)"
+    },
+    {
+      "quote": "ultimately may panic the system to get it back to a usable state",
+      "plain": "As a last resort it stops the system on purpose, so that the Mac restarts.",
       "basis": "man",
       "source": "man:watchdogd(8)"
     }

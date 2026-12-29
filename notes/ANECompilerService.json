@@ -2,12 +2,13 @@
   "program": "ANECompilerService",
   "statements": [
     {
-      "text": "A helper inside Apple's private AppleNeuralEngine framework.",
+      "quote": "ANECompilerService.xpc",
+      "plain": "A helper inside AppleNeuralEngine, a private framework named after the part of the chip that runs machine learning models.",
       "basis": "system",
       "source": "cmd:ls /System/Library/PrivateFrameworks/AppleNeuralEngine.framework/XPCServices"
     }
   ],
   "unknown": [
-    "How the work of compiling models is divided between this helper and aned."
+    "What it does. The name points to compiling models, but a name is not evidence."
   ]
 }

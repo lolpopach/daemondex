@@ -2,14 +2,10 @@
   "program": "fileproviderd",
   "statements": [
     {
-      "text": "Controls how extensions work together with filecoordinationd. It also coordinates listing items and looking up their properties.",
+      "quote": "fileproviderd is the daemon controlling the interaction between extensions and filecoordinationd.",
+      "plain": "Works with extensions that bring files from elsewhere into the Finder, such as those of cloud storage apps.",
       "basis": "man",
       "source": "man:fileproviderd(8)"
-    },
-    {
-      "text": "Apple describes such an extension as a way for other apps to reach files synced with remote storage.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/documentation/fileprovider"
     }
   ]
 }

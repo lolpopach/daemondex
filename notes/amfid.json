@@ -2,7 +2,8 @@
   "program": "amfid",
   "statements": [
     {
-      "text": "Checks the integrity of files that run on the system.",
+      "quote": "amfid is a daemon that checks the integrity of files running on the system.",
+      "plain": "Checks that the files of running programs are intact.",
       "basis": "man",
       "source": "man:amfid(8)"
     }

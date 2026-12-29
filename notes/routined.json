@@ -2,7 +2,8 @@
   "program": "routined",
   "statements": [
     {
-      "text": "Learns the places you visit often and predicts your next visits.",
+      "quote": "routined is a per-user daemon that learns historical location patterns of a user and predicts future visits to locations.",
+      "plain": "Learns where you have been, and predicts your next visits.",
       "basis": "man",
       "source": "man:routined(8)"
     }

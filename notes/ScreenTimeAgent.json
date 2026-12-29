@@ -2,7 +2,7 @@
   "program": "ScreenTimeAgent",
   "statements": [
     {
-      "text": "Supports Screen Time.",
+      "quote": "ScreenTimeAgent supports the Screen Time feature.",
       "basis": "man",
       "source": "man:ScreenTimeAgent(8)"
     }

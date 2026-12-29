@@ -2,7 +2,8 @@
   "program": "parsec-fbf",
   "statements": [
     {
-      "text": "Sends usage statistics about Siri Search from time to time.",
+      "quote": "parsec-fbf is responsible for periodic flush and upload of Siri Search analytics data.",
+      "plain": "Uploads data about the use of Siri Search from time to time.",
       "basis": "man",
       "source": "man:parsec-fbf(8)"
     }

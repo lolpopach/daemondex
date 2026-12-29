@@ -2,12 +2,13 @@
   "program": "coreduetd",
   "statements": [
     {
-      "text": "Publishes services named for \"knowledge\", for \"people\", and for suggestions about FaceTime, calendar and reminder \"interactions\".",
+      "quote": "\"com.apple.coreduetd.knowledge\" => true",
+      "plain": "Its job file offers services whose names mention knowledge, people and suggestions.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.coreduetd.plist"
     }
   ],
   "unknown": [
-    "A documented description of what it records and for how long."
+    "What it does. Apple does not document it."
   ]
 }

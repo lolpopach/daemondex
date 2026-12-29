@@ -2,7 +2,13 @@
   "program": "screensharingd",
   "statements": [
     {
-      "text": "Accepts Screen Sharing connections. It is used only when Screen Sharing or Remote Management is on.",
+      "quote": "listens for VNC connections from clients.",
+      "plain": "Waits for other computers that want to see or control this screen. VNC is a common method for that.",
+      "basis": "man",
+      "source": "man:screensharingd(8)"
+    },
+    {
+      "quote": "Enable Screen Sharing or Remote Management to use this service.",
       "basis": "man",
       "source": "man:screensharingd(8)"
     }

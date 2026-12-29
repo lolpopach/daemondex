@@ -2,7 +2,7 @@
   "program": "ReportCrash",
   "statements": [
     {
-      "text": "Writes a report when a program crashes.",
+      "quote": "ReportCrash analyzes crashing processes and saves a crash report to disk.",
       "basis": "man",
       "source": "man:ReportCrash(8)"
     }

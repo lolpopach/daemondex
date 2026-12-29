@@ -2,7 +2,8 @@
   "program": "mdworker",
   "statements": [
     {
-      "text": "Reads files for Spotlight when a disk is connected or a file changes, on behalf of mds.",
+      "quote": "It is used by mds to scan and index files as a volume is mounted or a file changes.",
+      "plain": "Reads files for mds, the program behind Spotlight, when a disk is connected or a file changes.",
       "basis": "man",
       "source": "man:mdworker(8)"
     }

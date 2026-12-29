@@ -2,19 +2,15 @@
   "program": "spotlightknowledged",
   "statements": [
     {
-      "text": "While new files were being indexed on macOS 27.0.1, its importer was logged asking for text to be processed. When that was completed, an entry reported \"text embeddings\".",
+      "quote": "spotlightknowledged.importer [MADService] Submitting text processing request",
+      "plain": "Seen in the log asking for text to be processed, while Spotlight was indexing new files.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/",
       "date": "2026-10",
       "macOS": "27"
-    },
-    {
-      "text": "It has eight scheduled tasks. Most run about once a day, and some wait for external power.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.spotlightknowledged.plist"
     }
   ],
   "unknown": [
-    "Everything it derives from the index, and which features use the result."
+    "What it derives from the text, and which features use the result."
   ]
 }

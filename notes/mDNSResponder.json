@@ -2,12 +2,19 @@
   "program": "mDNSResponder",
   "statements": [
     {
-      "text": "Turns names such as apple.com into network addresses, and finds devices on your local network (Bonjour).",
+      "quote": "a daemon invoked at boot time to implement Multicast DNS and DNS Service Discovery",
+      "plain": "Finds devices and services on the local network by name. Apple calls this Bonjour.",
       "basis": "man",
       "source": "man:mDNSResponder(8)"
     },
     {
-      "text": "One person wrote in 2020 that it used 90 to 100% of a processor core all the time. The accepted answer traced it to extra network addresses set up on that Mac.",
+      "quote": "On Mac OS X 10.6 (Snow Leopard), mDNSResponder is also the system-wide Unicast DNS Resolver.",
+      "plain": "A DNS resolver turns names such as apple.com into network addresses.",
+      "basis": "man",
+      "source": "man:mDNSResponder(8)"
+    },
+    {
+      "quote": "mDNSResponder is taking 90-100% CPU continuously",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/386721",
       "date": "2020-03",

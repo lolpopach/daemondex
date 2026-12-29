@@ -2,7 +2,8 @@
   "program": "endpointsecurityd",
   "statements": [
     {
-      "text": "Starts and watches the system extensions that use Apple's Endpoint Security system.",
+      "quote": "endpointsecurityd is responsible for initializing and starting ES System Extensions, as well as monitoring the health of ES clients",
+      "plain": "Starts and watches extensions that use Endpoint Security, the part of macOS for security products.",
       "basis": "man",
       "source": "man:endpointsecurityd(8)"
     }

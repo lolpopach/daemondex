@@ -2,16 +2,11 @@
   "program": "aned",
   "statements": [
     {
-      "text": "Prepares machine learning models for the Neural Engine: it compiles, signs and stores each one before it runs.",
+      "quote": "aned, which compiles, signs, and caches every program",
+      "plain": "Prepares programs for the Neural Engine, the part of the chip that runs machine learning models.",
       "basis": "research",
-      "source": "https://arxiv.org/html/2606.17090",
-      "date": "2026-06",
-      "macOS": "26"
-    },
-    {
-      "text": "launchd can start it when a matching device or driver appears.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.aned.plist"
+      "source": "https://arxiv.org/html/2606.17090v2",
+      "date": "2026-10"
     }
   ]
 }

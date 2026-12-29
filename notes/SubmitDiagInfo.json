@@ -2,7 +2,8 @@
   "program": "SubmitDiagInfo",
   "statements": [
     {
-      "text": "Sends diagnostic data to Apple if you agreed to share it, and removes data older than a month.",
+      "quote": "If the user has opted-in … then SubmitDiagInfo collects and sends to Apple any recent diagnostic information which has not yet been sent to Apple.",
+      "plain": "Sends recent data about problems to Apple, if you agreed to it.",
       "basis": "man",
       "source": "man:SubmitDiagInfo(8)"
     }

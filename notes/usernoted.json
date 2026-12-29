@@ -2,7 +2,7 @@
   "program": "usernoted",
   "statements": [
     {
-      "text": "Provides the system's notification services.",
+      "quote": "usernoted is a daemon that provides notification services on the system",
       "basis": "man",
       "source": "man:usernoted(8)"
     }

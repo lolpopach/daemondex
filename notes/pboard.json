@@ -2,7 +2,8 @@
   "program": "pboard",
   "statements": [
     {
-      "text": "Provides the pasteboard, which holds what you copy.",
+      "quote": "pboard provides pasteboard services.",
+      "plain": "Provides the pasteboard, also called the clipboard, which holds what you copy.",
       "basis": "man",
       "source": "man:pboard(8)"
     }

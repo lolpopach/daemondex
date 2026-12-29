@@ -2,19 +2,21 @@
   "program": "bluetoothd",
   "statements": [
     {
-      "text": "Provides Bluetooth. A related manual page says it runs as root and leaves features tied to a user to bluetoothuserd.",
+      "quote": "Support Bluetooth features for user specific features that bluetoothd running as root cannot handle",
+      "plain": "Runs Bluetooth as root, the account of the system itself. Another program, bluetoothuserd, covers the features that belong to a user.",
       "basis": "man",
       "source": "man:bluetoothuserd(8)"
     },
     {
-      "text": "In Game Mode it switches to settings with less delay for controllers and sound.",
+      "quote": "bluetoothd is then put into Game Mode … and makes adjustments to Bluetooth to use its Low Latency Game Controller settings, and to reduce Bluetooth audio latency",
+      "plain": "Latency means delay. Game Mode makes controllers and sound react faster.",
       "basis": "research",
       "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/",
       "date": "2023-10",
       "macOS": "14"
     },
     {
-      "text": "One person wrote in 2020 that it used 90 to 100% of a processor core while a Bluetooth headset was connected.",
+      "quote": "when I have a bluetooth mouse, keyboard, and headset connected the bluetoothd process tends to stay 90-100% while the headset is connected",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/388929",
       "date": "2020-04",

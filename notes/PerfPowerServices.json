@@ -2,7 +2,8 @@
   "program": "PerfPowerServices",
   "statements": [
     {
-      "text": "Keeps archives of power and performance data.",
+      "quote": "manages structured log archives that enable retrieval of system power and performance data",
+      "plain": "Keeps records of the Mac's power use and performance.",
       "basis": "man",
       "source": "man:PerfPowerServices(8)"
     }

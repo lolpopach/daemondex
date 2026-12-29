@@ -2,12 +2,18 @@
   "program": "suggestd",
   "statements": [
     {
-      "text": "Looks through content from Mail, Messages, Spotlight and other apps to find contacts and events, and to personalise typing suggestions, Siri and News.",
+      "quote": "daemon that processes user content in order to detect contacts, events, named entities, etc.",
+      "plain": "Looks for people, events and names in your content.",
       "basis": "man",
       "source": "man:suggestd(8)"
     },
     {
-      "text": "One person wrote in 2015 that it crashed again and again, up to every 30 seconds. Another saw the same in 2017 on macOS 10.13.",
+      "quote": "The suggestd daemon receives content from Spotlight, Mail, Messages and various other apps in order to power various features.",
+      "basis": "man",
+      "source": "man:suggestd(8)"
+    },
+    {
+      "quote": "today, when suggestd began repeatedly crashing (from every few minutes, up to every 30 seconds)",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/211062",
       "date": "2015-10",

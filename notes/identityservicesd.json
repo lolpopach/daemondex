@@ -2,12 +2,13 @@
   "program": "identityservicesd",
   "statements": [
     {
-      "text": "Messages is one of its clients. Another program, transparencyd, verifies \"transparency information\" for it.",
+      "quote": "verifies transparency information for identityservicesd and it's clients, like Messages.app",
+      "plain": "Messages is one of the programs that use it.",
       "basis": "man",
       "source": "man:transparencyd(8)"
     }
   ],
   "unknown": [
-    "Its full role. Apple documents the Identity Directory Service, not this program by name."
+    "What it does. The manual page of transparencyd names it without explaining it."
   ]
 }

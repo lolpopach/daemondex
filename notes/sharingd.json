@@ -2,7 +2,8 @@
   "program": "sharingd",
   "statements": [
     {
-      "text": "Runs AirDrop, Handoff, Instant Hotspot and connections to shared computers.",
+      "quote": "sharingd is used by the Finder to enable AirDrop file sharing, Handoff between iCloud devices, Instant Hotspot discovery, connecting to shared computers, and accessing Remote Discs from other computers.",
+      "plain": "Makes AirDrop, Handoff, finding hotspots and connecting to shared computers possible.",
       "basis": "man",
       "source": "man:sharingd(8)"
     }

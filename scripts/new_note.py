@@ -19,10 +19,10 @@ def main():
     if path.exists():
         sys.exit(f"notes/{name}.json exists already. Edit that file.")
     page = program.get("manPage")
-    statement = ({"text": "", "basis": "man", "source": f"man:{name}({page['section']})"} if page
-                 else {"text": "", "basis": "apple", "source": "https://"})
+    statement = ({"quote": "", "plain": "", "basis": "man", "source": f"man:{name}({page['section']})"} if page
+                 else {"quote": "", "plain": "", "basis": "apple", "source": "https://"})
     path.write_text(json.dumps({"program": name, "statements": [statement], "unknown": [""]}, indent=2, ensure_ascii=False) + "\n")
-    print(f"Wrote notes/{name}.json. Fill in \"text\" with your own words, and delete \"unknown\" if nothing is missing.\n\nWhat is known already:")
+    print(f"Wrote notes/{name}.json. Put the exact words of the source in \"quote\". Say the same in plain words in \"plain\", or delete it if the quote is plain enough. Delete \"unknown\" if nothing is missing.\n\nWhat is known already:")
     print(f"  file       {program['path']}")
     for j in program["jobs"]:
         print(f"  job        {j['file']}")

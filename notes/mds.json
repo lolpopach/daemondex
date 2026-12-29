@@ -2,12 +2,13 @@
   "program": "mds",
   "statements": [
     {
-      "text": "The metadata server behind Spotlight. Programs that search file metadata talk to it.",
+      "quote": "mds is the metadata server. It serves all clients of the metadata APIs, including Spotlight.",
+      "plain": "Serves information about your files to Spotlight and to other programs that ask for it.",
       "basis": "man",
       "source": "man:mds(8)"
     },
     {
-      "text": "One person asked in 2014 why mds and mds_stores each used 10 to 12% of the processor all the time. The accepted answer suggests an app that keeps changing files.",
+      "quote": "mds and mds_stores are constant CPU consumers even when I think nothing should have changed on the hard drive.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/144474",
       "date": "2014-09"

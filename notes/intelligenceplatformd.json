@@ -2,7 +2,8 @@
   "program": "intelligenceplatformd",
   "statements": [
     {
-      "text": "Builds a map of facts about you and your device from content stored on it, and lets other parts of macOS query it.",
+      "quote": "analyzes the content, along with knowledgeconstructiond, on this device to build a knowledge graph representing the device and the user",
+      "plain": "Collects facts about you and this device, and how they are connected, from the content stored on it. That is what a knowledge graph is.",
       "basis": "man",
       "source": "man:intelligenceplatformd(8)"
     }

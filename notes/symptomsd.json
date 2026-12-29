@@ -2,12 +2,12 @@
   "program": "symptomsd",
   "statements": [
     {
-      "text": "Provides services for the Symptom framework.",
+      "quote": "symptomsd is a daemon that provides services for the Symptom Framework.",
       "basis": "man",
       "source": "man:symptomsd(8)"
     }
   ],
   "unknown": [
-    "What it measures. The manual page does not say."
+    "What that framework is for. The manual page does not say."
   ]
 }

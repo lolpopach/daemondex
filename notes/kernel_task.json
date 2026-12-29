@@ -2,20 +2,27 @@
   "program": "kernel_task",
   "statements": [
     {
-      "text": "One of its jobs is to help keep the processor from getting too hot, by leaving less processor time for programs that use it intensely.",
+      "quote": "One of the functions of kernel_task is to help manage CPU temperature by making the CPU less available to processes that are using it intensely.",
+      "plain": "Helps keep the processor from getting too hot, by leaving less of it to programs that use it heavily.",
       "basis": "apple",
       "source": "https://support.apple.com/en-us/102172"
     },
     {
-      "text": "Apple says it responds to heat and does not cause it, so high processor use here can be a sign of the Mac protecting itself.",
+      "quote": "kernel_task responds to conditions that cause your CPU to become too hot, even if your Mac doesn't feel hot to you. It does not itself cause those conditions.",
       "basis": "apple",
       "source": "https://support.apple.com/en-us/102172"
     },
     {
-      "text": "One person asked in 2019 why it used all of the processor for minutes to hours. The accepted answer, about the MacBook Pro, blames heat from charging on the left side.",
+      "quote": "Occasionally my machine will have a kernel_task instance max out the CPU: This can last from minutes to sometimes hours.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/363337",
       "date": "2019-06"
+    },
+    {
+      "quote": "High kernel_task CPU Usage is due to high chassis temperature caused by charging.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/363337",
+      "date": "2019-07"
     }
   ]
 }

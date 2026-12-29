@@ -2,7 +2,8 @@
   "program": "revisiond",
   "statements": [
     {
-      "text": "Stores the earlier versions of your documents.",
+      "quote": "revisiond is the daemon that manages document revisions created by applications and system services.",
+      "plain": "Manages the earlier versions of documents that apps and macOS keep.",
       "basis": "man",
       "source": "man:revisiond(8)"
     }

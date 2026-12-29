@@ -2,15 +2,13 @@
   "program": "fseventsd",
   "statements": [
     {
-      "text": "Notes which folders changed and tells programs that asked to know, such as backup software. Apple's guide describes the daemon without naming it.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/library/archive/documentation/Darwin/Conceptual/FSEvents_ProgGuide/TechnologyOverview/TechnologyOverview.html",
-      "date": "2012-12"
-    },
-    {
-      "text": "Its job file publishes the service com.apple.FSEvents.",
+      "quote": "\"com.apple.FSEvents\" => true",
+      "plain": "Belongs to FSEvents, the part of macOS that tells programs, such as backup software, which folders have changed.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.fseventsd.plist"
     }
+  ],
+  "unknown": [
+    "What else it does. Apple's guide to FSEvents mentions a background program without naming it."
   ]
 }

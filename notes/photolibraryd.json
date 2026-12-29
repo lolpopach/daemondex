@@ -2,7 +2,7 @@
   "program": "photolibraryd",
   "statements": [
     {
-      "text": "Answers every request that programs make to the Photos library.",
+      "quote": "It handles all photo library requests.",
       "basis": "man",
       "source": "man:photolibraryd(8)"
     }

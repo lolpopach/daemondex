@@ -2,7 +2,8 @@
   "program": "cfprefsd",
   "statements": [
     {
-      "text": "Reads and saves the settings of programs.",
+      "quote": "cfprefsd provides preferences services for the CFPreferences and NSUserDefaults APIs.",
+      "plain": "Serves the functions with which programs read and save their settings.",
       "basis": "man",
       "source": "man:cfprefsd(8)"
     }

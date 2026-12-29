@@ -2,16 +2,12 @@
   "program": "tccd",
   "statements": [
     {
-      "text": "Runs macOS's privacy permission system. When a program wants protected data, tccd checks recorded decisions and tells the system whether to allow it.",
+      "quote": "The macOS privacy system is more formally known as Transparency, Consent and Control (TCC), and is built around its manager tccd",
+      "plain": "Manages permissions: which programs may use things like your photos, contacts or microphone.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/04/07/privacy-protected-folders/",
       "date": "2026-04",
       "macOS": "26"
-    },
-    {
-      "text": "Apple describes the rules: apps need your consent before opening files in places such as Documents and Downloads.",
-      "basis": "apple",
-      "source": "https://support.apple.com/guide/security/protecting-app-access-to-user-data-secddd1d86a6/web"
     }
   ]
 }

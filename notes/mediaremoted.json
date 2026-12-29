@@ -2,12 +2,13 @@
   "program": "mediaremoted",
   "statements": [
     {
-      "text": "Publishes the services mediaremoted and mediacontrol, and wakes for mute and volume notifications named \"AirTunes\".",
+      "quote": "/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted",
+      "plain": "Part of MediaRemote, one of Apple's private frameworks, which are not documented.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.mediaremoted.plist"
     }
   ],
   "unknown": [
-    "Apple does not document it."
+    "What it does. The names in its job file point to playing media and to volume, but a name is not evidence."
   ]
 }

@@ -2,7 +2,7 @@
   "program": "parsecd",
   "statements": [
     {
-      "text": "Fetches suggestions for Siri, Spotlight, Safari and Look Up, and results for #images and Apple News search.",
+      "quote": "parsecd manages access and data for Siri Suggestions, Spotlight Suggestions, Safari Suggestions, Lookup, #images, and Apple News article search.",
       "basis": "man",
       "source": "man:parsecd(8)"
     }

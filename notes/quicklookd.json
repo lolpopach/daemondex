@@ -2,10 +2,12 @@
   "program": "quicklookd",
   "statements": [
     {
-      "text": "Makes thumbnails and previews of files, using a plug-in for each file type.",
+      "quote": "It depends on its server quicklookd and qlgenerator plugins installed in QuickLook folders and app bundles.",
+      "plain": "Serves Quick Look, which shows thumbnails and previews of files.",
       "basis": "research",
       "source": "https://eclecticlight.co/2024/04/05/a-quick-look-at-quicklook-and-its-problems/",
-      "date": "2024-04"
+      "date": "2024-04",
+      "macOS": "14"
     }
   ]
 }

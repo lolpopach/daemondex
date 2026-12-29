@@ -2,7 +2,7 @@
   "program": "contactsd",
   "statements": [
     {
-      "text": "Looks after your contacts and gives them to apps that use the Contacts interface.",
+      "quote": "contactsd manages the information in your contacts database.",
       "basis": "man",
       "source": "man:contactsd(8)"
     }

@@ -2,13 +2,10 @@
   "program": "notifyd",
   "statements": [
     {
-      "text": "The server for the system that the programmer's manual calls notify(3). The notifications on your screen are the work of NotificationCenter.",
+      "quote": "notifyd is the server for the Mac OS X notification system described in notify(3).",
+      "plain": "Passes short messages between programs. These are not the notifications you see on screen.",
       "basis": "man",
-      "source": "man:notifyd(8)",
-      "also": {
-        "basis": "man",
-        "source": "man:NotificationCenter(8)"
-      }
+      "source": "man:notifyd(8)"
     }
   ]
 }

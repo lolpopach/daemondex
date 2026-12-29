@@ -2,7 +2,7 @@
   "program": "siriactionsd",
   "statements": [
     {
-      "text": "Runs shortcuts made in the Shortcuts app and keeps them in sync.",
+      "quote": "The siriactionsd daemon coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks.",
       "basis": "man",
       "source": "man:siriactionsd(1)"
     }

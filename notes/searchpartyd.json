@@ -2,12 +2,14 @@
   "program": "searchpartyd",
   "statements": [
     {
-      "text": "Its manual page says only that it is a daemon.",
+      "quote": "searchpartyd is a daemon.",
+      "plain": "Its manual page says no more than that it is a daemon, a background program.",
       "basis": "man",
       "source": "man:searchpartyd(8)"
     },
     {
-      "text": "Its job file publishes services with names such as \"beaconmanager\", \"accessorydiscoverymanager\" and \"pairingmanager\".",
+      "quote": "\"com.apple.icloud.searchpartyd.beaconmanager\" => true",
+      "plain": "Its job file offers services with names like this one. Others mention accessories and pairing.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.icloud.searchpartyd.plist"
     }

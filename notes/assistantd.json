@@ -2,7 +2,7 @@
   "program": "assistantd",
   "statements": [
     {
-      "text": "The background part of Siri.",
+      "quote": "Daemon that enables Siri features.",
       "basis": "man",
       "source": "man:assistantd(8)"
     }

@@ -2,12 +2,15 @@
   "program": "WindowManager",
   "statements": [
     {
-      "text": "Ships in CoreServices and publishes services named \"windowmanager\", including one for dragging.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.WindowManager.plist"
+      "quote": "they're passed to WindowManager to bring the window to the front and in focus",
+      "plain": "Brings a window to the front when you click it, in the case that the author looked at.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/11/03/trackpad-and-touch-input-in-macos-golden-gate/",
+      "date": "2026-11",
+      "macOS": "27"
     }
   ],
   "unknown": [
-    "Apple does not document what it does."
+    "Its full list of duties. Apple does not document it."
   ]
 }

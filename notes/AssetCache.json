@@ -2,7 +2,8 @@
   "program": "AssetCache",
   "statements": [
     {
-      "text": "Keeps copies of Apple downloads so that other devices on your network can get them faster.",
+      "quote": "AssetCache speeds up the download of software and content distributed by Apple by locally caching assets that were previously downloaded on your network.",
+      "plain": "Keeps copies of Apple's downloads, so that the next download of the same thing on your network is faster.",
       "basis": "man",
       "source": "man:AssetCache(8)"
     }

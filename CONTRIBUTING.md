@@ -11,19 +11,20 @@ You need Python 3.9 or later. A Mac helps, because the check can then look at th
    python3 scripts/new_note.py sirittsd
    ```
 
-3. Fill in one statement, in your own words:
+3. Fill in one statement: the exact words of a source, and if they are technical, the same in plain words. This is `notes/pboard.json`:
 
    ```json
    {
-     "program": "sirittsd",
+     "program": "pboard",
      "statements": [
-       { "text": "Prepares the voices that Siri speaks with.", "basis": "apple", "source": "https://support.apple.com/…" }
-     ],
-     "unknown": ["What it does when Siri is off."]
+       { "quote": "pboard provides pasteboard services.",
+         "plain": "Provides the pasteboard, also called the clipboard, which holds what you copy.",
+         "basis": "man", "source": "man:pboard(8)" }
+     ]
    }
    ```
 
-   The first statement is the summary shown in lists. (This one is an example of the format, not a checked fact.)
+   The first statement is the summary shown in lists. If something important is not documented, say so in a list called `unknown`.
 
 4. Check it, and open a pull request:
 
@@ -42,21 +43,21 @@ You need Python 3.9 or later. A Mac helps, because the check can then look at th
 | `research` | a named author examined it and published how | `https://…` |
 | `reported` | somebody says so in a forum or the news | `https://…` |
 
-`research` and `reported` also need a `date`, and `macOS` if the source says which version it is about. A second source goes under `also`:
+`research` and `reported` also need a `date`, and `macOS` if the source says which version it is about:
 
 ```json
-{ "text": "One person asked in 2015 why it used so much of the processor.", "basis": "reported",
-  "source": "https://apple.stackexchange.com/q/182059", "date": "2015-04", "macOS": "10.10",
-  "also": { "basis": "apple", "source": "https://support.apple.com/…" } }
+{ "quote": "In my case it seemed to be the Wacom tablet driver.", "basis": "reported",
+  "source": "https://apple.stackexchange.com/q/221091", "date": "2016-03" }
 ```
 
-Rules that a script cannot check fully, so reviewers do:
+The check looks up every quote in its source (`--links` for web pages), and the source must name the program. Use "…" where you leave words out. Keep quotes short: one sentence, at most 220 characters.
 
-- Say no more than the source says. Open it, and compare word by word.
+Rules that a script cannot check, so reviewers do:
+
+- `plain` explains the quote. It may explain terms, but it may not add a fact about what the program does. Leave it out if the quote is plain enough.
+- Do not cut a quote so that it says something else.
 - The name of a program is not a source. Neither is your memory, an AI, or a site that sells a cleaning app.
-- An old post is not a fact about today. Say who and when: "One person asked in 2015 …", not "People report …".
 - Permission is not use. "May read contacts", never "reads your contacts", unless someone showed it.
-- Do not copy. The check refuses eight or more words in a row from the manual page.
 - No advice to turn things off.
 - If nobody knows, write what is missing under `unknown`. That is a useful contribution.
 

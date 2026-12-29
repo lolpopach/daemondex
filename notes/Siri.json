@@ -2,13 +2,10 @@
   "program": "Siri",
   "statements": [
     {
-      "text": "The Siri app that ships with macOS. Apple's guide explains what Siri can do; it does not describe this program.",
+      "quote": "/System/Library/CoreServices/Siri.app",
+      "plain": "The Siri app that ships with macOS.",
       "basis": "system",
-      "source": "cmd:ls -d /System/Library/CoreServices/Siri.app",
-      "also": {
-        "basis": "apple",
-        "source": "https://support.apple.com/guide/mac-help/use-siri-mchl6b029310/mac"
-      }
+      "source": "cmd:ls -d /System/Library/CoreServices/Siri.app"
     }
   ]
 }

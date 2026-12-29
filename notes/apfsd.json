@@ -2,7 +2,8 @@
   "program": "apfsd",
   "statements": [
     {
-      "text": "Looks after APFS disks: encrypting, decrypting, defragmenting and other upkeep.",
+      "quote": "apfsd is the APFS volume management daemon, it controls volume encryption and decryption, automatic file defragmentation and performs other housekeeping duties as necessary.",
+      "plain": "Looks after volumes in APFS, the format of the Mac's disks: encrypting, decrypting, defragmenting files and other upkeep.",
       "basis": "man",
       "source": "man:apfsd(8)"
     }

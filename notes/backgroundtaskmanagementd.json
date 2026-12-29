@@ -2,7 +2,8 @@
   "program": "backgroundtaskmanagementd",
   "statements": [
     {
-      "text": "Keeps the list of login items and background programs, and whether you have allowed each to run.",
+      "quote": "a daemon that manages a set of items which are intended to run as background tasks or at login, and the policy pertaining to the user approval for allowing execution",
+      "plain": "Keeps track of login items and background programs, and of whether you allow them to run.",
       "basis": "man",
       "source": "man:backgroundtaskmanagementd(8)"
     }

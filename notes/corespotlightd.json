@@ -2,18 +2,15 @@
   "program": "corespotlightd",
   "statements": [
     {
-      "text": "Linked with Core Spotlight, in which each app decides what to index and has its own index, apart from the index that Spotlight keeps for each disk.",
+      "quote": "It seems likely that corespotlightd is responsible for executing those.",
+      "plain": "Seems to handle requests of apps to make their content searchable. The author calls it likely, not certain.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/07/04/spotlight-and-core-spotlight-are-different/",
-      "date": "2026-07"
-    },
-    {
-      "text": "Its job file publishes services for indexing and searching.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.corespotlightd.plist"
+      "date": "2026-07",
+      "macOS": "26"
     }
   ],
   "unknown": [
-    "Apple does not document its exact duties. The article calls its role in rebuilding an app's index likely, not confirmed."
+    "Its exact duties. Apple does not document them."
   ]
 }

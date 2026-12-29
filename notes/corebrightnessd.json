@@ -2,12 +2,13 @@
   "program": "corebrightnessd",
   "statements": [
     {
-      "text": "Manages Night Shift.",
+      "quote": "corebrightnessd Manages Night Shift.",
+      "plain": "Manages Night Shift, which makes the colours of the screen warmer at night.",
       "basis": "man",
       "source": "man:corebrightnessd(8)"
     }
   ],
   "unknown": [
-    "Whether it also controls display brightness, as the name suggests. The manual page names only Night Shift."
+    "Whether it also controls the brightness of the screen, as the name suggests. The manual page names only Night Shift."
   ]
 }

@@ -68,9 +68,11 @@ details.group .names { margin-top: .75rem; }
 .row dl { margin: 0; } .row dt { font-weight: 700; margin-top: .9rem; } .row dt:first-child { margin-top: 0; } .row dd { margin: 0; }
 .say { font-size: 1.1875rem; line-height: 1.42; }
 .src { display: block; margin-top: .15rem; font-size: .875rem; line-height: 1.4; color: var(--soft); overflow-wrap: anywhere; }
+.told { margin: 0 0 1.15rem; } .told > p { margin: 0 0 .35rem; }
 .soft { color: var(--soft); } .unknown { border-left: 6px solid var(--line); padding-left: .9rem; }
 .row pre { margin: 0; padding: .2rem 0; overflow-x: auto; } .row mark { padding: .1rem .3rem; margin-left: -.3rem; font-weight: 700; } .row summary { font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .list { width: 100%; border-collapse: collapse; margin-top: 1.5rem; } .list td { padding: .45rem 0; border-top: 1px solid var(--line); vertical-align: top; }
+.list td { overflow-wrap: anywhere; }
 .list td:first-child { width: var(--label); padding-right: 1.5rem; font-weight: 700; font-stretch: 86%; overflow-wrap: anywhere; }
 .page .kinds { margin-top: 1.5rem; margin-left: -.4rem; }
 footer { padding: 1.5rem var(--gutter) 5rem; color: var(--soft); font-size: .9rem; } footer p { margin: 0 0 .5rem; max-width: 60rem; }

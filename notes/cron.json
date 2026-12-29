@@ -2,7 +2,13 @@
   "program": "cron",
   "statements": [
     {
-      "text": "Runs commands at set times. launchd starts it only when a cron table exists.",
+      "quote": "daemon to execute scheduled commands (Vixie Cron)",
+      "plain": "Runs commands at set times.",
+      "basis": "man",
+      "source": "man:cron(8)"
+    },
+    {
+      "quote": "The cron utility is launched by launchd(8) when it sees the existence of /etc/crontab or files in /usr/lib/cron/tabs.",
       "basis": "man",
       "source": "man:cron(8)"
     }

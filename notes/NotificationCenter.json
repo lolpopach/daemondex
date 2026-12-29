@@ -2,7 +2,8 @@
   "program": "NotificationCenter",
   "statements": [
     {
-      "text": "Displays notifications on screen.",
+      "quote": "NotificationCenter is a system application for display notifications on the system",
+      "plain": "Shows notifications on the screen.",
       "basis": "man",
       "source": "man:NotificationCenter(8)"
     }

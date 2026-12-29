@@ -2,12 +2,13 @@
   "program": "sysmond",
   "statements": [
     {
-      "text": "The manual page calls it the system monitor daemon and says nothing more.",
+      "quote": "system monitor daemon",
+      "plain": "Its manual page calls it the system monitor daemon, and says nothing more.",
       "basis": "man",
       "source": "man:sysmond(8)"
     }
   ],
   "unknown": [
-    "What it measures and which programs use it."
+    "What it does, and which programs use it."
   ]
 }

@@ -2,7 +2,7 @@
   "program": "CommCenter",
   "statements": [
     {
-      "text": "Lets the Mac make and receive phone calls.",
+      "quote": "CommCenter provides functionality to allow phone calls to be made and received on the Mac.",
       "basis": "man",
       "source": "man:CommCenter(8)"
     }

@@ -2,7 +2,8 @@
   "program": "ptpcamerad",
   "statements": [
     {
-      "text": "Talks to cameras that use PTP, a common protocol for transferring pictures.",
+      "quote": "ptpcamerad is a system daemon responsible for communicating with PTP cameras.",
+      "plain": "Talks to cameras that use PTP, a common way to transfer pictures.",
       "basis": "man",
       "source": "man:ptpcamerad(8)"
     }

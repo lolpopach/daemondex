@@ -2,7 +2,8 @@
   "program": "Firewall",
   "statements": [
     {
-      "text": "Handles user authentication for the application firewall.",
+      "quote": "Firewall controls Application Firewall user authentication.",
+      "plain": "Handles the authentication of users for the application firewall, which controls the apps that may accept connections.",
       "basis": "man",
       "source": "man:Firewall(8)"
     }

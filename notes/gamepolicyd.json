@@ -2,12 +2,12 @@
   "program": "gamepolicyd",
   "statements": [
     {
-      "text": "Watches for running games and adjusts system resources for them.",
+      "quote": "Optimizes system performance by monitoring currently running games and adjusting system resources.",
       "basis": "man",
       "source": "man:gamepolicyd(8)"
     },
     {
-      "text": "On macOS 14 it was seen starting, and turning Game Mode on, after a recognised game went full screen.",
+      "quote": "gamepolicyd is launched to manage Game Mode, and announces in the log Game mode enabled",
       "basis": "research",
       "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/",
       "date": "2023-10",

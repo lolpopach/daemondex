@@ -2,7 +2,13 @@
   "program": "bootpd",
   "statements": [
     {
-      "text": "Can act as a DHCP server, which gives network addresses to other devices. That service is off by default.",
+      "quote": "bootpd implements a DHCP/BOOTP server",
+      "plain": "Can give network addresses to other devices, as a DHCP server.",
+      "basis": "man",
+      "source": "man:bootpd(8)"
+    },
+    {
+      "quote": "By default, DHCP service is disabled.",
       "basis": "man",
       "source": "man:bootpd(8)"
     }

@@ -2,18 +2,19 @@
   "program": "photoanalysisd",
   "statements": [
     {
-      "text": "Works through photo libraries in the background so that Memories, People and searching for scenes or objects can work.",
+      "quote": "It handles background processing of photo libraries for Memories, People and scene or object based search.",
+      "plain": "Works through your photo library so that Photos can make Memories, group people, and find scenes and objects.",
       "basis": "man",
       "source": "man:photoanalysisd(8)"
     },
     {
-      "text": "Apple's research describes the grouping of faces as a periodic task, typically run overnight while the device charges. It does not name this program.",
-      "basis": "research",
-      "source": "https://machinelearning.apple.com/research/recognizing-people-photos",
-      "date": "2021-07"
+      "quote": "What is \"photoanalysisd\" and why is it using 77% of my CPU?",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/310594",
+      "date": "2017-12"
     },
     {
-      "text": "One person asked in 2017 why it used 77% of the processor on a new iMac while Photos was closed. The accepted answer presumes a large photo library being processed for the first time.",
+      "quote": "Your iMac is currently processing the photos in your Photos library, presumably because you've just imported/converted an existing Photos library",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/310594",
       "date": "2017-12"

@@ -2,28 +2,27 @@
   "program": "accountsd",
   "statements": [
     {
-      "text": "Ships inside the Accounts framework, which Apple describes as a way for people to use their external accounts in an app without entering their login again.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist",
-      "also": {
-        "basis": "apple",
-        "source": "https://developer.apple.com/documentation/accounts"
-      }
-    },
-    {
-      "text": "Its job file publishes a service named accountmanager.",
+      "quote": "/System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd",
+      "plain": "Part of Accounts, the framework of macOS through which apps reach your accounts with other services.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist"
     },
     {
-      "text": "One person asked in 2015 why it used so much of the processor. Two answers, from 2015 and 2020, connect that with accounts in Mail.",
+      "quote": "Why are the accountsd and securityd processes using so much CPU on OS X 10.10.3?",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/182059",
       "date": "2015-04",
       "macOS": "10.10"
     },
     {
-      "text": "One person asked in 2013 why it kept asking to use the login keychain. The answer was to check and repair that keychain.",
+      "quote": "I had a Microsoft 365 Exchange account added to my macOS 26.2, and I am seeing high CPU usage of both accountsd and contactsd.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/182059",
+      "date": "2026-01",
+      "macOS": "26.2"
+    },
+    {
+      "quote": "What is accountsd and why does it want to use the \"login\" keychain?",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/80200",
       "date": "2013-01",

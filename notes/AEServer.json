@@ -2,7 +2,8 @@
   "program": "AEServer",
   "statements": [
     {
-      "text": "Lets other computers send commands to apps on this Mac, when Remote Apple Events is on.",
+      "quote": "AEServer acts as a system-wide daemon when Remote AppleEvents is enabled, allowing other computers to send AppleEvents to applications on this machine.",
+      "plain": "Lets other computers send commands to apps on this Mac, if you turned on Remote Apple Events. An Apple event is a message with which one program controls another.",
       "basis": "man",
       "source": "man:AEServer(8)"
     }

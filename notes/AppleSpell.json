@@ -2,12 +2,13 @@
   "program": "AppleSpell",
   "statements": [
     {
-      "text": "Ships as a system service named AppleSpell.service and is started when a program connects to it.",
+      "quote": "/System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell",
+      "plain": "The program inside AppleSpell.service, one of the services that come with macOS.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.applespell.plist"
     }
   ],
   "unknown": [
-    "Apple does not document it. The name points to spell checking, but a name is not evidence."
+    "What it does. Apple does not document it. The name points to spell checking, but a name is not evidence."
   ]
 }

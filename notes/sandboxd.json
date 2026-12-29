@@ -2,13 +2,10 @@
   "program": "sandboxd",
   "statements": [
     {
-      "text": "Does work for the sandbox, with which a program restricts its own access to the system to limit damage if it is attacked.",
+      "quote": "sandboxd performs services on behalf of the Sandbox kernel extension.",
+      "plain": "Works for the sandbox, which limits what a program may reach on the Mac.",
       "basis": "man",
-      "source": "man:sandboxd(8)",
-      "also": {
-        "basis": "man",
-        "source": "man:sandbox(7)"
-      }
+      "source": "man:sandboxd(8)"
     }
   ]
 }

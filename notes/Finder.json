@@ -2,14 +2,9 @@
   "program": "Finder",
   "statements": [
     {
-      "text": "The app that shows your files and folders.",
+      "quote": "You can use the Finder to view, access, and organize almost everything on your Mac.",
       "basis": "apple",
       "source": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchlp2605/mac"
-    },
-    {
-      "text": "launchd starts it again if it ends with an error.",
-      "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.Finder.plist"
     }
   ]
 }

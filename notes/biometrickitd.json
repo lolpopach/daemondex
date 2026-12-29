@@ -2,12 +2,13 @@
   "program": "biometrickitd",
   "statements": [
     {
-      "text": "Supports biometric operations.",
+      "quote": "biometrickitd provides support for biometric operations.",
+      "plain": "Supports recognising a person by the body, for example by a fingerprint with Touch ID.",
       "basis": "man",
       "source": "man:biometrickitd(8)"
     }
   ],
   "unknown": [
-    "The manual page gives no detail beyond that one line."
+    "Which operations. The manual page says no more than that."
   ]
 }

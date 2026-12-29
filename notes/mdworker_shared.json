@@ -2,7 +2,15 @@
   "program": "mdworker_shared",
   "statements": [
     {
-      "text": "Reads new files for Spotlight. In a log of macOS 27.0.1, one copy was started for each new test file, less than a second after macOS noticed the files.",
+      "quote": "mdworker processes were launched to start indexing the files' contents",
+      "plain": "Reads files so that Spotlight can find what is in them.",
+      "basis": "research",
+      "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/",
+      "date": "2026-10",
+      "macOS": "27"
+    },
+    {
+      "quote": "A total of 13 mdworkers were launched, one for each new test file.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/",
       "date": "2026-10",

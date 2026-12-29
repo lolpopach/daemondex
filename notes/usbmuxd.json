@@ -2,7 +2,8 @@
   "program": "usbmuxd",
   "statements": [
     {
-      "text": "Lets the Mac talk to iPhones and iPads over USB or Wi-Fi.",
+      "quote": "The usbmuxd daemon manages communications between MacOS hosts and iOS devices.",
+      "plain": "Lets the Mac talk to iPhones and other iOS devices, by cable or Wi-Fi.",
       "basis": "man",
       "source": "man:usbmuxd(8)"
     }

@@ -2,7 +2,7 @@
   "program": "installd",
   "statements": [
     {
-      "text": "Installs software packages.",
+      "quote": "installd is used by the system during package installation.",
       "basis": "man",
       "source": "man:installd(8)"
     }

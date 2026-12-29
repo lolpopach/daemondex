@@ -4,7 +4,7 @@ Every background program macOS ships with a launchd job: what it does, what star
 
 ![daemondex mediaanalysisd: what it does and the source of each statement, what starts it, what it may access, and whether it is running](docs/demo.svg)
 
-You see `mediaanalysisd` in Activity Monitor and want to know what it is. Here every statement names its source, and what nobody has documented is marked as unknown.
+You see `mediaanalysisd` in Activity Monitor and want to know what it is. Here every statement quotes its source, our explanation in plain words is marked as ours, and what nobody has documented is marked as unknown.
 
 ## Install
 
@@ -68,7 +68,7 @@ launchd starts background programs from job files in `/System/Library`. daemonde
 
 Only the sealed system volume is read, so nothing about your Mac enters the data, and a test enforces it. There is no network code. The tool changes nothing and needs no password.
 
-What a program *does* cannot be read from a file. That part is 162 short notes in [notes/](notes), chosen from the names people mention in 9,701 questions on Ask Different ([data/asked.json](data/asked.json)). Each statement is marked as what the system says, what Apple says, what a named researcher found, or what somebody reported and when.
+What a program *does* cannot be read from a file. That part is 162 short notes in [notes/](notes), chosen from the names people mention in 9,701 questions on Ask Different ([data/asked.json](data/asked.json)). Each statement is a short quote, marked as what the system says, what Apple says, what a named researcher found, or what somebody reported and when. A line "In plain words (our reading)" explains it where that helps.
 
 ## In macOS 27.3.1 (26C91)
 
@@ -82,7 +82,7 @@ What a program *does* cannot be read from a file. That part is 162 short notes i
 | pre-approved for at least one kind of protected data or ability | 301, of which 2 are turned off |
 | for contacts / photos / Full Disk Access | 110 / 41 / 62 |
 
-Abilities are things like sending input or using Bluetooth. Some of these entitlements are in a form that macOS [can override](site/method.html); the lists mark them. Programs that also carry an entitlement named after a prompt, such as `photoanalysisd` for contacts, are named but not counted, because macOS may ask. `python3 scripts/check_data.py` prints the numbers in the table. `python3 scripts/crosscheck.py` compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. An independent check found that 64 of the first 219 statements said more than their source or were wrong. After the corrections, 8 of 60 randomly chosen ones still did, and were fixed; [what was found and fixed](docs/accuracy.md).
+Abilities are things like sending input or using Bluetooth. Some of these entitlements are in a form that macOS [can override](site/method.html); the lists mark them. Programs that also carry an entitlement named after a prompt, such as `photoanalysisd` for contacts, are named but not counted, because macOS may ask. `python3 scripts/check_data.py` prints the numbers in the table. `python3 scripts/crosscheck.py` compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. `python3 scripts/check_notes.py --links` looks up all 219 quotes in their sources: 219 found word for word. The 137 lines in plain words cannot be checked that way; [what this proves and what not](docs/accuracy.md).
 
 ## Limits
 
@@ -105,6 +105,6 @@ Abilities are things like sending input or using Bluetooth. Some of these entitl
 
 ## Contributing
 
-Pick a program that has no explanation, and write one sentence with a source: [CONTRIBUTING.md](CONTRIBUTING.md). It takes about ten minutes.
+Pick a program that has no explanation, and quote one sentence from a source: [CONTRIBUTING.md](CONTRIBUTING.md). It takes about ten minutes.
 
-Built with AI help (Claude). Not affiliated with Apple. The MIT license covers the code, the notes and the compilation. Program names, entitlements and quoted lines in `data/` come from macOS and remain Apple's. The website's font, Archivo, is under the [OFL](site/archivo-OFL.txt).
+Built with AI help (Claude). Not affiliated with Apple. The MIT license covers the code, our own words in the notes, and the compilation. Program names, entitlements and lines quoted from macOS in `data/` and `notes/` remain Apple's, and other quotes remain their authors'. The website's font, Archivo, is under the [OFL](site/archivo-OFL.txt).

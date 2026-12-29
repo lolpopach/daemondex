@@ -2,7 +2,8 @@
   "program": "locationd",
   "statements": [
     {
-      "text": "Works out where the Mac is, and keeps track of which apps may know.",
+      "quote": "locationd obtains geographic location and manages the authorization for apps, daemons and widgets that request location updates.",
+      "plain": "Finds out where the Mac is, and manages which programs may know.",
       "basis": "man",
       "source": "man:locationd(8)"
     }

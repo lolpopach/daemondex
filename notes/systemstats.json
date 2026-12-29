@@ -2,7 +2,8 @@
   "program": "systemstats",
   "statements": [
     {
-      "text": "Reports statistics about the Mac's power use. Its manual page describes the command, not the copy that runs in the background.",
+      "quote": "The systemstats command shows a selection of statistics about system power usage.",
+      "plain": "Shows statistics about the Mac's power use. This describes the command of that name, not the copy that runs in the background.",
       "basis": "man",
       "source": "man:systemstats(8)"
     }

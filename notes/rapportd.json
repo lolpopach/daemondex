@@ -2,7 +2,8 @@
   "program": "rapportd",
   "statements": [
     {
-      "text": "Connects your Apple devices to each other, for example to hand a phone call over to the Mac.",
+      "quote": "Daemon that enables Phone Call Handoff and other communication features between Apple devices.",
+      "plain": "Lets your Apple devices work together, for example to take a call from your phone on the Mac.",
       "basis": "man",
       "source": "man:rapportd(8)"
     }

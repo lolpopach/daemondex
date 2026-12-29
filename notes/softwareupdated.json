@@ -2,7 +2,7 @@
   "program": "softwareupdated",
   "statements": [
     {
-      "text": "Runs software updates.",
+      "quote": "softwareupdated is the main daemon responsible for running software updates.",
       "basis": "man",
       "source": "man:softwareupdated(8)"
     }

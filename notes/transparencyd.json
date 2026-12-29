@@ -2,15 +2,15 @@
   "program": "transparencyd",
   "statements": [
     {
-      "text": "Checks that the encryption keys used by Messages match a public log, so that a swapped key can be noticed.",
+      "quote": "transparencyd is a system daemon that verifies transparency information for identityservicesd and it's clients, like Messages.app.",
+      "plain": "Checks that the public keys used for messages agree with a record that others can inspect. A public key is what a device uses to encrypt a message to someone.",
       "basis": "man",
       "source": "man:transparencyd(8)"
     },
     {
-      "text": "Apple explains the idea behind it as Contact Key Verification.",
-      "basis": "apple",
-      "source": "https://security.apple.com/blog/imessage-contact-key-verification/",
-      "date": "2023-10"
+      "quote": "there is a publicly auditable, verifiable, log-backed map data structure to ensure consistency of IDS/iMessage public keys",
+      "basis": "man",
+      "source": "man:transparencyd(8)"
     }
   ]
 }

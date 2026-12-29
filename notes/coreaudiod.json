@@ -2,22 +2,19 @@
   "program": "coreaudiod",
   "statements": [
     {
-      "text": "Its manual page says only that it is used for Core Audio, Apple's framework for working with audio hardware.",
+      "quote": "coreaudiod is a daemon used for Core Audio related purposes.",
+      "plain": "Works for Core Audio, the part of macOS that deals with sound.",
       "basis": "man",
-      "source": "man:coreaudiod(8)",
-      "also": {
-        "basis": "apple",
-        "source": "https://developer.apple.com/documentation/coreaudio"
-      }
+      "source": "man:coreaudiod(8)"
     },
     {
-      "text": "One person lost all sound in 2015 after stopping it with a command. The answers show how to start it again.",
+      "quote": "sudo killall coreaudiod made it so I don't have any sound at all",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/187983",
       "date": "2015-05"
     },
     {
-      "text": "One person asked in 2011 why it used 5% or more of the processor while music played. An answer from 2013 blamed the noise reduction setting of the microphone.",
+      "quote": "Every time I listen to music on iTunes or VLC, I notice that the process coreaudiod causes an unusually high CPU usage (5% or more).",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/24913",
       "date": "2011-09"

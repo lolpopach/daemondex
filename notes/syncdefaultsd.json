@@ -2,13 +2,10 @@
   "program": "syncdefaultsd",
   "statements": [
     {
-      "text": "The program behind a store in iCloud where an app can keep values that it shares between your devices.",
+      "quote": "syncdefaultsd is the system daemon backing the NSUbiquitousKeyValueStore feature.",
+      "plain": "The program behind a small store in iCloud, where apps keep settings that your devices share.",
       "basis": "man",
-      "source": "man:syncdefaultsd(8)",
-      "also": {
-        "basis": "apple",
-        "source": "https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore"
-      }
+      "source": "man:syncdefaultsd(8)"
     }
   ]
 }

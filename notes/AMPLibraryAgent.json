@@ -2,7 +2,7 @@
   "program": "AMPLibraryAgent",
   "statements": [
     {
-      "text": "Manages the media library of the Music and TV apps.",
+      "quote": "The media library agent for Music.app and TV.app.",
       "basis": "man",
       "source": "man:AMPLibraryAgent(8)"
     }

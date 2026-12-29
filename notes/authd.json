@@ -2,16 +2,13 @@
   "program": "authd",
   "statements": [
     {
-      "text": "A helper inside the Security framework. securityd's manual page lists it as a related program.",
+      "quote": "authd.xpc",
+      "plain": "A helper inside Security, a framework of macOS.",
       "basis": "system",
-      "source": "cmd:ls /System/Library/Frameworks/Security.framework/Versions/A/XPCServices",
-      "also": {
-        "basis": "man",
-        "source": "man:securityd(1)"
-      }
+      "source": "cmd:ls /System/Library/Frameworks/Security.framework/Versions/A/XPCServices"
     }
   ],
   "unknown": [
-    "Apple refers to a manual page authd(8) that is not included in this version of macOS."
+    "What it does. The manual page of securityd refers to a page authd(8), which is not included in this version of macOS."
   ]
 }

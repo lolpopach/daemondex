@@ -2,14 +2,13 @@
   "program": "WallpaperAgent",
   "statements": [
     {
-      "text": "Publishes the services com.apple.wallpaper and com.apple.wallpaper.CacheDelete, among others.",
+      "quote": "\"com.apple.wallpaper\" => true",
+      "plain": "Its job file offers a service named com.apple.wallpaper.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.wallpaper.plist"
-    },
-    {
-      "text": "Apple's guide explains the wallpaper feature. It does not name this program.",
-      "basis": "apple",
-      "source": "https://support.apple.com/guide/mac-help/change-wallpaper-settings-mchlp3013/mac"
     }
+  ],
+  "unknown": [
+    "What it does. Apple's guide explains the wallpaper settings, but does not name this program."
   ]
 }

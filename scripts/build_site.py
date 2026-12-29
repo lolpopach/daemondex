@@ -68,7 +68,7 @@ def age(s):
     if date := s.get("date"):
         out += ", " + (f"{MONTHS[int(date[5:]) - 1]} {date[:4]}" if re.fullmatch(r"\d{4}-\d\d", date) else date)
     if about := s.get("macOS"):
-        out += f", about macOS {about}" + (", an older version" if int(about.split(" to ")[-1].split(".")[0]) < NOW else "")
+        out += f", about macOS {about}" + (", an older version" if old(s) else "")
     return e(out)
 
 
@@ -87,10 +87,20 @@ def source_html(source, up):
     return f'<a href="{e(source)}" rel="noopener">{e(host)}</a>'
 
 
+def old(s):
+    """Whether a source is about an earlier macOS than this one."""
+    return "macOS" in s and int(s["macOS"].split(" to ")[-1].split(".")[0]) < NOW
+
+
+def line_of(s):
+    """A statement for lists: the plain words if there are any, else the quote."""
+    return s.get("plain", f'“{s["quote"]}”') + (f' (Seen in macOS {s["macOS"]}.)' if old(s) else "")
+
+
 def about(program, note):
     """One line on what it does, and never a guess."""
     if note:
-        return note["statements"][0]["text"]
+        return line_of(note["statements"][0])
     line = program.get("manPage", {}).get("line")
     return f"Apple's manual page: “{line}”." if line else ""
 
@@ -104,9 +114,9 @@ def kinds_nav(counts, up, current=None):
 
 
 def more_words(p, note):
-    """Words the search should find a program by, beyond its name and first line: the other statements, and what it may use."""
-    said = [s["text"] for s in (note or {}).get("statements", [])[1:]]
-    if any(s["basis"] == "reported" and "processor" in s["text"] for s in (note or {}).get("statements", [])):
+    """Words the search should find a program by, beyond its name and first line: the quotes and the other statements."""
+    said = [t for i, s in enumerate((note or {}).get("statements", [])) for t in (s["quote"] if "plain" in s or i else "", s.get("plain", "") if i else "") if t]
+    if any(s["basis"] == "reported" and re.search(r"CPU|\d%", s["quote"]) for s in (note or {}).get("statements", [])):
         said.append("high cpu usage")
     return " ".join(said)
 
@@ -135,7 +145,7 @@ def front(d, N, counts, base):
                        + "\n".join(name_link(p, N.get(p["name"]), "", True) for p in members) + "</p></section>\n")
     extra = "\n".join(name_link(p, None, "", False) for p in sorted(helpers, key=by_name))
     nofile = [n for n in N if n not in {p["name"] for p in d["programs"]}]
-    links = "\n".join(f'<a href="p/{n.lower()}/" data-d="{e(N[n]["statements"][0]["text"])}">{e(n)}</a>' for n in nofile)
+    links = "\n".join(f'<a href="p/{n.lower()}/" data-d="{e(line_of(N[n]["statements"][0]))}">{e(n)}</a>' for n in nofile)
     assert sum(len([p for p in launchd if main_start(p) == key]) for key, _, _ in GROUPS) == len(launchd), "a program is in no group"
     off, flag = (sum(main_start(p) == k for p in launchd) for k in ("off", "flag"))
     plain = f"macOS has job files for {len(launchd)} background programs."
@@ -157,14 +167,18 @@ def front(d, N, counts, base):
 <div class="reader" aria-hidden="true"><b></b><i></i><span></span></div>
 <script type="application/ld+json">{json.dumps(data).replace("<", chr(92) + "u003c")}</script>"""
     return page("", f"The {len(launchd)} background programs of macOS, explained from the system itself",
-                f"What each of the {len(launchd)} background programs in macOS {d['macOS']['version']} does, what starts it, and what it may access without asking you. Every statement has a source.",
+                f"What each of the {len(launchd)} background programs in macOS {d['macOS']['version']} does, what starts it, and what it may access without asking you. Every statement quotes its source.",
                 body, base, script=True, marked=True)
 
 
-def statement_html(s, up, cls=""):
+def statement_html(s, up, first=False):
+    """The plain words, marked as ours, then the words of the source."""
     label = "" if s["basis"] == "reported" else BASIS[s["basis"]] + ": "
-    second = f'<br>{BASIS[s["also"]["basis"]]}: {source_html(s["also"]["source"], up)}{age(s["also"])}' if "also" in s else ""
-    return f'<p{cls}>{e(s["text"])}<span class="src">{label}{source_html(s["source"], up)}{age(s)}{second}</span></p>'
+    big = ' class="say"' if first else ""
+    quote = f'<code>{e(s["quote"])}</code>' if s["basis"] == "system" else f'“{e(s["quote"])}”'
+    quote = f'<p{"" if "plain" in s else big}>{quote}<span class="src">{label}{source_html(s["source"], up)}{age(s)}</span></p>'
+    ours = f'<p{big}>{e(s["plain"])}<span class="src">In plain words (our reading)</span></p>' if "plain" in s else ""
+    return f'<div class="told">{ours}{quote}</div>'
 
 
 def row(title, inner):
@@ -178,7 +192,7 @@ def said_and_unknown(note, up):
 
 
 def told(note, up):
-    return "".join(statement_html(s, up, ' class="say"' if i == 0 else "") for i, s in enumerate(s for s in (note or {}).get("statements", []) if s["basis"] != "reported"))
+    return "".join(statement_html(s, up, i == 0) for i, s in enumerate(s for s in (note or {}).get("statements", []) if s["basis"] != "reported"))
 
 
 def program_page(p, note, d, base):
@@ -245,7 +259,7 @@ def program_page(p, note, d, base):
     commands += "".join(f"\nplutil -p {j['file']}" for j in p["jobs"]) + (f"\n{man_command(p['name'])}" if "manPage" in p else "")
     out.append(row("Check it yourself", f"<pre>{e(commands)}</pre>"))
     if note:
-        out.append(row("Wrong or incomplete?", f'<p><a href="{edit}">Edit this text</a>. It is one small file, and every statement needs a source.</p>'))
+        out.append(row("Wrong or incomplete?", f'<p><a href="{edit}">Edit this text</a>. It is one small file, and every statement needs the words of a source.</p>'))
     out.append("</main>")
 
     description = about(p, note) or f"{p['name']} is a background program in macOS."
@@ -287,6 +301,7 @@ def method_page(d, counts, N, base):
                   man=sum("manPage" in p for p in launchd), jobs=sum(len(p["jobs"]) for p in launchd), version=d["macOS"]["version"], build=d["macOS"]["build"], repo=REPO,
                   unreadable=sum(p["state"] == "unreadable" for p in launchd), names=len({p["name"] for p in launchd}), missing=sum(p["state"] == "missing" for p in launchd),
                   off=sum(main_start(p) == "off" for p in launchd), flag=sum(main_start(p) == "flag" for p in launchd), asked=sum(bool(may_be_asked(p)) for p in launchd))
+    values["found"] = sum(len(n["statements"]) for n in N.values())  # check_notes.py --links fails unless all are found
     body = re.sub(r"\{(\w+)\}", lambda m: str(values[m[1]]), body)
     return "method/", page("method/", "How daemondex knows what it says", "Where every fact comes from, what an entitlement does and does not prove, and what is still unknown.", body, base)
 
@@ -305,7 +320,7 @@ def main():
     launchd = [p for p in d["programs"] if p["kind"] == "launchd"]
     counts = {s["key"]: sum(any(t is s for t, _ in access(p)) for p in launchd) for s in SERVICES}
     FOOT = (f'<p>Read from macOS {d["macOS"]["version"]} ({d["macOS"]["build"]}). Entitlements say what a program is allowed to do, not what it does. '
-            f'Not affiliated with Apple, whose names, entitlements and quoted lines remain its own. No trackers, no cookies.</p><p><a href="{REPO}">Source, data and corrections</a></p>')
+            f'Not affiliated with Apple. Its names, entitlements and quoted lines remain its own, other quotes their authors\'. No trackers, no cookies.</p><p><a href="{REPO}">Source, data and corrections</a></p>')
 
     if out.exists():
         if not (out / "style.css").exists() and any(out.iterdir()):
@@ -322,7 +337,7 @@ def main():
             path = f"p/{name.lower()}/"
             body = (f'<main id="main" class="page"><h1>{e(name)}</h1><p class="where">No job file on the sealed system volume names this program, so there are no extracted facts to show.</p>'
                     + row("What it does", told(note, "../../")) + said_and_unknown(note, "../../") + "</main>")
-            pages[path] = page(path, f"{name} on macOS: what it is", note["statements"][0]["text"], body, base)
+            pages[path] = page(path, f"{name} on macOS: what it is", line_of(note["statements"][0]), body, base)
     for s in SERVICES:
         if counts[s["key"]]:
             path, text = access_page(s, d, N, counts, base)
