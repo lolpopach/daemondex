@@ -9,12 +9,14 @@
     {
       "text": "Apple's research describes the grouping of faces as a periodic task, typically run overnight while the device charges. It does not name this program.",
       "basis": "research",
-      "source": "https://machinelearning.apple.com/research/recognizing-people-photos"
+      "source": "https://machinelearning.apple.com/research/recognizing-people-photos",
+      "date": "2021-07"
     },
     {
-      "text": "People notice it using a large share of the processor.",
+      "text": "One person asked in 2017 why it used 77% of the processor on a new iMac while Photos was closed. The accepted answer presumes a large photo library being processed for the first time.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/310594"
+      "source": "https://apple.stackexchange.com/q/310594",
+      "date": "2017-12"
     }
   ],
   "unknown": [

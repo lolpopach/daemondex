@@ -4,7 +4,9 @@
     {
       "text": "Works out which extra components, such as those for Siri and AI features, need updating, and fetches the lists of what is available.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/03/09/how-macos-26-tahoe-updates-3-catalogues-and-preparing-to-download/"
+      "source": "https://eclecticlight.co/2026/03/09/how-macos-26-tahoe-updates-3-catalogues-and-preparing-to-download/",
+      "date": "2026-03",
+      "macOS": "26"
     }
   ]
 }

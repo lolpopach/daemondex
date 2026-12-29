@@ -2,9 +2,13 @@
   "program": "MTLCompilerService",
   "statements": [
     {
-      "text": "A helper inside Metal, Apple's framework for graphics and computing on the graphics processor.",
+      "text": "A helper inside Metal, Apple's framework for drawing 3D graphics and computing on the graphics processor.",
       "basis": "system",
-      "source": "cmd:ls /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices"
+      "source": "cmd:ls /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/metal"
+      }
     }
   ],
   "unknown": [

@@ -4,7 +4,9 @@
     {
       "text": "Runs macOS's privacy permission system. When a program wants protected data, tccd checks recorded decisions and tells the system whether to allow it.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/04/07/privacy-protected-folders/"
+      "source": "https://eclecticlight.co/2026/04/07/privacy-protected-folders/",
+      "date": "2026-04",
+      "macOS": "26"
     },
     {
       "text": "Apple describes the rules: apps need your consent before opening files in places such as Documents and Downloads.",

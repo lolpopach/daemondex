@@ -2,7 +2,7 @@
   "program": "SecurityAgent",
   "statements": [
     {
-      "text": "Shows the window that asks for your password when a program needs permission for a protected action.",
+      "text": "Shows the window that asks you to authorise something, and handles what you enter there.",
       "basis": "man",
       "source": "man:SecurityAgent(8)"
     }

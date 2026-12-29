@@ -2,7 +2,7 @@
   "program": "WallpaperAgent",
   "statements": [
     {
-      "text": "Publishes the service com.apple.wallpaper, and another that lets macOS ask it to clear cached files.",
+      "text": "Publishes the services com.apple.wallpaper and com.apple.wallpaper.CacheDelete, among others.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.wallpaper.plist"
     },

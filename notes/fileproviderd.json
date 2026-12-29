@@ -2,7 +2,7 @@
   "program": "fileproviderd",
   "statements": [
     {
-      "text": "Coordinates the extensions through which apps offer files from other places, such as cloud storage.",
+      "text": "Controls how extensions work together with filecoordinationd. It also coordinates listing items and looking up their properties.",
       "basis": "man",
       "source": "man:fileproviderd(8)"
     },

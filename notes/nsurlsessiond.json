@@ -2,19 +2,19 @@
   "program": "nsurlsessiond",
   "statements": [
     {
-      "text": "Downloads and uploads in the background for other programs, so its traffic usually belongs to one of them.",
+      "text": "Carries out uploads and downloads in the background for programs that have asked for that.",
       "basis": "man",
-      "source": "man:nsurlsessiond(8)"
+      "source": "man:nsurlsessiond(8)",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/foundation/urlsessionconfiguration/background(withidentifier:)"
+      }
     },
     {
-      "text": "Apps ask for this with a background session.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/documentation/foundation/urlsessionconfiguration/background(withidentifier:)"
-    },
-    {
-      "text": "People ask how to find out which program a download belongs to.",
+      "text": "One person asked in 2015 how to find out what it was downloading, over 400 MB at a time. For another it was a WhatsApp backup in iCloud.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/205249"
+      "source": "https://apple.stackexchange.com/q/205249",
+      "date": "2015-09"
     }
   ]
 }

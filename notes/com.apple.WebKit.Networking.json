@@ -4,7 +4,8 @@
     {
       "text": "Does the network traffic and storage for web pages, shared by the page processes of one browsing session.",
       "basis": "research",
-      "source": "https://docs.webkit.org/Deep%20Dive/Architecture/WebKit2.html"
+      "source": "https://docs.webkit.org/Deep%20Dive/Architecture/WebKit2.html",
+      "date": "undated"
     }
   ]
 }

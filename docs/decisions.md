@@ -3,6 +3,11 @@
 - **"Background program" means a program with a launchd job.** XPC services and app extensions are extracted too, but listed and counted apart. Otherwise "every" would be open to argument.
 - **One record per file, not per job.** 923 jobs start 857 programs.
 - **Only services with a public meaning are counted** as protected data (`Sources/DaemondexCore/services.json`, each with its source). Others, such as `kTCCServiceLiverpool`, are shown raw.
+- **"May be asked" is not counted.** `gamed`, `photoanalysisd`, `siriactionsd` and others list a service under `tcc.allow` and also under `tcc.allow-prompting` or `tcc.allow-or-regional-prompt`. Apple documents neither, so "without asking you" is not proven for them.
+- **Turned-off jobs have their own group.** `Disabled` is the default, not the state on your Mac: something can enable the job. So the site says "turned off unless enabled", and "depends on a feature flag" where the key is conditional.
+- **Old reports carry their year in the sentence.** One forum thread from 2016 must not read as a fact about today. The check refuses "People report".
+- **A program with a manual page must have a note that cites it.** Three notes once said that a page was missing or silent when it was there.
+- **The front page opens with Photos marked.** Unmarked, the first screen was a list of names, and the idea showed only after a click. With one kind marked, the headline, the yellow and the control explain each other at once. The address stays clean until the visitor picks a kind, and the marks are in the HTML, so they do not need JavaScript.
 - **Full Disk Access is counted apart.** A program that has it can reach more, but saying "may use your photos" of all of them would stretch the entitlement.
 - **Names `tccd` does not know are reported, not interpreted.** `audioaccessoryd` lists `kTTCServiceBluetoothPeripheral`. It looks like a slip, but whether it has an effect is unknown.
 - **Start conditions behind a feature flag are shown with the flag.** The file does not say which way it is set.

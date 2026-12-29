@@ -4,7 +4,9 @@
     {
       "text": "Analyses the content of pictures, including reading text inside images so that Spotlight can find it.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/"
+      "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/",
+      "date": "2026-02",
+      "macOS": "26"
     },
     {
       "text": "Its job file lists services named for Photos and HomeKit, and an hourly background task that waits until nobody is using the Mac.",
@@ -12,14 +14,18 @@
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.mediaanalysisd.plist"
     },
     {
-      "text": "People see it use a lot of processor time.",
+      "text": "In 2024 one person measured 16 hours of processor time in 36 hours on a new Mac mini, and wrote that macOS 15.3 ended it. In 2026 another reported the problem on macOS 26.4.1.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/477679"
+      "source": "https://apple.stackexchange.com/q/477679",
+      "date": "2024-12",
+      "macOS": "15 to 26"
     },
     {
-      "text": "A journalist who saw it use up to 150% found others blaming the analysis of their photo library.",
+      "text": "A news writer saw it use up to 150% of the processor in 2026. The article names AI analysis of photos as a possible reason, and says that some users of macOS 26.5 had slow Macs.",
       "basis": "reported",
-      "source": "https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/"
+      "source": "https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/",
+      "date": "2026-06",
+      "macOS": "26"
     }
   ],
   "unknown": [

@@ -22641,6 +22641,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/bluetoothuserd.8",
         "line" : "Handles user context Bluetooth features",
         "section" : "8"
       },
@@ -48843,6 +48844,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/deleted_helper.8",
         "line" : "The APFS purge daemon",
         "section" : "8"
       },
@@ -58059,6 +58061,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/FeatureAccessAgent.8",
         "line" : "iCloud Subscription Status Management",
         "section" : "8"
       },
@@ -64885,7 +64888,7 @@
           "service" : "kTCCServiceAddressBook"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceGameCenterFriends"
         },
         {
@@ -67019,7 +67022,7 @@
           "service" : "kTCCServiceAddressBook"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceCamera"
         },
         {
@@ -70833,7 +70836,7 @@
     {
       "access" : [
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
@@ -71278,7 +71281,7 @@
     {
       "access" : [
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
@@ -103022,6 +103025,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man8/perfpowermetricd.1",
         "line" : "supports metric monitor",
         "section" : "1"
       },
@@ -104151,7 +104155,7 @@
     {
       "access" : [
         {
-          "how" : "overridable",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
@@ -105400,7 +105404,7 @@
     {
       "access" : [
         {
-          "how" : "overridable",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
@@ -105520,7 +105524,7 @@
     {
       "access" : [
         {
-          "how" : "overridable",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
@@ -118541,7 +118545,7 @@
     {
       "access" : [
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAppleEvents"
         }
       ],
@@ -118604,23 +118608,23 @@
     {
       "access" : [
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAppleEvents"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceListenEvent"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceMicrophone"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceSystemPolicyDocumentsFolder"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceVoiceBanking"
         }
       ],
@@ -121318,6 +121322,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/securityuploadd.8",
         "line" : "Keychain Metrics Uploader",
         "section" : "8"
       },
@@ -121635,6 +121640,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/sensingpredictd.8",
         "line" : "Sensing and Intelligence daemon for AirPods and other Audio Accessories",
         "section" : "8"
       },
@@ -126398,31 +126404,31 @@
     {
       "access" : [
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAddressBook"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceAppleEvents"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceCalendar"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceMediaLibrary"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServicePhotos"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceScreenCapture"
         },
         {
-          "how" : "allow",
+          "how" : "prompt",
           "service" : "kTCCServiceSystemPolicyAppData"
         }
       ],
@@ -133502,6 +133508,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man8/spotlighthelper.8",
         "line" : "Spotlight Diagnostic Extension Helper",
         "section" : "8"
       },
@@ -148224,6 +148231,7 @@
       ],
       "kind" : "launchd",
       "manPage" : {
+        "file" : "/usr/share/man/man1/usbctelemetryd.8",
         "line" : "Daemon used for collecting USB Type-C Analytics",
         "section" : "8"
       },

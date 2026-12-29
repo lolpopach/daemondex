@@ -22,6 +22,17 @@ public struct Note: Codable, Equatable {
         public var text: String
         public var basis: Basis
         public var source: String
+        /// When the source was written, "2016-01", "2016" or "undated", and the macOS it is about. Required for `reported` and `research`.
+        public var date: String?
+        public var macOS: String?
+        public var also: Second?
+    }
+    /// A second source for the same statement.
+    public struct Second: Codable, Equatable {
+        public var basis: Statement.Basis
+        public var source: String
+        public var date: String?
+        public var macOS: String?
     }
     public var program: String
     public var statements: [Statement]
@@ -45,5 +56,21 @@ public enum Notes {
     public static func note(for name: String) -> Note? {
         guard let directory, !name.contains("/"), let data = FileManager.default.contents(atPath: "\(directory)/\(name).json") else { return nil }
         return try? JSONDecoder().decode(Note.self, from: data)
+    }
+}
+
+/// How old a source is, in words.
+public enum Age {
+    private static let months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    /// "2016-01" is "January 2016"; anything else is returned as it is.
+    public static func text(_ date: String) -> String {
+        let parts = date.split(separator: "-")
+        guard parts.count == 2, let m = Int(parts[1]), (1...12).contains(m) else { return date }
+        return "\(months[m - 1]) \(parts[0])"
+    }
+    /// "11 to 12" is old on macOS 27, "26 to 27" is not.
+    public static func isOld(_ about: String, now: Int) -> Bool {
+        guard let last = about.components(separatedBy: " to ").last?.split(separator: ".").first.flatMap({ Int($0) }) else { return false }
+        return last < now
     }
 }

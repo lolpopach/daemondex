@@ -2,9 +2,13 @@
   "program": "sandboxd",
   "statements": [
     {
-      "text": "Works for the sandbox, the part of the kernel that restricts what programs may touch.",
+      "text": "Does work for the sandbox, with which a program restricts its own access to the system to limit damage if it is attacked.",
       "basis": "man",
-      "source": "man:sandboxd(8)"
+      "source": "man:sandboxd(8)",
+      "also": {
+        "basis": "man",
+        "source": "man:sandbox(7)"
+      }
     }
   ]
 }

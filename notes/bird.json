@@ -2,14 +2,15 @@
   "program": "bird",
   "statements": [
     {
-      "text": "One of the programs behind keeping documents in iCloud.",
+      "text": "One of the programs behind Documents in the Cloud, the feature that keeps documents in iCloud.",
       "basis": "man",
       "source": "man:bird(8)"
     },
     {
-      "text": "People report it running all the time.",
+      "text": "In 2016 one person found it using more than 150% of a processor core without a break. It kept failing to upload one item to iCloud Drive, and stopped once that item's folder was gone.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/222859"
+      "source": "https://apple.stackexchange.com/q/222859",
+      "date": "2016-01"
     }
   ]
 }

@@ -5,6 +5,11 @@
       "text": "Its manual page says only that it is a daemon.",
       "basis": "man",
       "source": "man:searchpartyd(8)"
+    },
+    {
+      "text": "Its job file publishes services with names such as \"beaconmanager\", \"accessorydiscoverymanager\" and \"pairingmanager\".",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.icloud.searchpartyd.plist"
     }
   ],
   "unknown": [

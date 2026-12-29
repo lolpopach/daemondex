@@ -2,9 +2,13 @@
   "program": "Siri",
   "statements": [
     {
-      "text": "The Siri app inside CoreServices. Apple's guide explains what Siri can do; it does not describe this program.",
-      "basis": "apple",
-      "source": "https://support.apple.com/guide/mac-help/use-siri-mchl6b029310/mac"
+      "text": "The Siri app that ships with macOS. Apple's guide explains what Siri can do; it does not describe this program.",
+      "basis": "system",
+      "source": "cmd:ls -d /System/Library/CoreServices/Siri.app",
+      "also": {
+        "basis": "apple",
+        "source": "https://support.apple.com/guide/mac-help/use-siri-mchl6b029310/mac"
+      }
     }
   ]
 }

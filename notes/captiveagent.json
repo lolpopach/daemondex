@@ -2,7 +2,7 @@
   "program": "captiveagent",
   "statements": [
     {
-      "text": "Checks whether a network has a login page, as in hotels, and can sign in to it.",
+      "text": "Checks whether a network has a web page where you must log in, and can log in and out there.",
       "basis": "man",
       "source": "man:captiveagent(8)"
     }

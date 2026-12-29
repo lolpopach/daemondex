@@ -2,7 +2,7 @@
   "program": "symptomsd",
   "statements": [
     {
-      "text": "Serves Apple's private Symptoms framework.",
+      "text": "Provides services for the Symptom framework.",
       "basis": "man",
       "source": "man:symptomsd(8)"
     }

@@ -2,7 +2,7 @@
   "program": "watchdogd",
   "statements": [
     {
-      "text": "Checks that the system is still making progress. If it is stuck, it can restart the Mac.",
+      "text": "Checks that the system is healthy and making progress. If it is not, it tries to correct that, and in the end may force a kernel panic so that the Mac becomes usable again.",
       "basis": "man",
       "source": "man:watchdogd(8)"
     }

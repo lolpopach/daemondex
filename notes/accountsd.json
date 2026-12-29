@@ -2,9 +2,13 @@
   "program": "accountsd",
   "statements": [
     {
-      "text": "Ships inside the Accounts framework, which lets apps use accounts you have set up without asking for the password again.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/documentation/accounts"
+      "text": "Ships inside the Accounts framework, which Apple describes as a way for people to use their external accounts in an app without entering their login again.",
+      "basis": "system",
+      "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/accounts"
+      }
     },
     {
       "text": "Its job file publishes a service named accountmanager.",
@@ -12,14 +16,18 @@
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist"
     },
     {
-      "text": "People report high processor use.",
+      "text": "One person asked in 2015 why it used so much of the processor. Two answers, from 2015 and 2020, connect that with accounts in Mail.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/182059"
+      "source": "https://apple.stackexchange.com/q/182059",
+      "date": "2015-04",
+      "macOS": "10.10"
     },
     {
-      "text": "People ask why it wants to use the login keychain.",
+      "text": "One person asked in 2013 why it kept asking to use the login keychain. The answer was to check and repair that keychain.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/80200"
+      "source": "https://apple.stackexchange.com/q/80200",
+      "date": "2013-01",
+      "macOS": "10.8"
     }
   ]
 }

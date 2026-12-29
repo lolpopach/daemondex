@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916 799" width="916" height="799" role="img" aria-label="Terminal output of: daemondex mediaanalysisd.  mediaanalysisd   /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd   What it does  Analyses the content of pictures, including reading text inside images so that Spotlight">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 913" width="924" height="913" role="img" aria-label="Terminal output of: daemondex mediaanalysisd.  mediaanalysisd   /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd   What it does  Analyses the content of pictures, including reading text inside images so that Spotlight">
 <style>
 text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #d9d9d9; white-space: pre }
 .b { font-weight: 700; fill: #ffe600 } .d { fill: #9a9a9a }
@@ -14,38 +14,44 @@ text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill
 <text x="22" y="115"><tspan class="b">What it does</tspan></text>
 <text x="22" y="134"><tspan>  Analyses the content of pictures, including reading text inside images so that Spotlight</tspan></text>
 <text x="22" y="153"><tspan>  can find it.</tspan></text>
-<text x="22" y="172"><tspan class="d">    https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/</tspan></text>
-<text x="22" y="191"><tspan>  Its job file lists services named for Photos and HomeKit, and an hourly background task</tspan></text>
-<text x="22" y="210"><tspan>  that waits until nobody is using the Mac.</tspan></text>
-<text x="22" y="229"><tspan class="d">    seen with: plutil -p /System/Library/LaunchAgents/com.apple.mediaanalysisd.plist</tspan></text>
-<text x="22" y="248"></text>
-<text x="22" y="267"><tspan class="b">People report</tspan></text>
-<text x="22" y="286"><tspan>  People see it use a lot of processor time.</tspan></text>
-<text x="22" y="305"><tspan class="d">    https://apple.stackexchange.com/q/477679</tspan></text>
-<text x="22" y="324"><tspan>  A journalist who saw it use up to 150% found others blaming the analysis of their photo</tspan></text>
-<text x="22" y="343"><tspan>  library.</tspan></text>
-<text x="22" y="362"><tspan class="d">    https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/</tspan></text>
-<text x="22" y="381"></text>
-<text x="22" y="400"><tspan class="b">Not known</tspan></text>
-<text x="22" y="419"><tspan>  Which analyses run for Photos, which for Spotlight, and what makes one run take hours.</tspan></text>
-<text x="22" y="438"></text>
-<text x="22" y="457"><tspan class="b">What starts it</tspan><tspan class="d">  launch agent com.apple.mediaanalysisd</tspan></text>
-<text x="22" y="476"><tspan>  - com.apple.mediaanalysisd.background.scheduler: about every hour, only while nobody is</tspan></text>
-<text x="22" y="495"><tspan>    using the Mac.</tspan></text>
-<text x="22" y="514"><tspan>  - com.apple.mediaanalysisd.photos.face.fastpass: one-off task.</tspan></text>
-<text x="22" y="533"><tspan>  - com.apple.mediaanalysisd.photos.maintenance.fastpass: one-off task.</tspan></text>
-<text x="22" y="552"><tspan>  - com.apple.mediaanalysisd.photos.scene.fastpass: one-off task.</tspan></text>
-<text x="22" y="571"><tspan>  - com.apple.mediaanalysisd.photos.textunderstanding.fastpass: one-off task.</tspan></text>
-<text x="22" y="590"><tspan>  - com.apple.mediaanalysisd.preheat: one-off task.</tspan></text>
-<text x="22" y="609"><tspan>  - Another program contacts one of its 10 Mach services.</tspan></text>
-<text x="22" y="628"></text>
-<text x="22" y="647"><tspan class="b">What it may access without asking you</tspan></text>
-<text x="22" y="666"><tspan>  - Photos: your photo library</tspan></text>
-<text x="22" y="685"><tspan>  - Contacts: your contacts</tspan></text>
-<text x="22" y="704"><tspan>  - Home: your Home data</tspan></text>
-<text x="22" y="723"><tspan class="d">  Pre-approved in its code signature. Permission, not proof that it does so.</tspan></text>
+<text x="22" y="172"><tspan class="d">    https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/, February</tspan></text>
+<text x="22" y="191"><tspan class="d">    2026, about macOS 26, an older version</tspan></text>
+<text x="22" y="210"><tspan>  Its job file lists services named for Photos and HomeKit, and an hourly background task</tspan></text>
+<text x="22" y="229"><tspan>  that waits until nobody is using the Mac.</tspan></text>
+<text x="22" y="248"><tspan class="d">    seen with: plutil -p /System/Library/LaunchAgents/com.apple.mediaanalysisd.plist</tspan></text>
+<text x="22" y="267"></text>
+<text x="22" y="286"><tspan class="b">Reported by people, not verified</tspan></text>
+<text x="22" y="305"><tspan>  In 2024 one person measured 16 hours of processor time in 36 hours on a new Mac mini,</tspan></text>
+<text x="22" y="324"><tspan>  and wrote that macOS 15.3 ended it. In 2026 another reported the problem on macOS</tspan></text>
+<text x="22" y="343"><tspan>  26.4.1.</tspan></text>
+<text x="22" y="362"><tspan class="d">    https://apple.stackexchange.com/q/477679, December 2024, about macOS 15 to 26, an</tspan></text>
+<text x="22" y="381"><tspan class="d">    older version</tspan></text>
+<text x="22" y="400"><tspan>  A news writer saw it use up to 150% of the processor in 2026. The article names AI</tspan></text>
+<text x="22" y="419"><tspan>  analysis of photos as a possible reason, and says that some users of macOS 26.5 had slow</tspan></text>
+<text x="22" y="438"><tspan>  Macs.</tspan></text>
+<text x="22" y="457"><tspan class="d">    https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/,</tspan></text>
+<text x="22" y="476"><tspan class="d">    June 2026, about macOS 26, an older version</tspan></text>
+<text x="22" y="495"></text>
+<text x="22" y="514"><tspan class="b">Not known</tspan></text>
+<text x="22" y="533"><tspan>  Which analyses run for Photos, which for Spotlight, and what makes one run take hours.</tspan></text>
+<text x="22" y="552"></text>
+<text x="22" y="571"><tspan class="b">What starts it</tspan><tspan class="d">  launch agent com.apple.mediaanalysisd</tspan></text>
+<text x="22" y="590"><tspan>  - com.apple.mediaanalysisd.background.scheduler: about every hour, only while nobody is</tspan></text>
+<text x="22" y="609"><tspan>    using the Mac.</tspan></text>
+<text x="22" y="628"><tspan>  - com.apple.mediaanalysisd.photos.face.fastpass: one-off task.</tspan></text>
+<text x="22" y="647"><tspan>  - com.apple.mediaanalysisd.photos.maintenance.fastpass: one-off task.</tspan></text>
+<text x="22" y="666"><tspan>  - com.apple.mediaanalysisd.photos.scene.fastpass: one-off task.</tspan></text>
+<text x="22" y="685"><tspan>  - com.apple.mediaanalysisd.photos.textunderstanding.fastpass: one-off task.</tspan></text>
+<text x="22" y="704"><tspan>  - com.apple.mediaanalysisd.preheat: one-off task.</tspan></text>
+<text x="22" y="723"><tspan>  - Another program contacts one of its 10 Mach services.</tspan></text>
 <text x="22" y="742"></text>
-<text x="22" y="761"><tspan class="b">Right now</tspan></text>
-<text x="22" y="780"><tspan>  Running as you, process 1249, up 06-02:09:38, 0.0% CPU, 62 MB resident memory</tspan></text>
+<text x="22" y="761"><tspan class="b">What it may access without asking you</tspan></text>
+<text x="22" y="780"><tspan>  - Photos: your photo library</tspan></text>
+<text x="22" y="799"><tspan>  - Contacts: your contacts</tspan></text>
+<text x="22" y="818"><tspan>  - Home: your Home data</tspan></text>
+<text x="22" y="837"><tspan class="d">  Pre-approved in its code signature. Permission, not proof that it does so.</tspan></text>
+<text x="22" y="856"></text>
+<text x="22" y="875"><tspan class="b">Right now</tspan></text>
+<text x="22" y="894"><tspan>  Running as you, process 1249, up 06-02:53:46, 0.0% CPU, 51 MB resident memory</tspan></text>
 </g>
 </svg>

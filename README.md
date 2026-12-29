@@ -16,7 +16,12 @@ swift build -c release
 .build/release/daemondex mediaanalysisd
 ```
 
-A Homebrew formula is in [Formula/daemondex.rb](Formula/daemondex.rb).
+With Homebrew, once version 0.1.0 is released (**these lines do not work before that**, and the formula has not been tried with a real release):
+
+```sh
+brew tap lolpopach/daemondex https://github.com/lolpopach/daemondex
+brew install lolpopach/daemondex/daemondex
+```
 
 ## Use
 
@@ -63,19 +68,21 @@ launchd starts background programs from job files in `/System/Library`. daemonde
 
 Only the sealed system volume is read, so nothing about your Mac enters the data, and a test enforces it. There is no network code. The tool changes nothing and needs no password.
 
-What a program *does* cannot be read from a file. That part is 162 short notes in [notes/](notes), chosen from the names people mention in 9,701 questions on Ask Different ([data/asked.json](data/asked.json)). Each statement is marked as what the system says, what Apple says, what a named researcher found, or what people report.
+What a program *does* cannot be read from a file. That part is 162 short notes in [notes/](notes), chosen from the names people mention in 9,701 questions on Ask Different ([data/asked.json](data/asked.json)). Each statement is marked as what the system says, what Apple says, what a named researcher found, or what somebody reported and when.
 
 ## In macOS 27.3.1 (26C91)
 
 | | |
 |---|---|
-| programs with a launchd job | 857, from 923 job files |
+| program files named by launchd job files | 857 (854 names), from 923 job files |
+| of these, turned off in every job file | 30 |
+| on or off by a feature flag / not on the disk | 13 / 5 |
 | XPC services and app extensions, listed apart | 1,118 |
 | launchd programs with a manual page | 511 |
-| pre-approved for at least one kind of protected data | 304 |
-| for contacts / photos / Full Disk Access | 112 / 42 / 62 |
+| pre-approved for at least one kind of protected data or ability | 301, of which 2 are turned off |
+| for contacts / photos / Full Disk Access | 110 / 41 / 62 |
 
-Some of these entitlements, 11 of the 112 for contacts, are in a form that macOS [can override](site/method.html); `daemondex access contacts` marks them. `python3 scripts/check_data.py` prints the numbers in the table. `python3 scripts/crosscheck.py` compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. In a random sample of 40 notes, 8 of 54 statements were wrong or said more than the source; [what was found and fixed](docs/accuracy.md).
+Abilities are things like sending input or using Bluetooth. Some of these entitlements are in a form that macOS [can override](site/method.html); the lists mark them. Programs that also carry an entitlement named after a prompt, such as `photoanalysisd` for contacts, are named but not counted, because macOS may ask. `python3 scripts/check_data.py` prints the numbers in the table. `python3 scripts/crosscheck.py` compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. An independent check found that 64 of the first 219 statements said more than their source or were wrong. After the corrections, 8 of 60 randomly chosen ones still did, and were fixed; [what was found and fixed](docs/accuracy.md).
 
 ## Limits
 
@@ -100,4 +107,4 @@ Some of these entitlements, 11 of the 112 for contacts, are in a form that macOS
 
 Pick a program that has no explanation, and write one sentence with a source: [CONTRIBUTING.md](CONTRIBUTING.md). It takes about ten minutes.
 
-Built with AI help (Claude). Not affiliated with Apple. MIT license; the website's font, Archivo, is under the [OFL](site/archivo-OFL.txt).
+Built with AI help (Claude). Not affiliated with Apple. The MIT license covers the code, the notes and the compilation. Program names, entitlements and quoted lines in `data/` come from macOS and remain Apple's. The website's font, Archivo, is under the [OFL](site/archivo-OFL.txt).

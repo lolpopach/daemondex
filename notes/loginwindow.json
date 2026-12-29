@@ -4,7 +4,9 @@
     {
       "text": "Shows the login window and handles your login. launchd starts it late in startup.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2023/03/18/loginwindow-does-more-than-log-you-in/"
+      "source": "https://eclecticlight.co/2023/03/18/loginwindow-does-more-than-log-you-in/",
+      "date": "2023-03",
+      "macOS": "13"
     }
   ],
   "unknown": [

@@ -2,19 +2,22 @@
   "program": "WindowServer",
   "statements": [
     {
-      "text": "Puts everything you see on screen together: it manages windows, combines them into one picture, and passes clicks and keys to the right program.",
+      "text": "Manages windows, combines what they show into the picture on your screen, and routes events.",
       "basis": "man",
       "source": "man:WindowServer(8)"
     },
     {
       "text": "It runs from the moment the login window appears until the Mac shuts down, and is normally near the top of Activity Monitor's lists.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2025/12/13/explainer-windowserver-2/"
+      "source": "https://eclecticlight.co/2025/12/13/explainer-windowserver-2/",
+      "date": "2025-12"
     },
     {
-      "text": "People ask why it uses so much of the processor.",
+      "text": "One person asked in 2020 why it used 10 to 20% of the processor with little else running. The answers name different causes, such as the scaling of an external display.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/390492"
+      "source": "https://apple.stackexchange.com/q/390492",
+      "date": "2020-05",
+      "macOS": "10.15"
     }
   ]
 }

@@ -2,9 +2,10 @@
   "program": "corespotlightd",
   "statements": [
     {
-      "text": "Belongs to Core Spotlight, the separate index to which apps hand their own content, as opposed to files on disk.",
+      "text": "Linked with Core Spotlight, in which each app decides what to index and has its own index, apart from the index that Spotlight keeps for each disk.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/07/04/spotlight-and-core-spotlight-are-different/"
+      "source": "https://eclecticlight.co/2026/07/04/spotlight-and-core-spotlight-are-different/",
+      "date": "2026-07"
     },
     {
       "text": "Its job file publishes services for indexing and searching.",

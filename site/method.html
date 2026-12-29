@@ -2,16 +2,16 @@
 <p class="where">Facts are read from macOS {version} ({build}). Explanations are short texts written for this project, the first set with the help of an AI, and each statement names its source.</p>
 
 <section class="row"><h2>What is counted</h2><div>
-<p>Apple ships job files that tell <code>launchd</code>, the first process on a Mac, which programs to run in the background and when. This build has {jobs} jobs that start {total} different programs. Those are the {total} names on the front page.</p>
+<p>Apple ships job files that tell <code>launchd</code>, the first process on a Mac, which programs to run in the background and when. This build has {jobs} job files, which name {total} different program files. Those are on the front page. They have {names} different names, because two are called <code>softwareupdated</code> and three <code>CVMCompiler</code>. {missing} of the files are not on the disk.</p>
 <p>Apple also ships {helpers} XPC services and app extensions, small programs that start when an app or another program needs them. They are listed separately and never mixed into a count without saying so.</p>
-<p>Shipped is not the same as running. Many of these programs start only on certain Macs, for certain settings, or never. <code>daemondex &lt;name&gt;</code> tells you whether one is running on your Mac now.</p>
+<p>Shipped is not the same as running. {off} of the {total} are turned off in every job file, and run only if something enables them. {flag} more depend on a feature flag, an internal switch of macOS. Many others start only on certain Macs, for certain settings, or never. <code>daemondex &lt;name&gt;</code> tells you whether one is running on your Mac now.</p>
 </div></section>
 
 <section class="row" id="entitlements"><h2>What “may access without asking you” means</h2><div>
 <p class="say">When an app wants your photos, macOS asks you. When one of these programs does, macOS finds the answer already written in the program's code signature.</p>
 <p>The part of macOS that asks is called TCC, and it runs as <code>tccd</code>. A program signed by Apple can carry the entitlement <code>com.apple.private.tcc.allow</code> with a list of data types. When such a program asks for one of them, <code>tccd</code> grants it and logs the reason: “Granting … access to … via entitlement 'com.apple.private.tcc.allow'”.
 <span class="src">Read from the system: <code>strings -a /System/Library/PrivateFrameworks/TCC.framework/Support/tccd | grep "via entitlement"</code>. Research: <a href="https://blog.xpnsec.com/bypassing-macos-privacy-controls/">Adam Chester, 2020</a>, who describes it as access “without prompting”.</span></p>
-<p>{some} of the {total} programs ({share}%) carry it for at least one data type listed here.</p>
+<p>{some} of the {total} programs ({share}%) carry it for at least one kind of protected data or ability listed here. Some kinds are abilities, not data, such as sending input or using Bluetooth.</p>
 <h3>What it does not mean</h3>
 <ul>
 <li>It is not evidence that the program reads the data. It is evidence that it may.</li>
@@ -21,6 +21,8 @@
 </ul>
 <h3>“macOS can override this one”</h3>
 <p>Some programs carry <code>com.apple.private.tcc.allow.overridable</code> instead. <code>tccd</code> allows those too, but it has a second path that logs “Overridable entitlement policy: … is Denied/Restricted access to …”. Apple does not document what leads there, so this site does not say.</p>
+<h3>“macOS may ask you”</h3>
+<p>{asked} of the programs carry a second entitlement that covers the same kind of data and is named after a prompt: <code>com.apple.private.tcc.allow-prompting</code> or <code>com.apple.private.tcc.allow-or-regional-prompt</code>. Apple documents neither. Because macOS may ask you after all, those entries are named but not counted.</p>
 <h3>Managing the permissions themselves</h3>
 <p>Entitlements that begin with <code>com.apple.private.tcc.manager</code> let a program ask <code>tccd</code> to read or change recorded decisions. They are shown with the raw entitlements of each program and are not counted as access.
 <span class="src">Research: <a href="https://jhftss.github.io/CVE-2024-54527-MediaLibraryService-Full-TCC-Bypass/">Mickey Jin, 2024</a></span></p>
@@ -36,15 +38,15 @@
 <section class="row"><h2>Explanations</h2><div>
 <p>{notes} names have an explanation written for this project. {man} of the {total} programs have a manual page, and many of those say little more than the name. Where nothing trustworthy says what a program does, the page says unknown.</p>
 <dl>
-<dt>The system says, Apple says</dt><dd>A manual page, or Apple's own documentation.</dd>
+<dt>The system says, Apple says</dt><dd>A manual page, or Apple's own documentation. The pages come with this version of macOS, but Apple last edited some of them many years ago.</dd>
 <dt>Read from the system, observed</dt><dd>A file or a command you can run yourself, given with the claim.</dd>
-<dt>Research</dt><dd>A named author who examined the program and published how.</dd>
-<dt>People report</dt><dd>Posts in forums and question sites. Useful, but not verified, and always kept apart.</dd>
+<dt>Research</dt><dd>A named author who examined the program and published how. The date is shown, and the version of macOS it was about where the author says so.</dd>
+<dt>Reported by people</dt><dd>Posts in forums, question sites and news. Not verified, always kept apart, and always with the year: what one person saw in 2016 says little about today.</dd>
 </dl>
 </div></section>
 
 <section class="row"><h2>How it was checked</h2><div>
-<p>Every program's entitlements and every job file were compared with what Apple's own <code>codesign</code> and <code>plutil</code> print, by a script that shares no code with the extractor. Two random samples of the explanations were read again next to their sources. The errors found, and what was changed, are in <a href="{repo}/blob/main/docs/accuracy.md">the accuracy record</a>.</p>
+<p>Every program's entitlements and every job file were compared with what Apple's own <code>codesign</code> and <code>plutil</code> print, by a script that shares no code with the extractor. The explanations are less certain. An independent check found that 64 of the first 219 statements said more than their source or were wrong. After the corrections, 8 of 60 chosen at random still did. What was found and changed is in <a href="{repo}/blob/main/docs/accuracy.md">the accuracy record</a>.</p>
 </div></section>
 
 <section class="row"><h2>What is not read</h2><div>

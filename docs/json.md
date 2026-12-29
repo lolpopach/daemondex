@@ -9,7 +9,7 @@
 | `schema` | 1 |
 | `macOS` | `version`, `build`, `architecture` (the code-signature slice that was read) |
 | `program` | the facts, see below. Missing for names without a file, such as `kernel_task` |
-| `note` | the file from `notes/`: `program`, `statements` (each `text`, `basis`, `source`), `unknown`. Missing if there is none |
+| `note` | the file from `notes/`: `program`, `statements`, `unknown`. A statement has `text`, `basis`, `source`; for forum posts and research also `date` (`2016-01`, `2016` or `undated`) and, if known, `macOS`, the version it is about; and sometimes `also`, a second source with the same fields except `text`. Missing if there is none |
 | `running` | one entry per process: `pid`, `user`, `cpuPercent` and `residentBytes` from `ps`, `elapsed`, `path` |
 
 ### `program`
@@ -22,8 +22,8 @@
 | `cryptex` | true if it is in the separately updated sealed image with Safari and WebKit |
 | `state` | `read`, `missing` (the job file names a file that is not there), `unreadable` (root only), `unsigned` (a script), `unsealed` (on the writable volume, not opened) |
 | `signingIdentifier`, `bundle` | from the signature and Info.plist |
-| `manPage` | `section`, and `line`, Apple's own one-line description if it is 140 characters or shorter |
-| `access` | `service`, a name that `tccd` knows, and `how`: `allow` or `overridable` |
+| `manPage` | `section`, and `line`, Apple's own one-line description if it is 140 characters or shorter. `file` only if `man <name>` does not find the page |
+| `access` | `service`, a name that `tccd` knows, and `how`: `allow`, `overridable`, or `prompt` (allowed, but an entitlement named after a prompt covers it too, so macOS may ask; never counted) |
 | `unrecognisedAccess` | values in the same entitlements that `tccd` does not contain |
 | `entitlements` | all of them, as signed. Binary data is `base64:…` |
 | `jobs` | one per job file: `label`, `file`, `domain` (`daemon`, `agent`, `angel`), `arguments`, `user`, `sessions`, `processType`, `disabled`, `limits`, `machServices`, `starts` |
@@ -34,7 +34,7 @@
 
 `schema`, `macOS`, `service` (`key`, `service`, `title`, `phrase`, `source`), `programsRead`, and `programs` with `name`, `path`, `kind`, `how`.
 
-Without a kind: `schema`, `macOS`, `programs` (how many were read), and `kinds` with `key`, `service`, `title`, `allowed`, `overridable`.
+Without a kind: `schema`, `macOS`, `programs` (how many were read), and `kinds` with `key`, `service`, `title`, and the numbers of programs `allowed`, `overridable` and `prompt`. The text output adds the first two.
 
 ## A build: `daemondex extract`
 

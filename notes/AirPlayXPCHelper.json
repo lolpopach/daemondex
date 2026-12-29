@@ -2,7 +2,7 @@
   "program": "AirPlayXPCHelper",
   "statements": [
     {
-      "text": "Publishes services for AirPlay and for choosing where media plays.",
+      "text": "Publishes services named for AirPlay and for media \"endpoints\", such as an endpoint picker.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.AirPlayXPCHelper.plist"
     }

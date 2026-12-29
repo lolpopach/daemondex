@@ -4,7 +4,8 @@
     {
       "text": "Appears mainly to keep widgets up to date, following the timeline that each widget sets.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2025/07/21/what-does-runningboard-do-3-xpc-services-chronod-and-widget-timelines/"
+      "source": "https://eclecticlight.co/2025/07/21/what-does-runningboard-do-3-xpc-services-chronod-and-widget-timelines/",
+      "date": "2025-07"
     },
     {
       "text": "It publishes services for widgets and Control Center, and wakes when an app is installed or removed.",

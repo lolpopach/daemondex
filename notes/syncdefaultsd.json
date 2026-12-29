@@ -2,9 +2,13 @@
   "program": "syncdefaultsd",
   "statements": [
     {
-      "text": "Keeps small settings of an app the same on all your devices through iCloud.",
+      "text": "The program behind a store in iCloud where an app can keep values that it shares between your devices.",
       "basis": "man",
-      "source": "man:syncdefaultsd(8)"
+      "source": "man:syncdefaultsd(8)",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore"
+      }
     }
   ]
 }

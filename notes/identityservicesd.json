@@ -2,14 +2,9 @@
   "program": "identityservicesd",
   "statements": [
     {
-      "text": "Messages and similar apps rely on it. The manual page of transparencyd describes checking the public keys used by this service and iMessage.",
+      "text": "Messages is one of its clients. Another program, transparencyd, verifies \"transparency information\" for it.",
       "basis": "man",
       "source": "man:transparencyd(8)"
-    },
-    {
-      "text": "People ask what it is.",
-      "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/356622"
     }
   ],
   "unknown": [

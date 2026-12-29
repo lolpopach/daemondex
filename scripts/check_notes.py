@@ -14,10 +14,32 @@ BASES = {"man", "apple", "system", "observed", "research", "reported"}
 APPLE = re.compile(r"https://([\w-]+\.)*apple\.com/")
 # Words that a source can rarely support, or that turn a permission into an accusation.
 AVOID = re.compile(r"\b(spy|spies|spying|spyware|bloatware|secretly|probably|presumably|simply disable|you should disable|safe to disable)\b", re.I)
+DATE = re.compile(r"(19|20)\d\d(-(0[1-9]|1[0-2]))?")
+VERSION = re.compile(r"\d+(\.\d+)*( to \d+(\.\d+)*)?")
 NO_FILE = {"kernel_task", "launchd", "usbmuxd"}  # real programs without a job file on the sealed volume
 
 
-def problems(path, names, here):
+def source_problems(s, dated):
+    """What is wrong with one source: {"basis", "source", "date"?, "macOS"?}."""
+    if any(not isinstance(v, str) or not v.strip() for v in s.values()):
+        return ["empty field"]
+    basis, source, date = s["basis"], s["source"], s.get("date")
+    if basis not in BASES:
+        return [f"basis must be one of {', '.join(sorted(BASES))}"]
+    out = []
+    if not {"man": bool(man_reference(source)), "apple": bool(APPLE.match(source)), "system": source.startswith("cmd:"), "observed": source.startswith("cmd:"),
+            "research": source.startswith("https://"), "reported": source.startswith("https://")}[basis]:
+        out.append(f'"{source}" does not fit the basis "{basis}" (see CONTRIBUTING.md)')
+    if basis in dated and not date:
+        out.append(f'a "{basis}" source needs "date", when it was written: "2016-01" or "2016"' + (', or "undated"' if basis == "research" else ""))
+    if date and not DATE.fullmatch(date) and not (date == "undated" and basis != "reported"):
+        out.append(f'"date" must look like "2016-01" or "2016", not "{date}"')
+    if "macOS" in s and not VERSION.fullmatch(s["macOS"]):
+        out.append(f'"macOS" must look like "10.11" or "11 to 12", not "{s["macOS"]}"')
+    return out
+
+
+def problems(path, names, here, pages=frozenset()):
     try:
         note = json.loads(path.read_text())
     except ValueError as error:
@@ -40,22 +62,27 @@ def problems(path, names, here):
     if not isinstance(unknown, list) or not all(isinstance(u, str) and u.strip() for u in unknown):
         out.append('"unknown" must be a list of sentences')
     for i, s in enumerate(statements, 1):
-        if not isinstance(s, dict) or set(s) != {"text", "basis", "source"} or not all(isinstance(v, str) and v.strip() for v in s.values()):
-            out.append(f'statement {i} needs exactly "text", "basis" and "source", none empty')
+        also = s.get("also") if isinstance(s, dict) else None
+        if (not isinstance(s, dict) or not {"text", "basis", "source"} <= set(s) <= {"text", "basis", "source", "date", "macOS", "also"} or not isinstance(s["text"], str)
+                or (also is not None and not (isinstance(also, dict) and {"basis", "source"} <= set(also) <= {"basis", "source", "date", "macOS"}))):
+            out.append(f'statement {i} needs "text", "basis" and "source", and may have "date", "macOS" and a second source under "also"')
             continue
-        text, basis, source = s["text"], s["basis"], s["source"]
-        if basis not in BASES:
-            out.append(f"statement {i}: basis must be one of {', '.join(sorted(BASES))}")
+        text, sources = s["text"], [{k: v for k, v in s.items() if k not in ("text", "also")}] + ([also] if also else [])
+        found = [f"statement {i}: {p}" for x in sources for p in source_problems(x, ("reported", "research"))]
+        if s["basis"] == "reported" and not found:
+            if s["date"][:4] not in text:
+                found.append(f'statement {i}: say in the text when it was reported ("One person asked in {s["date"][:4]} ..."), because an old post is not a fact about today')
+            if re.match(r"(People|Users|Many)\b", text):
+                found.append(f'statement {i}: say who reported it, for example "one person", not "{text.split()[0]}"')
+        out += found
         if not 10 <= len(text) <= 320:
             out.append(f"statement {i}: text must be 10 to 320 characters, it is {len(text)}")
         if bad := AVOID.search(text):
             out.append(f'statement {i}: avoid "{bad[0]}"; say what the source shows')
-        good = {"man": bool(man_reference(source)), "apple": bool(APPLE.match(source)), "system": source.startswith("cmd:"), "observed": source.startswith("cmd:"),
-                "research": source.startswith("https://"), "reported": source.startswith("https://")}.get(basis, True)
-        if not good:
-            out.append(f'statement {i}: "{source}" does not fit the basis "{basis}" (see CONTRIBUTING.md)')
-        elif here:
-            out += [f"statement {i}: {p}" for p in local(text, source)]
+        if here and not found:
+            out += [f"statement {i}: {p}" for x in sources for p in local(text, x["source"])]
+    if path.stem in pages and f"man:{path.stem.lower()}(" not in json.dumps(statements).lower():
+        out.append(f"macOS has a manual page {path.stem}, which no statement cites. Read it: daemondex man {path.stem}")
     return out
 
 
@@ -128,16 +155,18 @@ def main():
     if not here:
         print("This computer does not run a macOS build in data/, so manual pages and system files were not compared.")
     names = {p["name"] for d in datasets() for p in d["programs"]}
+    pages = {p["name"] for p in datasets()[-1]["programs"] if "manPage" in p}
     files = sorted((ROOT / "notes").glob("*.json"))
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        found = [(f.name, p) for f, ps in zip(files, pool.map(lambda f: problems(f, names, here), files)) for p in ps]
+        found = [(f.name, p) for f, ps in zip(files, pool.map(lambda f: problems(f, names, here, pages), files)) for p in ps]
         print("\n".join(f"notes/{name}: {p}" for name, p in found) or f"{len(files)} notes, no problems.")
         if "--links" in sys.argv:
             urls = {}
             for f in files:
                 for s in json.loads(f.read_text()).get("statements", []):
-                    if s["source"].startswith("http"):
-                        urls.setdefault(s["source"], []).append(f.stem)
+                    for source in (s["source"], s.get("also", {}).get("source", "")):
+                        if source.startswith("http"):
+                            urls.setdefault(source, []).append(f.stem)
             services = json.loads((ROOT / "Sources/DaemondexCore/services.json").read_text())["services"]
             for s in services:
                 if s["source"].startswith("http"):

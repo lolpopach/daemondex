@@ -2,9 +2,11 @@
   "program": "spotlightknowledged",
   "statements": [
     {
-      "text": "While new files were being indexed, its importer was logged asking for text embeddings, lists of numbers that let search compare meaning.",
+      "text": "While new files were being indexed on macOS 27.0.1, its importer was logged asking for text to be processed. When that was completed, an entry reported \"text embeddings\".",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/"
+      "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/",
+      "date": "2026-10",
+      "macOS": "27"
     },
     {
       "text": "It has eight scheduled tasks. Most run about once a day, and some wait for external power.",

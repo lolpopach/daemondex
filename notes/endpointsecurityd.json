@@ -2,7 +2,7 @@
   "program": "endpointsecurityd",
   "statements": [
     {
-      "text": "Starts and watches security products that use Apple's Endpoint Security system.",
+      "text": "Starts and watches the system extensions that use Apple's Endpoint Security system.",
       "basis": "man",
       "source": "man:endpointsecurityd(8)"
     }

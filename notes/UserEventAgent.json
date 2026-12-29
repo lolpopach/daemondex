@@ -7,9 +7,10 @@
       "source": "man:UserEventAgent(8)"
     },
     {
-      "text": "People report high processor use.",
+      "text": "One person asked in 2015 why it used 100% of the processor for 10 to 30 minutes at a time. In the accepted answer, from someone else, the driver of a Wacom tablet seemed to be the cause.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/221091"
+      "source": "https://apple.stackexchange.com/q/221091",
+      "date": "2015-12"
     }
   ]
 }

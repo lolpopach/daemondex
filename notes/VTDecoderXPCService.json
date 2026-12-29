@@ -4,17 +4,21 @@
     {
       "text": "A helper inside VideoToolbox, Apple's framework for hardware video encoding and decoding.",
       "basis": "system",
-      "source": "cmd:ls /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices"
+      "source": "cmd:ls /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/videotoolbox"
+      }
     },
     {
-      "text": "Apple documents the framework, not this helper.",
-      "basis": "apple",
-      "source": "https://developer.apple.com/documentation/videotoolbox"
-    },
-    {
-      "text": "People report high processor use, in one case with no video loaded in any browser tab.",
+      "text": "One person asked in 2015 why it used 15 to 30% of the processor with no video open in Safari. In 2016 others traced it to Firefox and to Messages on their Macs.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/170807"
+      "source": "https://apple.stackexchange.com/q/170807",
+      "date": "2015-02",
+      "macOS": "10.9"
     }
+  ],
+  "unknown": [
+    "What this helper itself does. Apple documents the framework, not the helper."
   ]
 }

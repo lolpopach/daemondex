@@ -2,7 +2,7 @@
   "program": "MIDIServer",
   "statements": [
     {
-      "text": "Connects music apps with MIDI instruments and their drivers.",
+      "text": "The central part of Core MIDI. It loads drivers, and passes MIDI data between those drivers and programs.",
       "basis": "man",
       "source": "man:MIDIServer(8)"
     }

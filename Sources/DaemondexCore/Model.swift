@@ -52,11 +52,14 @@ public struct ManPage: Codable, Equatable {
     public var section: String
     /// The page's own one-line description (its NAME line), quoted.
     public var line: String?
+    /// Only when `man <name>` cannot find the page: Apple put it in the folder of another section, or spells it differently.
+    public var file: String?
 }
 
 public struct Access: Codable, Equatable, Hashable {
     /// `allow` = com.apple.private.tcc.allow, `overridable` = com.apple.private.tcc.allow.overridable
-    public enum How: String, Codable { case allow, overridable }
+    /// `prompt`: allowed, but a second entitlement whose name speaks of a prompt covers the same service, so macOS may ask after all.
+    public enum How: String, Codable { case allow, overridable, prompt }
     public var service: String
     public var how: How
     public init(service: String, how: How) { self.service = service; self.how = how }
@@ -89,15 +92,6 @@ public struct Start: Codable, Equatable {
     public var detail: String
     /// The feature flag or variant this entry depends on.
     public var when: String?
-}
-
-extension Program {
-    /// The group the program is filed under: the first kind, in this order, that any of its jobs declares unconditionally,
-    /// or else conditionally. nil when nothing in the job file starts it.
-    public var mainStart: Start.Kind? {
-        let kinds = Set(jobs.flatMap(\.starts).map(\.kind))
-        return Start.Kind.allCases.first(where: kinds.contains)
-    }
 }
 
 extension Dataset {

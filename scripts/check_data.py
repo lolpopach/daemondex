@@ -4,7 +4,7 @@
 Works by reading the JSON only, so it runs anywhere, also on a build this computer does not have.
 """
 import getpass, json, re, sys
-from common import ROOT, SERVICES
+from common import ROOT, SERVICES, main_start
 
 ROOTS = ("/System/", "/usr/", "/bin/", "/sbin/")
 WRITABLE = ("/usr/local", "/usr/libexec/cups", "/usr/share/snmp", "/System/Volumes", "/System/Library/Caches", "/System/Library/Assets", "/System/Library/AssetsV2",
@@ -49,7 +49,7 @@ def problems(name, text):
         if bool(p["jobs"]) != (p["kind"] == "launchd"):
             say(f"{who}: launchd programs have jobs, others do not")
         for a in p["access"]:
-            if a["service"] not in services or a["how"] not in ("allow", "overridable"):
+            if a["service"] not in services or a["how"] not in ("allow", "overridable", "prompt"):
                 say(f"{who}: unexpected access {a}")
         for j in p["jobs"]:
             if not JOB <= set(j) <= JOB | JOB_MAYBE or not sealed(j["file"]) or not all(s["kind"] in START and s["detail"] for s in j["starts"]):
@@ -67,12 +67,13 @@ def problems(name, text):
 def counts(d):
     listed = {s["service"] for s in SERVICES}
     own = [p for p in d["programs"] if p["kind"] == "launchd"]
-    may = [[a for a in p["access"] if a["service"] in listed] for p in own]
+    may = [[a for a in p["access"] if a["service"] in listed and a["how"] != "prompt"] for p in own]
     kind = lambda name: sum(any(a["service"] == "kTCCService" + name for a in m) for m in may)
     return "\n  ".join([
         f"{len(own)} launchd programs from {sum(len(p['jobs']) for p in own)} job files, {len(d['programs']) - len(own)} XPC services and extensions",
+        f"{sum(main_start(p) == 'off' for p in own)} of them turned off in every job file, {sum(main_start(p) == 'flag' for p in own)} on or off by a feature flag, {sum(p['state'] == 'missing' for p in own)} not on the disk",
         f"{sum('manPage' in p for p in own)} launchd programs with a manual page",
-        f"{sum(map(bool, may))} launchd programs pre-approved for a kind in services.json, {sum(bool(m) and all(a['how'] == 'overridable' for a in m) for m in may)} of them only in the form macOS can override",
+        f"{sum(map(bool, may))} launchd programs pre-approved for a kind in services.json ({sum(bool(m) and main_start(p) == 'off' for m, p in zip(may, own))} of these are turned off), {sum(bool(m) and all(a['how'] == 'overridable' for a in m) for m in may)} of them only in the form macOS can override",
         f"contacts {kind('AddressBook')}, photos {kind('Photos')}, Full Disk Access {kind('SystemPolicyAllFiles')}"])
 
 

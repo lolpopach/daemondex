@@ -2,7 +2,7 @@
   "program": "knowledgeconstructiond",
   "statements": [
     {
-      "text": "Does the heavy processing behind the map of facts that intelligenceplatformd serves.",
+      "text": "Analyses the content on this Mac and does some of the heavy processing for the map of facts about the device and its user that it builds with intelligenceplatformd.",
       "basis": "man",
       "source": "man:knowledgeconstructiond(8)"
     }

@@ -4,12 +4,15 @@
     {
       "text": "Appears to deliver new and updated machine learning models to system features such as Siri and Photos.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2022/04/06/triald-is-all-about-machine-learning/"
+      "source": "https://eclecticlight.co/2022/04/06/triald-is-all-about-machine-learning/",
+      "date": "2022-04",
+      "macOS": "11 to 12"
     },
     {
-      "text": "People have reported high processor use and gigabytes of storage in ~/Library/Trial.",
+      "text": "An article from 2022 passes on complaints of high processor use and of gigabytes of storage in ~/Library/Trial.",
       "basis": "reported",
-      "source": "https://eclecticlight.co/2022/03/31/what-is-triald-and-why-is-it-taking-so-much-disk-space/"
+      "source": "https://eclecticlight.co/2022/03/31/what-is-triald-and-why-is-it-taking-so-much-disk-space/",
+      "date": "2022-03"
     }
   ],
   "unknown": [

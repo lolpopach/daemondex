@@ -68,7 +68,7 @@ public enum ManPages {
     /// Apple files a few section 8 pages under man1, so every section folder is searched for each section.
     public static func path(for name: String) -> (path: String, section: String)? { index[name] }
     /// SpotlightHelper's page is spotlighthelper.8. Only for launchd programs: the extension Sharing is not sharing(8).
-    static func pathIgnoringCase(for name: String) -> (path: String, section: String)? {
+    public static func pathIgnoringCase(for name: String) -> (path: String, section: String)? {
         index[name] ?? index.keys.sorted().first { $0.lowercased() == name.lowercased() }.flatMap { index[$0] }
     }
 
@@ -90,7 +90,8 @@ public enum ManPages {
     static func page(for name: String, anyCase: Bool) -> ManPage? {
         guard let (path, section) = anyCase ? pathIgnoringCase(for: name) : path(for: name) else { return nil }
         let source = path.hasSuffix(".gz") ? "" : (try? String(decoding: Data(contentsOf: URL(fileURLWithPath: path)), as: UTF8.self)) ?? ""
-        return ManPage(section: section, line: oneLine(source))
+        let expected = "/usr/share/man/man\(section)/\(name).\(section)"
+        return ManPage(section: section, line: oneLine(source), file: path == expected || path == expected + ".gz" ? nil : path)
     }
 
     /// The description in a page's NAME section, from mdoc's .Nd or man's "name \- text". nil when the page has none.

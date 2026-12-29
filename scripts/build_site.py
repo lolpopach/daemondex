@@ -7,7 +7,7 @@
 --base is only used where a full address is required: canonical links, the sitemap and the share image.
 """
 import argparse, html, json, re, shutil, urllib.parse
-from common import ROOT, SERVICES, access, datasets, main_start, man_reference, notes
+from common import ROOT, SERVICES, access, datasets, main_start, man_reference, may_be_asked, notes
 
 e = lambda s: html.escape(str(s), quote=True)
 REPO = "https://github.com/lolpopach/daemondex"
@@ -18,12 +18,16 @@ GROUPS = [
     ("schedule", "On a schedule", "Timers and scheduled background activities."),
     ("event", "When something happens", "A notification, a device, a changed file."),
     ("message", "When another program asks", "Started when something contacts its Mach service or socket."),
+    ("flag", "Depends on a feature flag", "An internal switch of macOS turns the job on or off. The file does not say which way it is set."),
+    ("off", "Turned off unless enabled", "The job file says not to load it. It runs only if something on the Mac turns it on, such as a setting."),
     (None, "No start condition", "The job file does not say what starts it."),
 ]
-BASIS = {"man": "The system says", "apple": "Apple says", "system": "Read from the system", "observed": "Observed", "research": "Research", "reported": "People report"}
+BASIS = {"man": "The system says", "apple": "Apple says", "system": "Read from the system", "observed": "Observed", "research": "Research", "reported": "Reported"}
+MONTHS = "January February March April May June July August September October November December".split()
+MARKED = "photos"  # the kind that is marked when the page opens
 
 
-def page(path, title, description, body, base, *, index=True, script=False, crumbs=True):
+def page(path, title, description, body, base, *, index=True, script=False, marked=False):
     up = "../" * path.count("/")
     url = f"{base}/{urllib.parse.quote(path)}"
     return f"""<!doctype html>
@@ -46,8 +50,8 @@ def page(path, title, description, body, base, *, index=True, script=False, crum
 <link rel="icon" href="{up}icon.svg" type="image/svg+xml">
 <link rel="preload" href="{up}archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}style.css">
-</head>
-<body>
+{"<script>document.documentElement.className = 'js'</script>" + chr(10) if script else ""}</head>
+<body{' class="filtering"' if marked else ''}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="home" href="{up or './'}">daemondex</a><nav aria-label="Site"><a href="{up}method/">How it is known</a> <a href="{REPO}">Source</a></nav></header>
 {body}
@@ -58,10 +62,25 @@ def page(path, title, description, body, base, *, index=True, script=False, crum
 """
 
 
+def age(s):
+    """", January 2016, about macOS 10.11, an older version" for a source with a date."""
+    out = ""
+    if date := s.get("date"):
+        out += ", " + (f"{MONTHS[int(date[5:]) - 1]} {date[:4]}" if re.fullmatch(r"\d{4}-\d\d", date) else date)
+    if about := s.get("macOS"):
+        out += f", about macOS {about}" + (", an older version" if int(about.split(" to ")[-1].split(".")[0]) < NOW else "")
+    return e(out)
+
+
+def man_command(name):
+    """`man name`, or with the path for the few pages that Apple filed where man does not look."""
+    return "man " + FILED.get(name, name)
+
+
 def source_html(source, up):
     man = man_reference(source)
     if man:
-        return f"Apple's manual page <code>{e(man[0])}({man[1]})</code>. Read it with <code>man {e(man[0])}</code>"
+        return f"Apple's manual page <code>{e(man[0])}({man[1]})</code>. Read it with <code>{e(man_command(man[0]))}</code>"
     if source.startswith("cmd:"):
         return f"<code>{e(source[4:])}</code>"
     host = urllib.parse.urlparse(source).netloc.removeprefix("www.")
@@ -81,7 +100,15 @@ def kinds_nav(counts, up, current=None):
         f'<li><a href="{up}access/{s["key"]}/" data-k="{s["key"]}" data-t="{e(s["title"])}" data-p="{e(s["phrase"])}"'
         f'{" class=on aria-current=page" if s["key"] == current else ""}>{e(s["title"])} <small>{counts[s["key"]]}</small></a></li>'
         for s in sorted(SERVICES, key=lambda s: -counts[s["key"]]) if counts[s["key"]])
-    return f'<ul class="kinds" aria-label="Kinds of protected data">{items}</ul>'
+    return f'<ul class="kinds" aria-label="Kinds of protected data and abilities">{items}</ul>'
+
+
+def more_words(p, note):
+    """Words the search should find a program by, beyond its name and first line: the other statements, and what it may use."""
+    said = [s["text"] for s in (note or {}).get("statements", [])[1:]]
+    if any(s["basis"] == "reported" and "processor" in s["text"] for s in (note or {}).get("statements", [])):
+        said.append("high cpu usage")
+    return " ".join(said)
 
 
 def name_link(p, note, up, describe):
@@ -89,8 +116,11 @@ def name_link(p, note, up, describe):
     n = len(keys)
     weight = 0 if n == 0 else 1 if n == 1 else 2 if n <= 3 else 3 if n <= 6 else 4
     attrs = (f' class="w{weight}"' if weight else "") + (f' data-a="{" ".join(keys)}"' if keys else "")
-    text = about(p, note) if describe else ""
-    return f'<a href="{up}p/{urllib.parse.quote(p["id"])}/"{attrs}' + (f' data-d="{e(text)}"' if text else "") + f'>{e(p["name"])}</a>'
+    if describe and MARKED in keys:
+        attrs = attrs.replace(' class="', ' class="hit ')
+    text, more = (about(p, note), more_words(p, note)) if describe else ("", "")
+    return (f'<a href="{up}p/{urllib.parse.quote(p["id"])}/"{attrs}' + (f' data-d="{e(text)}"' if text else "") + (f' data-s="{e(more)}"' if more else "")
+            + f'>{e(p["name"])}{"<span class=vh>, marked</span>" if describe and MARKED in keys else ""}</a>')
 
 
 def front(d, N, counts, base):
@@ -106,15 +136,21 @@ def front(d, N, counts, base):
     extra = "\n".join(name_link(p, None, "", False) for p in sorted(helpers, key=by_name))
     nofile = [n for n in N if n not in {p["name"] for p in d["programs"]}]
     links = "\n".join(f'<a href="p/{n.lower()}/" data-d="{e(N[n]["statements"][0]["text"])}">{e(n)}</a>' for n in nofile)
-    also = "Each has a job file that tells macOS when to start it. The heavier the name, the more kinds of protected data it may use without asking you. Pick a kind to mark who may use it."
+    assert sum(len([p for p in launchd if main_start(p) == key]) for key, _, _ in GROUPS) == len(launchd), "a program is in no group"
+    off, flag = (sum(main_start(p) == k for p in launchd) for k in ("off", "flag"))
+    plain = f"macOS has job files for {len(launchd)} background programs."
+    also = f"{plain[:-1]}. {off} of them are turned off unless something enables them, and {flag} depend on a feature flag. The heavier the name, the more kinds of protected data or abilities it may use without asking you."
+    mark = next(s for s in SERVICES if s["key"] == MARKED)
+    title, note = f'{counts[MARKED]} of {len(launchd)} background programs may use {mark["phrase"]} without asking you.', "They are marked in yellow. Apple's signature on them already says yes, so macOS does not ask. That is permission, not proof that they use it. Pick another kind below, or search."
     data = {"@context": "https://schema.org", "@type": "Dataset", "name": "daemondex: the background programs of macOS", "url": base + "/", "license": "https://opensource.org/license/mit",
             "description": f"What starts each of {len(launchd)} background programs in macOS {d['macOS']['version']} ({d['macOS']['build']}), and which protected data its code signature lets it use.",
             "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{base}/data/{d['macOS']['build']}.json"}]}
-    body = f"""<div class="lead"><h1 id="title" aria-live="polite">{len(launchd)} programs stand ready in the background of macOS.</h1>
-<p id="also" data-plain="{also}">{also}</p></div>
+    body = f"""<div class="lead"><h1 id="title" aria-live="polite" data-plain="{plain}">{title}</h1>
+<p id="also" aria-live="polite">{note}</p></div>
 <main id="main">
-<div class="tools"><input id="q" type="search" placeholder="Find a name you saw" aria-label="Find a program by name" autocomplete="off" autocapitalize="off" spellcheck="false">
-{kinds_nav(counts, "")}</div>
+<div class="tools"><input id="q" type="search" placeholder="Find a name, or “photos”" aria-label="Find a program by name or by what it does" autocomplete="off" autocapitalize="off" spellcheck="false">
+<div class="pick">{kinds_nav(counts, "", MARKED)}<button type="button" id="all" aria-expanded="false" hidden>All {sum(counts[s["key"]] > 0 for s in SERVICES)} kinds</button></div></div>
+<p class="what">{also}</p>
 {groups}<section class="group aside"><div><h2>Not started by a job file here</h2><p>Names you may see in Activity Monitor all the same.</p></div><p class="names">{links}</p></section>
 <details class="group"><summary>And {len(helpers):,} XPC services and app extensions</summary><p class="names">{extra}</p></details>
 </main>
@@ -122,12 +158,13 @@ def front(d, N, counts, base):
 <script type="application/ld+json">{json.dumps(data).replace("<", chr(92) + "u003c")}</script>"""
     return page("", f"The {len(launchd)} background programs of macOS, explained from the system itself",
                 f"What each of the {len(launchd)} background programs in macOS {d['macOS']['version']} does, what starts it, and what it may access without asking you. Every statement has a source.",
-                body, base, script=True)
+                body, base, script=True, marked=True)
 
 
 def statement_html(s, up, cls=""):
     label = "" if s["basis"] == "reported" else BASIS[s["basis"]] + ": "
-    return f'<p{cls}>{e(s["text"])}<span class="src">{label}{source_html(s["source"], up)}</span></p>'
+    second = f'<br>{BASIS[s["also"]["basis"]]}: {source_html(s["also"]["source"], up)}{age(s["also"])}' if "also" in s else ""
+    return f'<p{cls}>{e(s["text"])}<span class="src">{label}{source_html(s["source"], up)}{age(s)}{second}</span></p>'
 
 
 def row(title, inner):
@@ -136,7 +173,7 @@ def row(title, inner):
 
 def said_and_unknown(note, up):
     said = [s for s in (note or {}).get("statements", []) if s["basis"] == "reported"]
-    return ((row("People report", "".join(statement_html(s, up) for s in said)) if said else "")
+    return ((row("Reported by people, not verified", "".join(statement_html(s, up) for s in said)) if said else "")
             + (row("Not known", "".join(f'<p class="unknown">{e(u)}</p>' for u in note["unknown"])) if (note or {}).get("unknown") else ""))
 
 
@@ -193,8 +230,9 @@ def program_page(p, note, d, base):
         inner = f"<p>{state}</p>"
     else:
         items = "".join(f'<li><a href="{up}access/{s["key"]}/"><mark>{e(s["title"])}</mark></a> {e(s["phrase"])}{" <span class=soft>(macOS can override this one)</span>" if how == "overridable" else ""}</li>' for s, how in may)
+        items += "".join(f'<li>{e(s["title"])} <span class="soft">Not counted: a second entitlement covers it whose name speaks of a prompt, so macOS may ask you.</span></li>' for s in may_be_asked(p))
         items += "".join(f'<li><code>{e(r)}</code> <span class="soft">no public explanation found</span></li>' for r in raw)
-        inner = f"<ul>{items}</ul><p>Its code signature pre-approves these, so macOS does not ask you first. That is permission, not proof that it uses them.</p>" if items else "<p>Its code signature pre-approves no protected data. It can still reach data through other programs, or through other kinds of permission.</p>"
+        inner = f"<ul>{items}</ul><p>{'Its code signature pre-approves these, so macOS does not ask you first. That is permission, not proof that it uses them.' if may else 'Nothing here is certain to be used without a question.' if may_be_asked(p) else 'These are entries of its code signature.'}</p>" if items else "<p>Its code signature pre-approves no protected data or ability. It can still reach data through other programs, or through other kinds of permission.</p>"
         if p["unrecognisedAccess"]:
             inner += f'<p class="soft">It also lists <code>{e(", ".join(p["unrecognisedAccess"]))}</code>, a name that does not appear in this build\'s privacy system, <code>tccd</code>. What that does is unknown.</p>'
         inner += f'<span class="src">Read from its entitlements. <a href="{up}method/#entitlements">What that means</a></span>'
@@ -204,7 +242,7 @@ def program_page(p, note, d, base):
         out.append(row("Everything it is entitled to", f'<details><summary>{len(p["entitlements"])} entitlements</summary><pre>{e(json.dumps(p["entitlements"], indent=1, sort_keys=True))}</pre></details>'))
     q = re.sub(r"([ ()&'])", r"\\\1", p["path"])
     commands = f"daemondex {p['name'] if ' ' not in p['name'] else chr(39) + p['name'] + chr(39)}\ncodesign -d --entitlements - {q}"
-    commands += "".join(f"\nplutil -p {j['file']}" for j in p["jobs"]) + (f"\nman {p['name']}" if "manPage" in p else "")
+    commands += "".join(f"\nplutil -p {j['file']}" for j in p["jobs"]) + (f"\n{man_command(p['name'])}" if "manPage" in p else "")
     out.append(row("Check it yourself", f"<pre>{e(commands)}</pre>"))
     if note:
         out.append(row("Wrong or incomplete?", f'<p><a href="{edit}">Edit this text</a>. It is one small file, and every statement needs a source.</p>'))
@@ -226,6 +264,8 @@ def access_page(s, d, N, counts, base):
     for p, how in hits:
         rows[p["kind"] == "launchd"] += (f'<tr><td><a href="{up}p/{urllib.parse.quote(p["id"])}/">{e(p["name"])}</a></td><td>{e(about(p, N.get(p["name"]))) or "<span class=soft>No sourced description yet.</span>"}'
                                        + (" <span class=soft>macOS can override this one.</span>" if how == "overridable" else "") + "</td></tr>")
+    asked = [p for p in d["programs"] if s in may_be_asked(p) and p["kind"] == "launchd"]
+    asks = (f'<p class="where">Not counted, because a second entitlement speaks of a prompt, so macOS may ask you: ' + ", ".join(f'<a href="{up}p/{urllib.parse.quote(p["id"])}/">{e(p["name"])}</a>' for p in asked) + ".</p>") if asked else ""
     total, n = sum(p["kind"] == "launchd" for p in d["programs"]), counts[s["key"]]
     title = f"{n} of {total} background programs may use {s['phrase']} without asking you."
     source = f'<a href="{e(s["source"])}">Apple\'s documentation</a>' if s["source"].startswith("http") else e(s["source"])
@@ -234,7 +274,7 @@ def access_page(s, d, N, counts, base):
 <p class="where">Their code signature pre-approves it. That is permission, not proof of use, and it is not the only way to reach this data. <a href="../../method/#entitlements">What this means exactly</a>.{full}</p>
 {kinds_nav(counts, up, s["key"])}
 <table class="list"><tbody>{rows[True]}</tbody></table>
-{'<h2>XPC services and app extensions</h2><table class="list"><tbody>' + rows[False] + '</tbody></table>' if rows[False] else ''}
+{asks}{'<h2>XPC services and app extensions</h2><table class="list"><tbody>' + rows[False] + '</tbody></table>' if rows[False] else ''}
 <p class="where">{e(s["title"])} is <code>{s["service"]}</code> inside macOS. Its meaning here comes from {source}. <a href="../../?access={s['key']}">See them on the full page</a>.</p></main>"""
     return path, page(path, f"Which macOS background programs may use {s['phrase']}?", f"{title} The list, from the entitlements in macOS {d['macOS']['version']}.", body, base)
 
@@ -245,24 +285,27 @@ def method_page(d, counts, N, base):
     body = (ROOT / "site/method.html").read_text()
     values = dict(total=len(launchd), some=some, share=round(100 * some / len(launchd)), helpers=f"{len(d['programs']) - len(launchd):,}", notes=len(N),
                   man=sum("manPage" in p for p in launchd), jobs=sum(len(p["jobs"]) for p in launchd), version=d["macOS"]["version"], build=d["macOS"]["build"], repo=REPO,
-                  unreadable=sum(p["state"] == "unreadable" for p in launchd))
+                  unreadable=sum(p["state"] == "unreadable" for p in launchd), names=len({p["name"] for p in launchd}), missing=sum(p["state"] == "missing" for p in launchd),
+                  off=sum(main_start(p) == "off" for p in launchd), flag=sum(main_start(p) == "flag" for p in launchd), asked=sum(bool(may_be_asked(p)) for p in launchd))
     body = re.sub(r"\{(\w+)\}", lambda m: str(values[m[1]]), body)
     return "method/", page("method/", "How daemondex knows what it says", "Where every fact comes from, what an entitlement does and does not prove, and what is still unknown.", body, base)
 
 
 def main():
-    global FOOT
+    global FOOT, NOW, FILED
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(ROOT / "_site"))
     ap.add_argument("--base", default="https://lolpopach.github.io/daemondex")
     args = ap.parse_args()
     base, out = args.base.rstrip("/"), ROOT / args.out
     d, N = datasets()[-1], notes()
+    NOW = int(d["macOS"]["version"].split(".")[0])
+    FILED = {p["name"]: p["manPage"]["file"] for p in d["programs"] if p.get("manPage", {}).get("file")}
     names = {p["name"] for p in d["programs"]}
     launchd = [p for p in d["programs"] if p["kind"] == "launchd"]
     counts = {s["key"]: sum(any(t is s for t, _ in access(p)) for p in launchd) for s in SERVICES}
     FOOT = (f'<p>Read from macOS {d["macOS"]["version"]} ({d["macOS"]["build"]}). Entitlements say what a program is allowed to do, not what it does. '
-            f'Not affiliated with Apple. No trackers, no cookies.</p><p><a href="{REPO}">Source, data and corrections</a></p>')
+            f'Not affiliated with Apple, whose names, entitlements and quoted lines remain its own. No trackers, no cookies.</p><p><a href="{REPO}">Source, data and corrections</a></p>')
 
     if out.exists():
         if not (out / "style.css").exists() and any(out.iterdir()):

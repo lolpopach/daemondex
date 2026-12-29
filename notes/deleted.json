@@ -7,9 +7,11 @@
       "source": "man:deleted(8)"
     },
     {
-      "text": "People ask what it is because of its name.",
+      "text": "One person asked in 2016 what it is, after it filled the log with messages.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/254810"
+      "source": "https://apple.stackexchange.com/q/254810",
+      "date": "2016-09",
+      "macOS": "10.12"
     }
   ]
 }

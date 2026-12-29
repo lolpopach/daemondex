@@ -3,8 +3,8 @@
   "statements": [
     {
       "text": "Its manual page is still Apple's blank template, with placeholder text such as \"Description of item a\".",
-      "basis": "system",
-      "source": "cmd:man remindd"
+      "basis": "man",
+      "source": "man:remindd(8)"
     },
     {
       "text": "Its job file is com.apple.remindd.",

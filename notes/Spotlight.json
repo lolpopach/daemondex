@@ -2,9 +2,13 @@
   "program": "Spotlight",
   "statements": [
     {
-      "text": "The search window that opens with Command-Space. The index behind it is built by other programs, such as mds.",
+      "text": "The search window that opens with Command-Space. Behind it works the metadata server, mds.",
       "basis": "apple",
-      "source": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac"
+      "source": "https://support.apple.com/guide/mac-help/search-with-spotlight-mchlp1008/mac",
+      "also": {
+        "basis": "man",
+        "source": "man:mds(8)"
+      }
     }
   ]
 }

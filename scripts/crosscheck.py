@@ -72,9 +72,11 @@ def compare(p):
         if theirs != p["entitlements"]:
             out.append(f"entitlements differ: {sorted(set(theirs) ^ set(p['entitlements'])) or 'values'}")
         allowed = set()
+        asks = {str(s).lower() for k, v in theirs.items() if k.startswith(PRIVATE + "-") and "prompt" in k for s in ([v] if isinstance(v, str) else v)}
         for key, how in ((PRIVATE, "allow"), (PRIVATE + ".overridable", "overridable")):
             value = theirs.get(key, [])
             allowed |= {(s, how) for s in ([value] if isinstance(value, str) else value if isinstance(value, list) else [])}
+        allowed = {(s, "prompt" if s.lower() in asks or "ktccserviceall" in asks else how) for s, how in allowed}
         listed = {a["service"] for a in p["access"]} | set(p["unrecognisedAccess"])
         if {s for s, _ in allowed} != listed or not {(a["service"], a["how"]) for a in p["access"]} <= allowed:
             out.append("access differs")

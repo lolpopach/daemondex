@@ -26,6 +26,6 @@ public enum Compare {
     }
 
     private static func title(_ a: Access) -> String {
-        (Services.byName[a.service]?.title ?? a.service) + (a.how == .overridable ? " (overridable)" : "")
+        (Services.byName[a.service]?.title ?? a.service) + (a.how == .overridable ? " (overridable)" : a.how == .prompt ? " (macOS may ask)" : "")
     }
 }

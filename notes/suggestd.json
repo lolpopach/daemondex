@@ -7,9 +7,11 @@
       "source": "man:suggestd(8)"
     },
     {
-      "text": "People report it crashing repeatedly.",
+      "text": "One person wrote in 2015 that it crashed again and again, up to every 30 seconds. Another saw the same in 2017 on macOS 10.13.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/211062"
+      "source": "https://apple.stackexchange.com/q/211062",
+      "date": "2015-10",
+      "macOS": "10.11"
     }
   ]
 }

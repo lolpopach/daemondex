@@ -7,9 +7,10 @@
       "source": "man:mds(8)"
     },
     {
-      "text": "People ask why it stays busy together with mds_stores.",
+      "text": "One person asked in 2014 why mds and mds_stores each used 10 to 12% of the processor all the time. The accepted answer suggests an app that keeps changing files.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/144474"
+      "source": "https://apple.stackexchange.com/q/144474",
+      "date": "2014-09"
     }
   ]
 }

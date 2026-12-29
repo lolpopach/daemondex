@@ -7,9 +7,11 @@
       "source": "man:syspolicyd(8)"
     },
     {
-      "text": "People report heavy disk reading and processor use.",
+      "text": "One person measured in 2020 that it read 2 to 3 TB from the disk in 24 hours. An answer from 2021 suspects that it kept checking program files.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/392521"
+      "source": "https://apple.stackexchange.com/q/392521",
+      "date": "2020-05",
+      "macOS": "10.15"
     }
   ]
 }

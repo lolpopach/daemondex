@@ -2,14 +2,13 @@
   "program": "hidd",
   "statements": [
     {
-      "text": "Does the part of the HID library's work that runs outside the kernel. HID means human interface device, such as a keyboard or mouse.",
+      "text": "Does the part of the HID library's work that belongs outside the kernel. HID stands for human interface device, such as a keyboard or mouse.",
       "basis": "man",
-      "source": "man:hidd(8)"
-    },
-    {
-      "text": "People ask what it is.",
-      "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/294666"
+      "source": "man:hidd(8)",
+      "also": {
+        "basis": "apple",
+        "source": "https://developer.apple.com/documentation/corehid"
+      }
     }
   ]
 }

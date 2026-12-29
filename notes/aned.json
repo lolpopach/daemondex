@@ -4,7 +4,9 @@
     {
       "text": "Prepares machine learning models for the Neural Engine: it compiles, signs and stores each one before it runs.",
       "basis": "research",
-      "source": "https://arxiv.org/html/2606.17090"
+      "source": "https://arxiv.org/html/2606.17090",
+      "date": "2026-06",
+      "macOS": "26"
     },
     {
       "text": "launchd can start it when a matching device or driver appears.",

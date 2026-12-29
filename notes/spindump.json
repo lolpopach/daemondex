@@ -7,9 +7,10 @@
       "source": "man:spindump(8)"
     },
     {
-      "text": "People ask whether it is safe to stop it.",
+      "text": "One person wrote in 2017 that it blocked an old Mac for almost 10 minutes when an app was slow to open, and later that it had stopped doing so for that app.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/308507"
+      "source": "https://apple.stackexchange.com/q/308507",
+      "date": "2017-12"
     }
   ]
 }

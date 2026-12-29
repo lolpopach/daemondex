@@ -22,17 +22,20 @@ What this cannot show: whether both readings share a misunderstanding of a job f
 
 ## Notes
 
-Each statement was read next to its source again. "More than the source" means a detail that is plausible but not in the source.
+**Independent check, 2026-12-30.** A different AI model compared all 219 statements of the first version with their sources: 155 supported, 61 said more than the source, 2 were wrong, 1 was not in its source. That is 64 of 219, or 29%. The author's own rereading before that had found far fewer. Three "not known" entries were also wrong, because a manual page existed.
 
-| sample | statements | false | more than the source, or source incomplete |
-|---|---|---|---|
-| 40 notes, seed 20261230 | 54 | 1 | 7 (2 were only seen in the last read) |
-| other 40 notes, after correcting the first set | 56 | 1 | 2 |
-| last read: all 162 notes, after all corrections | 219 | 1 | 5 (including those 2) |
+What caused them, and what stops them now:
 
-- False: that the description in `Dock(8)` consists only of "Dock dock goose" (it goes on), and that most tasks of `spotlightknowledged` wait for external power (3 of 8 do), and that `VTDecoderXPCService` is reported busy while a video plays (the person asking said that no video was loaded).
-- More than the source, for example: sync tools in the `fseventsd` note, passphrases in the `ssh-agent` note, print jobs in the `cupsd` note, app extensions in the `pkd` note, a firm wording for `chronod` and `triald` where the researcher wrote "appears".
+- **Old forum posts written as present facts** (27 of the 64). Every forum, news and research source now has a date, shown on the page and in the command. The check refuses a report without its year in the sentence.
+- **Explanations added from general knowledge**, true or not, under a source that does not contain them. A statement can now cite a second source; what was found to have no source was taken out.
+- **Manual pages overlooked.** The check fails if macOS has a manual page for a program and its note does not cite it.
 
-All were corrected, and 10 others between the samples and the last read. The last read printed every statement beside its manual page, job file or cited passage. It still found errors, so expect that a few remain, and please report them.
+**New sample after the corrections.** 60 of the 213 statements, chosen at random and compared with their reopened sources by the AI that wrote them:
+
+| statements | false | more than the source |
+|---|---|---|
+| 60 | 1 | 7 |
+
+That is 8 of 60, or 13%. False: the order of two log lines in the `spotlightknowledged` note. More than the source, for example: "clicks and keys" in the `WindowServer` note, where the manual page says events. All eight were corrected, but the rest of the notes were not sampled, so expect a similar share there. Please report what you find.
 
 `python3 scripts/check_notes.py --links` opens all cited addresses. On 2026-12-30: 0 broken.

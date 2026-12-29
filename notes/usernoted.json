@@ -2,7 +2,7 @@
   "program": "usernoted",
   "statements": [
     {
-      "text": "Provides the notification service that other programs use.",
+      "text": "Provides the system's notification services.",
       "basis": "man",
       "source": "man:usernoted(8)"
     }

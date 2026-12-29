@@ -2,9 +2,11 @@
   "program": "mdworker_shared",
   "statements": [
     {
-      "text": "Reads new and changed files for Spotlight. Several copies start within about a second of new files appearing, and each works only briefly.",
+      "text": "Reads new files for Spotlight. In a log of macOS 27.0.1, one copy was started for each new test file, less than a second after macOS noticed the files.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/"
+      "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/",
+      "date": "2026-10",
+      "macOS": "27"
     }
   ]
 }

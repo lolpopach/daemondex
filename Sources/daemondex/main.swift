@@ -8,7 +8,7 @@ The background programs macOS ships: what each does, what starts it, and what it
 
 usage:
   daemondex <name | pid>       explain one program, and whether it is running now
-  daemondex access             the kinds of protected data, and how many programs may use each
+  daemondex access             the kinds of protected data and abilities, and how many programs may use each
   daemondex access <kind>      which programs may use it (for example: photos, contacts, microphone)
   daemondex man <name>         open Apple's manual page for it, if there is one
   daemondex extract            write every fact about this macOS build as JSON to standard output
@@ -28,6 +28,7 @@ struct Exit: Error { var code: Int32; var message: String }
 let arguments = Array(CommandLine.arguments.dropFirst())
 let flags = Set(arguments.filter { $0.hasPrefix("-") })
 let words = arguments.filter { !$0.hasPrefix("-") && !$0.isEmpty }
+let noNotes = "The notes were not found next to this program, so explanations are missing here. Facts are still read from the system.\n"
 let json = flags.contains("--json")
 let bold = isatty(STDOUT_FILENO) != 0 && (ProcessInfo.processInfo.environment["NO_COLOR"] ?? "").isEmpty && ProcessInfo.processInfo.environment["TERM"] != "dumb"
 
@@ -58,12 +59,16 @@ func wrap(_ text: String, indent: String) -> String {
     return (lines + [line]).enumerated().map { ($0 == 0 ? indent : hanging) + $1 }.joined(separator: "\n")
 }
 
-func readable(_ statement: Note.Statement) -> String {
-    let s = statement.source
-    if s.hasPrefix("man:") { return "manual page \(s.dropFirst(4))" }
-    if s.hasPrefix("cmd:") { return "seen with: \(s.dropFirst(4))" }
+/// An address or file, then its age: "https://…, January 2016, about macOS 10.11, an older version".
+func readable(_ source: String, _ date: String?, _ about: String?) -> String {
+    var s = source.hasPrefix("man:") ? "manual page \(source.dropFirst(4))" : source.hasPrefix("cmd:") ? "seen with: \(source.dropFirst(4))" : source
+    if let date { s += ", " + Age.text(date) }
+    if let about { s += ", about macOS \(about)" + (Age.isOld(about, now: ProcessInfo.processInfo.operatingSystemVersion.majorVersion) ? ", an older version" : "") }
     return s
 }
+
+/// What the user typed, without control characters that could steer their terminal.
+func clean(_ s: String) -> String { String(String.UnicodeScalarView(s.unicodeScalars.filter { !CharacterSet.controlCharacters.contains($0) })) }
 
 // MARK: Explain
 
@@ -93,7 +98,7 @@ func find(_ query: String, _ services: Set<String>) throws -> (Program, [Running
     let q = query.lowercased()
     let paths = jobs.keys.sorted()
     let matches = paths.filter { ($0 as NSString).lastPathComponent.lowercased() == q || $0.lowercased() == q || jobs[$0]!.contains { $0.label.lowercased() == q } }
-    if matches.count > 1 { warn("\(matches.count) programs are called \(query). Showing the first. All of them:\n" + matches.map { "  " + $0 }.joined(separator: "\n") + "\n") }
+    if matches.count > 1 { warn("\(matches.count) programs are called \(clean(query)). Showing the first. All of them:\n" + matches.map { "  " + $0 }.joined(separator: "\n") + "\n") }
     if let path = matches.first { return (Extractor.launchdProgram(at: path, jobs: jobs[path]!, services: services), instances(path)) }
 
     if let raw = processes.map(\.path).first(where: { ($0 as NSString).lastPathComponent.lowercased() == q }) {
@@ -110,7 +115,7 @@ func find(_ query: String, _ services: Set<String>) throws -> (Program, [Running
     if q == "0" { return nil }
     let near = paths.map { ($0 as NSString).lastPathComponent }.filter { let n = $0.lowercased(); return q.count > 2 && (n.contains(q) || (n.count > 4 && q.contains(n)) || n.hasPrefix(q.prefix(max(4, q.count - 3)))) }
     if Notes.note(for: q) == nil {
-        throw Exit(code: 1, message: "macOS ships no background program called \(query)." + (near.isEmpty ? "" : "\nClose: " + Set(near).sorted().prefix(8).joined(separator: ", ")))
+        throw Exit(code: 1, message: "macOS ships no background program called \(clean(query))." + (near.isEmpty ? "" : "\nClose: " + Set(near).sorted().prefix(8).joined(separator: ", ")))
     }
     return nil
 }
@@ -118,7 +123,8 @@ func find(_ query: String, _ services: Set<String>) throws -> (Program, [Running
 func say(statements: [Note.Statement]) {
     for s in statements {
         say(wrap(s.text, indent: "  "))
-        say(faint(wrap(readable(s), indent: "    ")))
+        say(faint(wrap(readable(s.source, s.date, s.macOS), indent: "    ")))
+        if let a = s.also { say(faint(wrap("and " + readable(a.source, a.date, a.macOS), indent: "    "))) }
     }
 }
 
@@ -138,10 +144,10 @@ func explain(_ query: String) throws {
 
     say("\n" + strong("What it does"))
     if let told = note?.statements.filter({ $0.basis != .reported }), !told.isEmpty { say(statements: told) }
-    else if let line = p.manPage?.line { say("  Apple's manual page says only: “\(line)”. No fuller sourced note yet.") }
-    else { say("  Unknown. Nobody has written a sourced note for it yet.") }
+    else if let line = p.manPage?.line { say("  Apple's manual page says: “\(line)”." + (Notes.directory == nil ? "" : " No fuller sourced note yet.")) }
+    else { say(Notes.directory == nil ? "  Not shown: the notes that come with daemondex were not found." : "  Unknown. Nobody has written a sourced note for it yet.") }
     if let reported = note?.statements.filter({ $0.basis == .reported }), !reported.isEmpty {
-        say("\n" + strong("People report"))
+        say("\n" + strong("Reported by people, not verified"))
         say(statements: reported)
     }
     if let unknown = note?.unknown, !unknown.isEmpty {
@@ -176,7 +182,7 @@ func explain(_ query: String) throws {
     case .read:
         if known.isEmpty && raw.isEmpty { say("  Nothing listed. It can still reach data through other programs or other permissions.") }
         for s in Services.all { if let (_, how) = known.first(where: { $0.0.service == s.service }) {
-            say(wrap("- \(s.title): \(s.phrase)" + (how == .overridable ? " (macOS can override this)" : ""), indent: "  ")) } }
+            say(wrap("- \(s.title): \(s.phrase)" + (how == .overridable ? " (macOS can override this)" : how == .prompt ? " (macOS may ask you: it is also listed for a prompt)" : ""), indent: "  ")) } }
         if !raw.isEmpty { say(wrap("- With no public explanation: " + raw.joined(separator: ", "), indent: "  ")) }
         if !known.isEmpty { say(faint("  Pre-approved in its code signature. Permission, not proof that it does so.")) }
     }
@@ -192,7 +198,7 @@ func explain(_ query: String) throws {
 
 // MARK: Access
 
-struct AccessRow: Encodable { var key: String, service: String, title: String, allowed: Int, overridable: Int }
+struct AccessRow: Encodable { var key: String, service: String, title: String, allowed: Int, overridable: Int, prompt: Int }
 struct AccessTable: Encodable { var schema = 1; var macOS: Build; var programs: Int; var kinds: [AccessRow] }
 struct AccessList: Encodable {
     struct Item: Encodable { var name: String, path: String, kind: Program.Kind, how: Access.How }
@@ -202,7 +208,7 @@ struct AccessList: Encodable {
 func access(_ kind: String?) throws {
     let names = Set(try Extractor.tccdServices())
     if let kind, Services.all.first(where: { [$0.key, $0.service.lowercased(), $0.title.lowercased()].contains(kind.lowercased()) }) == nil {
-        throw Exit(code: 2, message: "Unknown kind \(kind). One of: " + Services.all.map(\.key).joined(separator: ", "))
+        throw Exit(code: 2, message: "Unknown kind \(clean(kind)). One of: " + Services.all.map(\.key).joined(separator: ", "))
     }
     var programs = try Extractor.launchdPrograms(services: names)
     if flags.contains("--all") { programs += Extractor.bundlePrograms(services: names, excluding: Set(programs.map(\.path))) }
@@ -212,10 +218,11 @@ func access(_ kind: String?) throws {
         let rows = Services.all.map { s in
             AccessRow(key: s.key, service: s.service, title: s.title,
                       allowed: programs.filter { $0.access.contains(Access(service: s.service, how: .allow)) }.count,
-                      overridable: programs.filter { $0.access.contains(Access(service: s.service, how: .overridable)) }.count)
-        }.filter { $0.allowed + $0.overridable > 0 }
+                      overridable: programs.filter { $0.access.contains(Access(service: s.service, how: .overridable)) }.count,
+                      prompt: programs.filter { $0.access.contains(Access(service: s.service, how: .prompt)) }.count)
+        }.filter { $0.allowed + $0.overridable + $0.prompt > 0 }
         if json { return try sayJSON(AccessTable(macOS: Extractor.build(), programs: programs.count, kinds: rows)) }
-        say("Of \(programs.count) \(group), how many are pre-approved for each kind of protected data:\n")
+        say("Of \(programs.count) \(group), how many are pre-approved for each kind of protected data or ability:\n")
         for r in rows.sorted(by: { ($0.allowed + $0.overridable, $1.key) > ($1.allowed + $1.overridable, $0.key) }) {
             say(String(format: "%5d  ", r.allowed + r.overridable) + r.key.padding(toLength: 17, withPad: " ", startingAt: 0) + r.title)
         }
@@ -223,10 +230,11 @@ func access(_ kind: String?) throws {
         return
     }
 
-    let hits = programs.compactMap { p in p.access.first { $0.service == s.service }.map { (p, $0.how) } }.sorted { $0.0.name.lowercased() < $1.0.name.lowercased() }
+    let listed = programs.compactMap { p in p.access.first { $0.service == s.service }.map { (p, $0.how) } }.sorted { $0.0.name.lowercased() < $1.0.name.lowercased() }
+    let hits = listed.filter { $0.1 != .prompt }, asks = listed.filter { $0.1 == .prompt }
     if json {
         return try sayJSON(AccessList(macOS: Extractor.build(), service: s, programsRead: programs.count,
-                                      programs: hits.map { .init(name: $0.0.name, path: $0.0.path, kind: $0.0.kind, how: $0.1) }))
+                                      programs: listed.map { .init(name: $0.0.name, path: $0.0.path, kind: $0.0.kind, how: $0.1) }))
     }
     say(strong(s.title) + ": \(hits.count) of \(programs.count) \(group) may use \(s.phrase) without asking you.")
     say(faint("Pre-approved in their code signatures. Permission, not proof of use.") + "\n")
@@ -236,6 +244,7 @@ func access(_ kind: String?) throws {
         let line = about.isEmpty && how == .allow ? p.name : p.name.padding(toLength: max(column, p.name.count + 2), withPad: " ", startingAt: 0) + (how == .overridable ? "[can be overridden] " : "") + about
         say(line.count > width && isatty(STDOUT_FILENO) != 0 ? line.prefix(width - 1) + "…" : line)
     }
+    if !asks.isEmpty { say("\nNot counted, because a second entitlement speaks of a prompt, so macOS may ask you: " + asks.map(\.0.name).joined(separator: ", ")) }
     if s.key != "full-disk" {
         let full = programs.filter { p in p.access.contains { $0.service == "kTCCServiceSystemPolicyAllFiles" } }.count
         say("\nNot counted here: \(full) programs with Full Disk Access (daemondex access full-disk), and programs that reach\nthis data through another program or a different kind of permission.")
@@ -246,27 +255,27 @@ func access(_ kind: String?) throws {
 
 func run() throws {
     let known: Set<String> = ["--json", "--all", "--help", "-h", "--version"]
-    if let bad = flags.subtracting(known).sorted().first { throw Exit(code: 2, message: "Unknown option \(bad). Try: daemondex --help") }
+    if let bad = flags.subtracting(known).sorted().first { throw Exit(code: 2, message: "Unknown option \(clean(bad)). Try: daemondex --help") }
     if flags.contains("--version") { return say(version) }
     if flags.contains("--help") || flags.contains("-h") || words == ["help"] { return say(help) }
     switch (words.first, words.count) {
     case (nil, _): warn(help); throw Exit(code: 2, message: "")
-    case ("access", 1...2): try access(words.dropFirst().first)
+    case ("access", 1...2): if Notes.directory == nil { warn(noNotes) }; try access(words.dropFirst().first)
     case ("man", 2):
-        guard let page = ManPages.path(for: words[1]) else { throw Exit(code: 1, message: "macOS has no manual page for \(words[1]).") }
+        guard let page = ManPages.pathIgnoringCase(for: words[1]) else { throw Exit(code: 1, message: "macOS has no manual page for \(clean(words[1])).") }
         execv("/usr/bin/man", [strdup("man"), strdup(page.path), nil])
         throw Exit(code: 1, message: "cannot run /usr/bin/man")
     case ("extract", 1): FileHandle.standardOutput.write(try Extractor.dataset().encoded())
     case ("diff", 3):
         let sets = try words.dropFirst().map { path -> Dataset in
-            guard let data = FileManager.default.contents(atPath: path) else { throw Exit(code: 1, message: "cannot read \(path)") }
-            do { return try JSONDecoder().decode(Dataset.self, from: data) } catch { throw Exit(code: 1, message: "\(path) is not a file written by daemondex extract") }
+            guard let data = FileManager.default.contents(atPath: path) else { throw Exit(code: 1, message: "cannot read \(clean(path))") }
+            do { return try JSONDecoder().decode(Dataset.self, from: data) } catch { throw Exit(code: 1, message: "\(clean(path)) is not a file written by daemondex extract") }
         }
         let lines = Compare.lines(sets[0], sets[1])
         if json { return try sayJSON(lines) }
         say("macOS \(sets[0].macOS.version) (\(sets[0].macOS.build)) to \(sets[1].macOS.version) (\(sets[1].macOS.build)): \(lines.count) changes")
         lines.forEach { say($0) }
-    case (let name?, 1): try explain(name)
+    case (let name?, 1): if Notes.directory == nil { warn(noNotes) }; try explain(name)
     default: throw Exit(code: 2, message: "Too many words. Try: daemondex --help")
     }
 }

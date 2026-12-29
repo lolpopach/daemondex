@@ -2,9 +2,13 @@
   "program": "notifyd",
   "statements": [
     {
-      "text": "Passes short system messages between programs. These are not the notifications you see on screen.",
+      "text": "The server for the system that the programmer's manual calls notify(3). The notifications on your screen are the work of NotificationCenter.",
       "basis": "man",
-      "source": "man:notifyd(8)"
+      "source": "man:notifyd(8)",
+      "also": {
+        "basis": "man",
+        "source": "man:NotificationCenter(8)"
+      }
     }
   ]
 }

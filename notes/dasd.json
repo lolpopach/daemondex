@@ -4,10 +4,12 @@
     {
       "text": "Decides when background tasks may run. It gives each waiting task a score, checks conditions such as time since startup, and lets tasks go when the moment is good.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2025/01/29/watch-your-background-background-activities-with-das-cts/"
+      "source": "https://eclecticlight.co/2025/01/29/watch-your-background-background-activities-with-das-cts/",
+      "date": "2025-01",
+      "macOS": "15"
     },
     {
-      "text": "Its job file publishes the service com.apple.duetactivityscheduler, which connects this program to the scheduler the article describes.",
+      "text": "Its job file publishes the service com.apple.duetactivityscheduler.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.dasd-OSX.plist"
     }

@@ -4,7 +4,11 @@
     {
       "text": "A helper inside the Security framework. securityd's manual page lists it as a related program.",
       "basis": "system",
-      "source": "cmd:ls /System/Library/Frameworks/Security.framework/Versions/A/XPCServices"
+      "source": "cmd:ls /System/Library/Frameworks/Security.framework/Versions/A/XPCServices",
+      "also": {
+        "basis": "man",
+        "source": "man:securityd(1)"
+      }
     }
   ],
   "unknown": [

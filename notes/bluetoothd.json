@@ -9,12 +9,16 @@
     {
       "text": "In Game Mode it switches to settings with less delay for controllers and sound.",
       "basis": "research",
-      "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/"
+      "source": "https://eclecticlight.co/2023/10/17/what-does-game-mode-do/",
+      "date": "2023-10",
+      "macOS": "14"
     },
     {
-      "text": "People report it using a full processor core.",
+      "text": "One person wrote in 2020 that it used 90 to 100% of a processor core while a Bluetooth headset was connected.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/388929"
+      "source": "https://apple.stackexchange.com/q/388929",
+      "date": "2020-04",
+      "macOS": "10.15"
     }
   ]
 }

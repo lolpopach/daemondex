@@ -53,13 +53,6 @@ func fixture(_ name: String) throws -> [String: Any] {
         #expect(LaunchdJob.calendar(["Minute": 5]) == "At 5 minutes past every hour.")
         #expect(LaunchdJob.calendar(["Hour": 1, "Minute": 0, "Day": 3, "Weekday": 1]) == "At 01:00 on Mondays or on day 3 of the month.")
     }
-
-    @Test func theFirstKindFilesTheProgram() {
-        var p = sample("a", "/usr/libexec/a")
-        #expect(p.mainStart == nil)
-        p.jobs = [LaunchdJob.parse(["RunAtLoad": true, "MachServices": ["m": true]], file: "", domain: .daemon)]
-        #expect(p.mainStart == .load)
-    }
 }
 
 @Suite struct ManualPages {
@@ -69,6 +62,14 @@ func fixture(_ name: String) throws -> [String: Any] {
         #expect(ManPages.oneLine(".Nd This line parsed for whatis database.") == nil)
         #expect(ManPages.oneLine(".Nd " + String(repeating: "long ", count: 40)) == nil)
         #expect(ManPages.oneLine("") == nil)
+    }
+}
+
+@Suite struct Sources {
+    @Test func ageOfASource() {
+        #expect(Age.text("2016-01") == "January 2016" && Age.text("2016") == "2016" && Age.text("undated") == "undated" && Age.text("2016-13") == "2016-13")
+        #expect(Age.isOld("10.11", now: 27) && Age.isOld("11 to 12", now: 27))
+        #expect(!Age.isOld("26 to 27", now: 27) && !Age.isOld("27.0", now: 27) && !Age.isOld("", now: 27))
     }
 }
 
@@ -137,6 +138,14 @@ func fixture(_ name: String) throws -> [String: Any] {
             #expect(p.jobs.allSatisfy { Sealed.allows($0.file) })
             #expect(p.state == .read || p.entitlements.isEmpty)
             #expect(p.access.allSatisfy { services.contains($0.service) } && p.unrecognisedAccess.allSatisfy { !services.contains($0) })
+        }
+    }
+
+    @Test func aPromptEntitlementIsNotSilentAccess() throws {
+        let services = Set(try Extractor.tccdServices())
+        for p in try Extractor.launchdPrograms(services: services) {
+            let prompts = Extractor.promptEntitlements.flatMap { p.entitlements[$0]?.strings ?? [] }
+            #expect(p.access.allSatisfy { $0.how == .prompt || !(prompts.contains($0.service) || prompts.contains("kTCCServiceAll")) }, "\(p.path)")
         }
     }
 

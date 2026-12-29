@@ -2,7 +2,7 @@
   "program": "syslogd",
   "statements": [
     {
-      "text": "Receives messages for the older system log.",
+      "text": "Receives and processes log messages, as the server of the Apple System Log.",
       "basis": "man",
       "source": "man:syslogd(8)"
     }

@@ -7,9 +7,11 @@
       "source": "man:backupd(8)"
     },
     {
-      "text": "People report high processor use during backups.",
+      "text": "One person wrote in 2020 that their Mac froze for 40 seconds while backupd used a great deal of the processor. They never found the cause.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/392475"
+      "source": "https://apple.stackexchange.com/q/392475",
+      "date": "2020-05",
+      "macOS": "10.14"
     }
   ]
 }

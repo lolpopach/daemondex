@@ -2,7 +2,7 @@
   "program": "nehelper",
   "statements": [
     {
-      "text": "Stores and applies the settings of VPNs and other network extensions.",
+      "text": "Hands out the configuration of Apple's Network Extension framework to the programs that use it, and applies changes to it.",
       "basis": "man",
       "source": "man:nehelper(8)"
     }

@@ -2,7 +2,7 @@
   "program": "opendirectoryd",
   "statements": [
     {
-      "text": "Looks up users, groups and passwords, both on this Mac and on network directories such as Active Directory.",
+      "text": "Lets macOS look up users and groups, in the database on this Mac or in a network directory such as Active Directory. Its modules also verify and change passwords.",
       "basis": "man",
       "source": "man:opendirectoryd(8)"
     }

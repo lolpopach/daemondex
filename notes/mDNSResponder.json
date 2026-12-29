@@ -7,9 +7,11 @@
       "source": "man:mDNSResponder(8)"
     },
     {
-      "text": "People report continuous high processor use.",
+      "text": "One person wrote in 2020 that it used 90 to 100% of a processor core all the time. The accepted answer traced it to extra network addresses set up on that Mac.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/386721"
+      "source": "https://apple.stackexchange.com/q/386721",
+      "date": "2020-03",
+      "macOS": "10.15"
     }
   ]
 }

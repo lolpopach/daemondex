@@ -7,9 +7,14 @@
       "source": "man:trustd(8)"
     },
     {
-      "text": "People ask whether its network connections reveal which software they use.",
+      "text": "One person asked in 2020, after a failure of Apple's servers, whether trustd tells Apple which software you use. Apple says of its online checks of apps that they never included your Apple Account or the identity of your device, and that IP addresses are not logged.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/406431"
+      "source": "https://apple.stackexchange.com/q/406431",
+      "date": "2020-11",
+      "also": {
+        "basis": "apple",
+        "source": "https://support.apple.com/en-us/102445"
+      }
     }
   ]
 }

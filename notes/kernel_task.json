@@ -2,7 +2,7 @@
   "program": "kernel_task",
   "statements": [
     {
-      "text": "Stands for the kernel, the core of macOS. One of its jobs is to keep the processor cool by leaving less processor time for programs that are working it hard.",
+      "text": "One of its jobs is to help keep the processor from getting too hot, by leaving less processor time for programs that use it intensely.",
       "basis": "apple",
       "source": "https://support.apple.com/en-us/102172"
     },
@@ -12,9 +12,10 @@
       "source": "https://support.apple.com/en-us/102172"
     },
     {
-      "text": "People ask how to find the cause of its high processor use.",
+      "text": "One person asked in 2019 why it used all of the processor for minutes to hours. The accepted answer, about the MacBook Pro, blames heat from charging on the left side.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/363337"
+      "source": "https://apple.stackexchange.com/q/363337",
+      "date": "2019-06"
     }
   ]
 }

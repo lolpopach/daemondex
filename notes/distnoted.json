@@ -7,9 +7,11 @@
       "source": "man:distnoted(8)"
     },
     {
-      "text": "People report it running away with processor time.",
+      "text": "One person wrote in 2013 that it took a full processor core and a lot of memory a few times a day. Another found that it calmed down when they quit Emacs.",
       "basis": "reported",
-      "source": "https://apple.stackexchange.com/q/111197"
+      "source": "https://apple.stackexchange.com/q/111197",
+      "date": "2013-11",
+      "macOS": "10.9"
     }
   ]
 }

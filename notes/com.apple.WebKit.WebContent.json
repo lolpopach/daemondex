@@ -2,9 +2,14 @@
   "program": "com.apple.WebKit.WebContent",
   "statements": [
     {
-      "text": "Loads and runs web pages for Safari and other apps that show web content. Pages are kept in separate processes so that one stuck page does not stop the app.",
+      "text": "Loads and runs the content of web pages. Each tab in Safari typically has its own process, to keep every tab responsive and to protect websites from one another.",
       "basis": "research",
-      "source": "https://docs.webkit.org/Deep%20Dive/Architecture/WebKit2.html"
+      "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md",
+      "date": "undated",
+      "also": {
+        "basis": "system",
+        "source": "cmd:ls /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices"
+      }
     }
   ]
 }

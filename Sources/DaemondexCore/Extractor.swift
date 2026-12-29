@@ -131,6 +131,9 @@ public enum Extractor {
                        services: services)
     }
 
+    /// Undocumented, and named after a prompt. A service that is also listed here is not called "without asking you".
+    static let promptEntitlements = ["com.apple.private.tcc.allow-prompting", "com.apple.private.tcc.allow-or-regional-prompt", "com.apple.private.tcc.allow-or-regional-prompt.overridable"]
+
     static func program(path: String, name: String, kind: Program.Kind, jobs: [Job], bundle: Bundle?, services: Set<String>) -> Program {
         let allowed = Sealed.allows(path)
         let signature = allowed ? Signature(path: path) : nil
@@ -143,6 +146,8 @@ public enum Extractor {
         }
         // Listed under both keys: the plain one already allows it.
         access = access.filter { $0.how == .allow || !access.contains(Access(service: $0.service, how: .allow)) }
+        let prompts = promptEntitlements.flatMap { raw[$0].map(JSONValue.init(plist:))?.strings ?? [] }.map { $0.lowercased() }
+        access = Set(access.map { prompts.contains($0.service.lowercased()) || prompts.contains("ktccserviceall") ? Access(service: $0.service, how: .prompt) : $0 })
         return Program(id: name.lowercased(), name: name, path: path, kind: kind, cryptex: Sealed.isCryptex(path),
                        state: signature?.state ?? .unsealed, signingIdentifier: signature?.identifier, bundle: bundle,
                        manPage: ManPages.page(for: name, anyCase: kind == .launchd), access: access.sorted { $0.service < $1.service },
