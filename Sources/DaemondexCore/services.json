@@ -1,0 +1,222 @@
+{
+  "note": "Protected data types with a meaning Apple states somewhere. A kTCCService name that is not here is shown raw and left out of counts. Order is display order.",
+  "services": [
+    {
+      "key": "photos",
+      "service": "kTCCServicePhotos",
+      "title": "Photos",
+      "phrase": "your photo library",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "photos-add",
+      "service": "kTCCServicePhotosAdd",
+      "title": "Add to Photos",
+      "phrase": "your photo library, to add pictures only",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    },
+    {
+      "key": "contacts",
+      "service": "kTCCServiceAddressBook",
+      "title": "Contacts",
+      "phrase": "your contacts",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "calendar",
+      "service": "kTCCServiceCalendar",
+      "title": "Calendar",
+      "phrase": "your calendar",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "reminders",
+      "service": "kTCCServiceReminders",
+      "title": "Reminders",
+      "phrase": "your reminders",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "camera",
+      "service": "kTCCServiceCamera",
+      "title": "Camera",
+      "phrase": "the camera",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "microphone",
+      "service": "kTCCServiceMicrophone",
+      "title": "Microphone",
+      "phrase": "the microphone",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "screen",
+      "service": "kTCCServiceScreenCapture",
+      "title": "Screen recording",
+      "phrase": "the contents of the screen",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "system-audio",
+      "service": "kTCCServiceAudioCapture",
+      "title": "System audio",
+      "phrase": "the sound the Mac is playing",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    },
+    {
+      "key": "speech",
+      "service": "kTCCServiceSpeechRecognition",
+      "title": "Speech recognition",
+      "phrase": "speech recognition",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "keyboard",
+      "service": "kTCCServiceListenEvent",
+      "title": "Input monitoring",
+      "phrase": "keyboard and mouse events meant for other apps",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "control",
+      "service": "kTCCServicePostEvent",
+      "title": "Send input",
+      "phrase": "sending keyboard and mouse events",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "accessibility",
+      "service": "kTCCServiceAccessibility",
+      "title": "Accessibility",
+      "phrase": "controlling the Mac through the Accessibility system",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "apple-events",
+      "service": "kTCCServiceAppleEvents",
+      "title": "Control other apps",
+      "phrase": "controlling other apps with Apple events",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "full-disk",
+      "service": "kTCCServiceSystemPolicyAllFiles",
+      "title": "Full Disk Access",
+      "phrase": "all protected files",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "desktop",
+      "service": "kTCCServiceSystemPolicyDesktopFolder",
+      "title": "Desktop folder",
+      "phrase": "files in your Desktop folder",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "documents",
+      "service": "kTCCServiceSystemPolicyDocumentsFolder",
+      "title": "Documents folder",
+      "phrase": "files in your Documents folder",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "downloads",
+      "service": "kTCCServiceSystemPolicyDownloadsFolder",
+      "title": "Downloads folder",
+      "phrase": "files in your Downloads folder",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "removable",
+      "service": "kTCCServiceSystemPolicyRemovableVolumes",
+      "title": "Removable volumes",
+      "phrase": "files on removable volumes",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "network-volumes",
+      "service": "kTCCServiceSystemPolicyNetworkVolumes",
+      "title": "Network volumes",
+      "phrase": "files on network volumes",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "app-data",
+      "service": "kTCCServiceSystemPolicyAppData",
+      "title": "Other apps' data",
+      "phrase": "data that belongs to other apps",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "app-bundles",
+      "service": "kTCCServiceSystemPolicyAppBundles",
+      "title": "Change apps",
+      "phrase": "updating or deleting other apps",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "admin-files",
+      "service": "kTCCServiceSystemPolicySysAdminFiles",
+      "title": "Administration files",
+      "phrase": "some files used in system administration",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "file-provider",
+      "service": "kTCCServiceFileProviderDomain",
+      "title": "Cloud storage files",
+      "phrase": "files managed by a file provider",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    },
+    {
+      "key": "home",
+      "service": "kTCCServiceWillow",
+      "title": "Home",
+      "phrase": "your Home data",
+      "source": "TCC.framework Localizable.loctable, the text macOS shows when an app asks"
+    },
+    {
+      "key": "media",
+      "service": "kTCCServiceMediaLibrary",
+      "title": "Media library",
+      "phrase": "Apple Music, your music and video activity, and your media library",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "motion",
+      "service": "kTCCServiceMotion",
+      "title": "Motion",
+      "phrase": "motion and fitness activity",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    },
+    {
+      "key": "bluetooth",
+      "service": "kTCCServiceBluetoothAlways",
+      "title": "Bluetooth",
+      "phrase": "Bluetooth devices",
+      "source": "https://developer.apple.com/documentation/devicemanagement/privacypreferencespolicycontrol/services-data.dictionary"
+    },
+    {
+      "key": "personal-voice",
+      "service": "kTCCServiceVoiceBanking",
+      "title": "Personal Voice",
+      "phrase": "your Personal Voice",
+      "source": "TCC.framework Localizable.loctable, the text macOS shows when an app asks"
+    },
+    {
+      "key": "game-friends",
+      "service": "kTCCServiceGameCenterFriends",
+      "title": "Game Center friends",
+      "phrase": "your Game Center friends",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    },
+    {
+      "key": "energy",
+      "service": "kTCCServiceEnergyKitGuidance",
+      "title": "Home energy",
+      "phrase": "home energy information",
+      "source": "https://developer.apple.com/documentation/xcode/resetting-access-to-protected-resources-in-macos"
+    }
+  ]
+}
