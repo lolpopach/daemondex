@@ -14,8 +14,8 @@
       "date": "2020-11"
     },
     {
-      "quote": "These security checks have never included the user's Apple ID or the identity of their device.",
-      "plain": "Apple, quoted in an answer there: its online checks of apps have never included who you are or which Mac you use.",
+      "quote": "These security checks have never included the user's Apple ID or the identity of their device. To further protect privacy, we have stopped logging IP addresses associated with Developer ID certificate checks",
+      "plain": "Apple, quoted in an answer there: its online checks of apps have never included your Apple ID or the identity of your device. Apple also said it had stopped logging IP addresses from checks of developers' certificates.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/406431",
       "date": "2020-11"

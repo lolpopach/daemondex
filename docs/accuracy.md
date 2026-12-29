@@ -29,12 +29,12 @@ Every statement is a quote: the exact words of its source, or the exact line of 
 
 | on 2026-12-30, macOS 27.3.1 (26C91) | quotes | found word for word |
 |---|---|---|
-| manual pages and system files on this Mac | 156 | 156 |
+| manual pages and system files on this Mac | 157 | 157 |
 | web pages | 63 | 63 |
 | not checked by the script | 0 | |
 
 `python3 scripts/check_notes.py --links` repeats this. Without `--links`, or on a Mac with another build, it says which quotes it skipped. Quotation marks, dashes and line breaks are treated as equal, and "…" marks words left out.
 
-**What this does not prove.** A quote can be exact and its source wrong or out of date. 137 statements also have a line "In plain words (our reading)". It explains terms and may rest on general knowledge, and no script can check it. If the two disagree, trust the quote, and please report it.
+**What this does not prove.** A quote can be exact and its source wrong or out of date. 133 statements also have a line "In plain words (our reading)". It explains terms and may rest on general knowledge, and no script can check it. If the two disagree, trust the quote, and please report it.
 
-**Why it is built this way.** The first version said everything in its own words. Two independent checks by another AI model found that 64 of 219 statements, and after rewording 74 of 213, said more than their source or were wrong. Many were helpful explanations that the source did not contain. So the words of the source and our explanation are now kept apart.
+**Why it is built this way.** The first version said everything in its own words. Two independent checks by another AI model found that 64 of 219 statements, and after rewording 74 of 213, said more than their source or were wrong. Many were helpful explanations that the source did not contain. So the words of the source and our explanation are now kept apart. A third outside review then read every plain line and the context of every quote. It objected to 8 of 137 lines and 2 of 219 quotes; these were corrected, or removed where the line was no plainer than the quote.

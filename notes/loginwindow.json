@@ -3,7 +3,6 @@
   "statements": [
     {
       "quote": "Its most obvious task is to prepare, display, handle and destroy the user login window.",
-      "plain": "Shows the login window.",
       "basis": "research",
       "source": "https://eclecticlight.co/2023/03/18/loginwindow-does-more-than-log-you-in/",
       "date": "2023-03",

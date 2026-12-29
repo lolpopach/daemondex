@@ -3,7 +3,7 @@
   "statements": [
     {
       "quote": "amfid is a daemon that checks the integrity of files running on the system.",
-      "plain": "Checks that the files of running programs are intact.",
+      "plain": "Checks that files running on the Mac have not been altered.",
       "basis": "man",
       "source": "man:amfid(8)"
     }

@@ -3,7 +3,6 @@
   "statements": [
     {
       "quote": "It handles background processing of photo libraries for Memories, People and scene or object based search.",
-      "plain": "Works through your photo library so that Photos can make Memories, group people, and find scenes and objects.",
       "basis": "man",
       "source": "man:photoanalysisd(8)"
     },

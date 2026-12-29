@@ -3,7 +3,7 @@
   "statements": [
     {
       "quote": "It is responsible for starting and stopping Network Extension sessions",
-      "plain": "Starts and stops VPN connections and content filters.",
+      "plain": "Starts and stops network extension sessions, such as VPN connections and content filters.",
       "basis": "man",
       "source": "man:nesessionmanager(8)"
     }

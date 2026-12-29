@@ -3,7 +3,6 @@
   "statements": [
     {
       "quote": "spindump is used by various system components to create reports when an unresponsive application is force quit.",
-      "plain": "Writes a report when an app that stopped responding is forced to quit.",
       "basis": "man",
       "source": "man:spindump(8)"
     },

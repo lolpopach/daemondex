@@ -2,8 +2,13 @@
   "program": "SubmitDiagInfo",
   "statements": [
     {
-      "quote": "If the user has opted-in … then SubmitDiagInfo collects and sends to Apple any recent diagnostic information which has not yet been sent to Apple.",
-      "plain": "Sends recent data about problems to Apple, if you agreed to it.",
+      "quote": "If the user has opted-in for automatic reporting of diagnostic and usage information, then SubmitDiagInfo collects and sends to Apple any recent diagnostic information which has not yet been sent to Apple.",
+      "plain": "If you opted in, sends diagnostic and usage data to Apple. That can include how apps, hardware and services are used.",
+      "basis": "man",
+      "source": "man:SubmitDiagInfo(8)"
+    },
+    {
+      "quote": "Reports may include … Usage information (e.g. data about how Apple and third party software, hardware and services are being used).",
       "basis": "man",
       "source": "man:SubmitDiagInfo(8)"
     }
