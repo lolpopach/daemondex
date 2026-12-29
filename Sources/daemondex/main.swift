@@ -158,7 +158,7 @@ func explain(_ query: String) throws {
             for s in job.starts.prefix(8) { say(wrap("- " + s.detail + (s.when.map { " (Only if \($0).)" } ?? ""), indent: "  ")) }
             if job.starts.count > 8 { say(faint("  and \(job.starts.count - 8) more: --json shows all")) }
         }
-        if p.jobs.isEmpty { say("\n" + strong("What starts it") + "\n  Not launchd: no job file names it.") }
+        if p.jobs.isEmpty { say("\n" + strong("What starts it") + "\n  No job file names it.") }
     } else {
         say("\n" + strong("What starts it"))
         say(wrap(p.kind == .xpc ? "It is an XPC service: launchd starts it when the app or framework it belongs to connects to it."
@@ -184,7 +184,7 @@ func explain(_ query: String) throws {
     say("\n" + strong("Right now"))
     if running.isEmpty { say("  Not running.") }
     for r in running.prefix(5) {
-        say("  Running as \(r.user), process \(r.pid), up \(r.elapsed), \(String(format: "%.1f", r.cpuPercent))% CPU, \(r.residentBytes / 1_048_576) MB resident memory")
+        say("  Running as \(r.user == NSUserName() ? "you" : r.user), process \(r.pid), up \(r.elapsed), \(String(format: "%.1f", r.cpuPercent))% CPU, \(r.residentBytes / 1_048_576) MB resident memory")
     }
     if running.count > 5 { say("  and \(running.count - 5) more copies") }
     if let m = p.manPage { say("\nFull manual page: daemondex man \(p.name)" + faint("  (section \(m.section))")) }

@@ -1,0 +1,30 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: scripts/test.sh
+      - run: swift build -c release
+      - name: The command line works on this machine
+        run: |
+          bin="$(swift build -c release --show-bin-path)/daemondex"
+          "$bin" dasd
+          "$bin" access photos --json | python3 -m json.tool > /dev/null
+          if "$bin" no-such-program; then exit 1; fi
+      - run: python3 scripts/build_site.py
+  links:
+    runs-on: macos-latest
+    timeout-minutes: 5
+    # A site that is down should not block an unrelated change.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check_notes.py --links

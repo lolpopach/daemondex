@@ -12,9 +12,14 @@
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.accountsd.plist"
     },
     {
-      "text": "People report high processor use; others ask why it wants to use the login keychain.",
+      "text": "People report high processor use.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/182059"
+    },
+    {
+      "text": "People ask why it wants to use the login keychain.",
+      "basis": "reported",
+      "source": "https://apple.stackexchange.com/q/80200"
     }
   ]
 }

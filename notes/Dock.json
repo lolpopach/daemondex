@@ -7,7 +7,7 @@
       "source": "man:Dock(8)"
     },
     {
-      "text": "The description in its manual page reads, in full, \"Dock dock goose\".",
+      "text": "The description in its manual page begins with \"Dock dock goose\".",
       "basis": "system",
       "source": "cmd:man Dock"
     }

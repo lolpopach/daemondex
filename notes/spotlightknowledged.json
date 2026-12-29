@@ -2,12 +2,12 @@
   "program": "spotlightknowledged",
   "statements": [
     {
-      "text": "Its importer was logged creating text embeddings, lists of numbers that let search compare meaning, while new files were being indexed.",
+      "text": "While new files were being indexed, its importer was logged asking for text embeddings, lists of numbers that let search compare meaning.",
       "basis": "research",
       "source": "https://eclecticlight.co/2026/10/20/how-spotlight-indexes-in-golden-gate/"
     },
     {
-      "text": "Most of its scheduled tasks run about once a day and wait for external power.",
+      "text": "It has eight scheduled tasks. Most run about once a day, and some wait for external power.",
       "basis": "system",
       "source": "cmd:plutil -p /System/Library/LaunchAgents/com.apple.spotlightknowledged.plist"
     }

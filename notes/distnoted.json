@@ -7,7 +7,7 @@
       "source": "man:distnoted(8)"
     },
     {
-      "text": "People report it using much processor time or memory; the cause can be another program.",
+      "text": "People report it running away with processor time.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/111197"
     }

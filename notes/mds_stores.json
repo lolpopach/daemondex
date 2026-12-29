@@ -9,7 +9,7 @@
     {
       "text": "It runs as two jobs, one for normal indexes and one for read-only ones.",
       "basis": "system",
-      "source": "cmd:plutil -p /System/Library/LaunchDaemons/com.apple.metadata.mds.index.plist"
+      "source": "cmd:ls /System/Library/LaunchDaemons | grep metadata.mds.index"
     },
     {
       "text": "People report it using the processor for long periods.",

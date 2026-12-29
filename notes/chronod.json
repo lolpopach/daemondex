@@ -2,7 +2,7 @@
   "program": "chronod",
   "statements": [
     {
-      "text": "Manages the timelines of widgets, so that they update at the right moments.",
+      "text": "Appears mainly to keep widgets up to date, following the timeline that each widget sets.",
       "basis": "research",
       "source": "https://eclecticlight.co/2025/07/21/what-does-runningboard-do-3-xpc-services-chronod-and-widget-timelines/"
     },

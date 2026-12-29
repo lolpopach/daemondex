@@ -2,7 +2,7 @@
   "program": "launchd",
   "statements": [
     {
-      "text": "The first program macOS starts. It starts, watches and stops almost every other background program, usually only when one is needed.",
+      "text": "The first process macOS starts. It starts, watches and stops background programs, where possible only when one is needed.",
       "basis": "man",
       "source": "man:launchd(8)"
     }

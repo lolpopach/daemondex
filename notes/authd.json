@@ -2,9 +2,9 @@
   "program": "authd",
   "statements": [
     {
-      "text": "Listed as a related program in securityd's manual page, and shipped as a helper inside the Security framework.",
-      "basis": "man",
-      "source": "man:securityd(1)"
+      "text": "A helper inside the Security framework. securityd's manual page lists it as a related program.",
+      "basis": "system",
+      "source": "cmd:ls /System/Library/Frameworks/Security.framework/Versions/A/XPCServices"
     }
   ],
   "unknown": [

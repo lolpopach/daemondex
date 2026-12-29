@@ -1,0 +1,2 @@
+[{ "name": "og", "path": "/?access=photos", "width": 1200, "height": 630,
+   "js": "document.head.insertAdjacentHTML('beforeend', '<style>.top nav, .tools, .group > div, #also { display: none !important } .lead { padding: 1.4rem 2.25rem 1.5rem } .lead h1 { font-size: 4.6rem; min-height: 0 } .group { display: block; border: 0; padding: 0 2.25rem } .names { font-size: .95rem; line-height: 1.5rem; display: inline }</style>'); 1" }]

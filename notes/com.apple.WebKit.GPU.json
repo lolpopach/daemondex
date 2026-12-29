@@ -2,7 +2,7 @@
   "program": "com.apple.WebKit.GPU",
   "statements": [
     {
-      "text": "WebKit's separate process for graphics. WebKit's guide names it as one of its child processes.",
+      "text": "A child process of WebKit, the engine behind Safari. WebKit's guide calls it the GPU process.",
       "basis": "research",
       "source": "https://github.com/WebKit/WebKit/blob/main/Introduction.md"
     }

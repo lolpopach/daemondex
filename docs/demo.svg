@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 799" width="800" height="799" role="img" aria-label="Terminal output of: daemondex mediaanalysisd.  mediaanalysisd   /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd   What it does  Analyses the content of pictures, including reading text inside images so that Spotlight">
+<style>
+text { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #d9d9d9; white-space: pre }
+.b { font-weight: 700; fill: #ffe600 } .d { fill: #9a9a9a }
+.out { animation: show 1.2s steps(1) } @keyframes show { from { opacity: 0 } to { opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { .out { animation: none } }
+</style>
+<rect width="100%" height="100%" rx="6" fill="#161616"/>
+<text x="22" y="30"><tspan class="d">$ </tspan>daemondex mediaanalysisd</text>
+<g class="out">
+<text x="22" y="58"><tspan class="b">mediaanalysisd</tspan></text>
+<text x="22" y="77"><tspan class="d">/System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd</tspan></text>
+<text x="22" y="96"></text>
+<text x="22" y="115"><tspan class="b">What it does</tspan></text>
+<text x="22" y="134"><tspan>  Analyses the content of pictures, including reading text inside images so that Spotlight</tspan></text>
+<text x="22" y="153"><tspan>  can find it.</tspan></text>
+<text x="22" y="172"><tspan class="d">    https://eclecticlight.co/2026/02/10/in-the-background-spotlight-indexing/</tspan></text>
+<text x="22" y="191"><tspan>  Its job file lists services named for Photos and HomeKit, and an hourly background task</tspan></text>
+<text x="22" y="210"><tspan>  that waits until nobody is using the Mac.</tspan></text>
+<text x="22" y="229"><tspan class="d">    seen with: plutil -p /System/Library/LaunchAgents/com.apple.mediaanalysisd.plist</tspan></text>
+<text x="22" y="248"></text>
+<text x="22" y="267"><tspan class="b">People report</tspan></text>
+<text x="22" y="286"><tspan>  People see it use a lot of processor time.</tspan></text>
+<text x="22" y="305"><tspan class="d">    https://apple.stackexchange.com/q/477679</tspan></text>
+<text x="22" y="324"><tspan>  A journalist who saw it use up to 150% found others blaming the analysis of their photo</tspan></text>
+<text x="22" y="343"><tspan>  library.</tspan></text>
+<text x="22" y="362"><tspan class="d">    https://9to5mac.com/2026/06/03/mac-beachballs-or-lagging-performance-ai-photo-scanning-may-be-the-reason/</tspan></text>
+<text x="22" y="381"></text>
+<text x="22" y="400"><tspan class="b">Not known</tspan></text>
+<text x="22" y="419"><tspan>  Which analyses run for Photos, which for Spotlight, and what makes one run take hours.</tspan></text>
+<text x="22" y="438"></text>
+<text x="22" y="457"><tspan class="b">What starts it</tspan><tspan class="d">  launch agent com.apple.mediaanalysisd</tspan></text>
+<text x="22" y="476"><tspan>  - com.apple.mediaanalysisd.background.scheduler: about every hour, only while nobody is</tspan></text>
+<text x="22" y="495"><tspan>    using the Mac.</tspan></text>
+<text x="22" y="514"><tspan>  - com.apple.mediaanalysisd.photos.face.fastpass: one-off task.</tspan></text>
+<text x="22" y="533"><tspan>  - com.apple.mediaanalysisd.photos.maintenance.fastpass: one-off task.</tspan></text>
+<text x="22" y="552"><tspan>  - com.apple.mediaanalysisd.photos.scene.fastpass: one-off task.</tspan></text>
+<text x="22" y="571"><tspan>  - com.apple.mediaanalysisd.photos.textunderstanding.fastpass: one-off task.</tspan></text>
+<text x="22" y="590"><tspan>  - com.apple.mediaanalysisd.preheat: one-off task.</tspan></text>
+<text x="22" y="609"><tspan>  - Another program contacts one of its 10 Mach services.</tspan></text>
+<text x="22" y="628"></text>
+<text x="22" y="647"><tspan class="b">What it may access without asking you</tspan></text>
+<text x="22" y="666"><tspan>  - Photos: your photo library</tspan></text>
+<text x="22" y="685"><tspan>  - Contacts: your contacts</tspan></text>
+<text x="22" y="704"><tspan>  - Home: your Home data</tspan></text>
+<text x="22" y="723"><tspan class="d">  Pre-approved in its code signature. Permission, not proof that it does so.</tspan></text>
+<text x="22" y="742"></text>
+<text x="22" y="761"><tspan class="b">Right now</tspan></text>
+<text x="22" y="780"><tspan>  Running as you, process 1249, up 06-02:05:04, 0.0% CPU, 81 MB resident memory</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,96 @@
+# daemondex
+
+Every background program macOS ships with a launchd job: what it does, what starts it, and what it may access without asking you, read from the system itself.
+
+![daemondex mediaanalysisd: what it does and the source of each statement, what starts it, what it may access, and whether it is running](docs/demo.svg)
+
+You see `mediaanalysisd` in Activity Monitor and look it up. The answers contradict each other and few say how they know. Here every statement names its source, and what nobody has documented is marked as unknown.
+
+## Install
+
+macOS 13 or later and Apple's Command Line Tools. No other dependencies. Only macOS 27.3.1 on Apple silicon has been tested.
+
+```sh
+git clone https://github.com/lolpopach/daemondex && cd daemondex
+swift build -c release
+.build/release/daemondex mediaanalysisd
+```
+
+A Homebrew formula is in [Formula/daemondex.rb](Formula/daemondex.rb).
+
+## Use
+
+**What is this, and is it running now?** A name or a process id:
+
+```sh
+daemondex duetexpertd
+daemondex 412
+```
+
+**Which programs may use my photos without asking me?**
+
+```sh
+daemondex access photos
+```
+
+`daemondex access` lists all the kinds, with counts.
+
+**What changed between two macOS builds?** Every fact about a build, as sorted JSON:
+
+```sh
+daemondex extract > before.json      # update macOS, then:
+daemondex extract > after.json
+daemondex diff before.json after.json
+```
+
+`--json` works everywhere and is described in [docs/json.md](docs/json.md). `daemondex man <name>` opens Apple's manual page. Exit status: 0 found, 1 not found or not readable, 2 wrong usage.
+
+**The website** shows all of them on one page, with a page for each:
+
+```sh
+python3 scripts/build_site.py && python3 -m http.server -d _site 8000
+```
+
+## How it works
+
+launchd starts background programs from job files in `/System/Library`. daemondex reads those files, then each program's code signature. A signature by Apple can carry the entitlement `com.apple.private.tcc.allow` with a list of data types; `tccd`, the program behind macOS's permission prompts, then grants them without a prompt. This was [described by Adam Chester](https://blog.xpnsec.com/bypassing-macos-privacy-controls/), and `tccd` contains the log message for it.
+
+Only the sealed system volume is read, so nothing about your Mac enters the data, and a test enforces it. There is no network code. The tool changes nothing and needs no password.
+
+What a program *does* cannot be read from a file. That part is 162 short notes in [notes/](notes), chosen from the names people mention in 9,701 questions on Ask Different ([data/asked.json](data/asked.json)). Each statement is marked as what the system says, what Apple says, what a named researcher found, or what people report.
+
+## In macOS 27.3.1 (26C91)
+
+| | |
+|---|---|
+| programs with a launchd job | 857, from 923 job files |
+| XPC services and app extensions, listed apart | 1,118 |
+| launchd programs with a manual page | 511 |
+| pre-approved for at least one kind of protected data | 304 |
+| for contacts / photos / Full Disk Access | 112 / 42 / 62 |
+
+Reproduce with `daemondex access` and `python3 scripts/crosscheck.py`, which compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. In a random sample of 40, 6 of 54 statements were wrong or said more than the source; [what was found and fixed](docs/accuracy.md).
+
+## Limits
+
+- Allowed is not the same as does. Entitlements say nothing about whether a program uses the data or sends it anywhere.
+- An empty access list is not proof of no access. Programs also ask other programs, run as root, or hold permissions not covered here, such as location.
+- One build so far. `diff` is tested with made-up data, not yet with two real builds.
+- `/Library/Apple`, where macOS keeps parts it updates separately (some XProtect scanners, `usbmuxd`), is on the writable volume and not included.
+- `cupsd` can only be read by root, so its access is unknown.
+- 704 of the 857 have no note. They show the extracted facts, and Apple's one-line description if there is one.
+- CPU and memory come from `ps` and differ from Activity Monitor.
+
+## Compared with
+
+- **[entdb](https://chichou.github.io/entdb/)** and **[J's Entitlement Database](https://newosxbook.com/ent.jl)** cover the entitlements of every binary, entdb over many iOS and macOS versions. Better for research into entitlements. They do not explain programs or what starts them.
+- **[The Eclectic Light Company](https://eclecticlight.co/)** explains far more, in articles. Several notes here rest on it.
+- **[The Apple Wiki](https://theapplewiki.com/wiki/Services)** has a partial table of launchd services.
+- **[mac-os-debloat](https://github.com/OleksandrKrupko/mac-os-debloat)** turns services off. daemondex does not, and gives no advice to do so.
+- **`man`, `launchctl print` and `codesign -d --entitlements -`** are where most of this comes from. Use them to check it.
+
+## Contributing
+
+Pick a program that has no explanation, and write one sentence with a source: [CONTRIBUTING.md](CONTRIBUTING.md). It takes about ten minutes.
+
+Built with AI help (Claude). Not affiliated with Apple. MIT license; the website's font, Archivo, is under the [OFL](site/archivo-OFL.txt).

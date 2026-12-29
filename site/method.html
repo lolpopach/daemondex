@@ -1,5 +1,5 @@
 <main id="main" class="page"><h1>How daemondex knows what it says</h1>
-<p class="where">Facts are read from macOS {version} ({build}). Explanations are written by people, and each sentence names its source.</p>
+<p class="where">Facts are read from macOS {version} ({build}). Explanations are short texts written for this project, the first set with the help of an AI, and each statement names its source.</p>
 
 <section class="row"><h2>What is counted</h2><div>
 <p>Apple ships job files that tell <code>launchd</code>, the first process on a Mac, which programs to run in the background and when. This build has {jobs} jobs that start {total} different programs. Those are the {total} names on the front page.</p>
@@ -41,6 +41,10 @@
 <dt>Research</dt><dd>A named author who examined the program and published how.</dd>
 <dt>People report</dt><dd>Posts in forums and question sites. Useful, but not verified, and always kept apart.</dd>
 </dl>
+</div></section>
+
+<section class="row"><h2>How it was checked</h2><div>
+<p>Every program's entitlements and every job file were compared with what Apple's own <code>codesign</code> and <code>plutil</code> print, by a script that shares no code with the extractor. Two random samples of the explanations were read again next to their sources. The errors found, and what was changed, are in <a href="{repo}/blob/main/docs/accuracy.md">the accuracy record</a>.</p>
 </div></section>
 
 <section class="row"><h2>What is not read</h2><div>

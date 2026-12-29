@@ -2,7 +2,7 @@
   "program": "runningboardd",
   "statements": [
     {
-      "text": "Keeps processes in the state that other programs need, for example running and not suspended.",
+      "text": "Keeps processes in the state that other programs have asked for, for as long as they ask.",
       "basis": "man",
       "source": "man:runningboardd(8)"
     }

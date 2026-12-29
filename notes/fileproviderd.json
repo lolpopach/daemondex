@@ -2,7 +2,7 @@
   "program": "fileproviderd",
   "statements": [
     {
-      "text": "Connects cloud storage services with the Finder, through extensions that each service supplies.",
+      "text": "Coordinates the extensions through which apps offer files from other places, such as cloud storage.",
       "basis": "man",
       "source": "man:fileproviderd(8)"
     },
