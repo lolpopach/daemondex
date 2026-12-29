@@ -61,7 +61,7 @@ def page(path, title, description, body, base, *, index=True, script=False, crum
 def source_html(source, up):
     man = man_reference(source)
     if man:
-        return f"Apple's manual page <code>{e(man[0])}({man[1]})</code>. Read it with <code>man {man[1]} {e(man[0])}</code>"
+        return f"Apple's manual page <code>{e(man[0])}({man[1]})</code>. Read it with <code>man {e(man[0])}</code>"
     if source.startswith("cmd:"):
         return f"<code>{e(source[4:])}</code>"
     host = urllib.parse.urlparse(source).netloc.removeprefix("www.")

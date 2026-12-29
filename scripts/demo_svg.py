@@ -39,7 +39,7 @@ def main():
             elif part:
                 spans.append(f"<tspan{style}>{html.escape(part)}</tspan>")
         rows.append(f'<text x="{LEFT}" y="{58 + LINE * i}">{"".join(spans)}</text>')
-    width, height = 800, 58 + LINE * len(lines)
+    width, height = max(800, 2 * LEFT + 8 * max(len(re.sub(r"\x1b\[\d*m", "", l)) for l in lines)), 58 + LINE * len(lines)
     label = f"Terminal output of: {shown}. " + re.sub(r"\x1b\[\d*m|\s+", " ", " ".join(lines[:5]))
     (ROOT / "docs/demo.svg").write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" aria-label="{html.escape(label)}">
 <style>

@@ -4,7 +4,7 @@ import Foundation
 let version = "0.1.0"
 let help = """
 daemondex \(version)
-Every background program macOS ships: what it does, what starts it, and what it may access without asking you.
+The background programs macOS ships: what each does, what starts it, and what it may access without asking you.
 
 usage:
   daemondex <name | pid>       explain one program, and whether it is running now
@@ -27,7 +27,7 @@ struct Exit: Error { var code: Int32; var message: String }
 
 let arguments = Array(CommandLine.arguments.dropFirst())
 let flags = Set(arguments.filter { $0.hasPrefix("-") })
-let words = arguments.filter { !$0.hasPrefix("-") }
+let words = arguments.filter { !$0.hasPrefix("-") && !$0.isEmpty }
 let json = flags.contains("--json")
 let bold = isatty(STDOUT_FILENO) != 0 && (ProcessInfo.processInfo.environment["NO_COLOR"] ?? "").isEmpty && ProcessInfo.processInfo.environment["TERM"] != "dumb"
 
@@ -108,7 +108,7 @@ func find(_ query: String, _ services: Set<String>) throws -> (Program, [Running
     if let p = bundled { return (p, instances(p.path)) }
 
     if q == "0" { return nil }
-    let near = paths.map { ($0 as NSString).lastPathComponent }.filter { let n = $0.lowercased(); return q.count > 2 && (n.contains(q) || q.contains(n) || n.hasPrefix(q.prefix(max(4, q.count - 3)))) }
+    let near = paths.map { ($0 as NSString).lastPathComponent }.filter { let n = $0.lowercased(); return q.count > 2 && (n.contains(q) || (n.count > 4 && q.contains(n)) || n.hasPrefix(q.prefix(max(4, q.count - 3)))) }
     if Notes.note(for: q) == nil {
         throw Exit(code: 1, message: "macOS ships no background program called \(query)." + (near.isEmpty ? "" : "\nClose: " + Set(near).sorted().prefix(8).joined(separator: ", ")))
     }
