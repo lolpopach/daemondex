@@ -2,7 +2,7 @@
   "program": "cupsd",
   "statements": [
     {
-      "text": "Manages printing and the queue of print jobs.",
+      "text": "Runs the printing system.",
       "basis": "man",
       "source": "man:cupsd(8)"
     }

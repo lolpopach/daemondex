@@ -4,7 +4,7 @@ Every background program macOS ships with a launchd job: what it does, what star
 
 ![daemondex mediaanalysisd: what it does and the source of each statement, what starts it, what it may access, and whether it is running](docs/demo.svg)
 
-You see `mediaanalysisd` in Activity Monitor and look it up. The answers contradict each other and few say how they know. Here every statement names its source, and what nobody has documented is marked as unknown.
+You see `mediaanalysisd` in Activity Monitor and want to know what it is. Here every statement names its source, and what nobody has documented is marked as unknown.
 
 ## Install
 
@@ -51,6 +51,12 @@ daemondex diff before.json after.json
 python3 scripts/build_site.py && python3 -m http.server -d _site 8000
 ```
 
+**The tests**, about a minute, with Python 3 and the Command Line Tools:
+
+```sh
+scripts/test.sh
+```
+
 ## How it works
 
 launchd starts background programs from job files in `/System/Library`. daemondex reads those files, then each program's code signature. A signature by Apple can carry the entitlement `com.apple.private.tcc.allow` with a list of data types; `tccd`, the program behind macOS's permission prompts, then grants them without a prompt. This was [described by Adam Chester](https://blog.xpnsec.com/bypassing-macos-privacy-controls/), and `tccd` contains the log message for it.
@@ -69,12 +75,13 @@ What a program *does* cannot be read from a file. That part is 162 short notes i
 | pre-approved for at least one kind of protected data | 304 |
 | for contacts / photos / Full Disk Access | 112 / 42 / 62 |
 
-Reproduce with `daemondex access` and `python3 scripts/crosscheck.py`, which compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. In a random sample of 40, 6 of 54 statements were wrong or said more than the source; [what was found and fixed](docs/accuracy.md).
+Some of these entitlements, 11 of the 112 for contacts, are in a form that macOS [can override](site/method.html); `daemondex access contacts` marks them. `python3 scripts/check_data.py` prints the numbers in the table. `python3 scripts/crosscheck.py` compares all 1,975 programs with the output of Apple's `codesign` and `plutil`: 0 differ. The notes are less certain. In a random sample of 40 notes, 8 of 54 statements were wrong or said more than the source; [what was found and fixed](docs/accuracy.md).
 
 ## Limits
 
 - Allowed is not the same as does. Entitlements say nothing about whether a program uses the data or sends it anywhere.
 - An empty access list is not proof of no access. Programs also ask other programs, run as root, or hold permissions not covered here, such as location.
+- 86 of the 120 names most often mentioned on Ask Different have a note; among the missing are `netbiosd` and `launchservicesd`.
 - One build so far. `diff` is tested with made-up data, not yet with two real builds.
 - `/Library/Apple`, where macOS keeps parts it updates separately (some XProtect scanners, `usbmuxd`), is on the writable volume and not included.
 - `cupsd` can only be read by root, so its access is unknown.

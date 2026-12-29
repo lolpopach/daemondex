@@ -2,7 +2,7 @@
   "program": "securityd",
   "statements": [
     {
-      "text": "Guards keychain items and carries out cryptographic work, so that private keys never enter other programs' memory.",
+      "text": "Controls access to keychain items and cryptographic work, to keep private keys out of other programs' memory.",
       "basis": "man",
       "source": "man:securityd(1)"
     }

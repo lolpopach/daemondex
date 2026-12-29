@@ -2,7 +2,7 @@
   "program": "apsd",
   "statements": [
     {
-      "text": "Keeps the connection for Apple push notifications.",
+      "text": "The background program for the Apple Push Notification service.",
       "basis": "man",
       "source": "man:apsd(8)"
     }

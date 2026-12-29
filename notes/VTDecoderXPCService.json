@@ -12,7 +12,7 @@
       "source": "https://developer.apple.com/documentation/videotoolbox"
     },
     {
-      "text": "People report high processor use while a video plays.",
+      "text": "People report high processor use, in one case with no video loaded in any browser tab.",
       "basis": "reported",
       "source": "https://apple.stackexchange.com/q/170807"
     }

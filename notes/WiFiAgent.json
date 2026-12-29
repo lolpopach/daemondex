@@ -2,7 +2,7 @@
   "program": "WiFiAgent",
   "statements": [
     {
-      "text": "Does the parts of airportd's Wi-Fi work that need the logged-in user.",
+      "text": "Performs Wi-Fi tasks on behalf of airportd.",
       "basis": "man",
       "source": "man:WiFiAgent(8)"
     }

@@ -4,10 +4,10 @@
   python3 scripts/check_notes.py            format, sources, names, wording
   python3 scripts/check_notes.py --links    also open every web address (needs a network)
 
-On a Mac it also checks that manual pages and files named as sources exist, and that no
-statement repeats eight or more words in a row from the manual page it cites.
+On a Mac that runs a build in data/ it also checks that manual pages and files named as sources
+exist, and that no statement repeats eight or more words in a row from the manual page it cites.
 """
-import concurrent.futures, json, pathlib, re, subprocess, sys, urllib.request
+import concurrent.futures, gzip, json, os, pathlib, re, subprocess, sys, urllib.request
 from common import ROOT, datasets, man_reference
 
 BASES = {"man", "apple", "system", "observed", "research", "reported"}
@@ -17,7 +17,7 @@ AVOID = re.compile(r"\b(spy|spies|spying|spyware|bloatware|secretly|probably|pre
 NO_FILE = {"kernel_task", "launchd", "usbmuxd"}  # real programs without a job file on the sealed volume
 
 
-def problems(path, names):
+def problems(path, names, here):
     try:
         note = json.loads(path.read_text())
     except ValueError as error:
@@ -54,7 +54,7 @@ def problems(path, names):
                 "research": source.startswith("https://"), "reported": source.startswith("https://")}.get(basis, True)
         if not good:
             out.append(f'statement {i}: "{source}" does not fit the basis "{basis}" (see CONTRIBUTING.md)')
-        elif sys.platform == "darwin":
+        elif here:
             out += [f"statement {i}: {p}" for p in local(text, source)]
     return out
 
@@ -81,25 +81,56 @@ def local(text, source):
     return []
 
 
-def link_state(url):
-    # Stack Exchange turns scripts away from its pages but answers the same question through its API.
-    if m := re.fullmatch(r"https://apple\.stackexchange\.com/q/(\d+)", url):
-        url = f"https://api.stackexchange.com/2.3/questions/{m[1]}?site=apple&filter=total"
+def gunzip(data):
+    return gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data
+
+
+def fetch(url):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (daemondex source check)"})
+    with urllib.request.urlopen(request, timeout=20) as answer:
+        return answer.read()
+
+
+def link_state(url):
+    """None if the page opens, otherwise why not."""
     for _ in range(2):
         try:
-            with urllib.request.urlopen(request, timeout=20) as answer:
-                return None if answer.status == 200 else f"status {answer.status}"
+            fetch(url)
+            return None
         except Exception as error:
             state = str(error)
     return state
 
 
+QUESTION = re.compile(r"https://apple\.stackexchange\.com/q/(\d+)")
+
+
+def missing_questions(urls):
+    """Stack Exchange turns scripts away from its pages, so ask its API, once for all: {address: why it is broken}."""
+    ids = {QUESTION.fullmatch(u)[1]: u for u in urls if QUESTION.fullmatch(u)}
+    out = {}
+    for chunk in (list(ids)[i:i + 100] for i in range(0, len(ids), 100)):
+        answer = json.loads(gunzip(fetch(f"https://api.stackexchange.com/2.3/questions/{';'.join(chunk)}?site=apple&pagesize=100")))
+        found = {str(q["question_id"]) for q in answer["items"]}
+        out.update({ids[i]: "no such question" for i in chunk if i not in found})
+    return out
+
+
+def this_build():
+    """The build of this Mac, or None. DAEMONDEX_BUILD stands in for it in tests."""
+    if sys.platform != "darwin":
+        return None
+    return os.environ.get("DAEMONDEX_BUILD") or subprocess.run(["sw_vers", "-buildVersion"], capture_output=True, text=True).stdout.strip()
+
+
 def main():
+    here = this_build() in {d["macOS"]["build"] for d in datasets()}
+    if not here:
+        print("This computer does not run a macOS build in data/, so manual pages and system files were not compared.")
     names = {p["name"] for d in datasets() for p in d["programs"]}
     files = sorted((ROOT / "notes").glob("*.json"))
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        found = [(f.name, p) for f, ps in zip(files, pool.map(lambda f: problems(f, names), files)) for p in ps]
+        found = [(f.name, p) for f, ps in zip(files, pool.map(lambda f: problems(f, names, here), files)) for p in ps]
         print("\n".join(f"notes/{name}: {p}" for name, p in found) or f"{len(files)} notes, no problems.")
         if "--links" in sys.argv:
             urls = {}
@@ -111,7 +142,8 @@ def main():
             for s in services:
                 if s["source"].startswith("http"):
                     urls.setdefault(s["source"], []).append("services.json")
-            bad = [(u, state) for u, state in zip(urls, pool.map(link_state, urls)) if state]
+            pages = [u for u in urls if not QUESTION.fullmatch(u)]
+            bad = [(u, state) for u, state in zip(pages, pool.map(link_state, pages)) if state] + list(missing_questions(urls).items())
             # A site that refuses scripts is not a dead link; a person has to look.
             refused = [b for b in bad if re.search(r"\b(403|429)\b", b[1])]
             dead = [b for b in bad if b not in refused]

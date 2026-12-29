@@ -219,7 +219,7 @@ func access(_ kind: String?) throws {
         for r in rows.sorted(by: { ($0.allowed + $0.overridable, $1.key) > ($1.allowed + $1.overridable, $0.key) }) {
             say(String(format: "%5d  ", r.allowed + r.overridable) + r.key.padding(toLength: 17, withPad: " ", startingAt: 0) + r.title)
         }
-        say("\nPermission, not proof of use. See which: daemondex access <kind>")
+        say("\nPermission, not proof of use. Includes approvals that macOS can override; the lists mark them.\nSee which programs: daemondex access <kind>")
         return
     }
 

@@ -26,12 +26,13 @@ Each statement was read next to its source again. "More than the source" means a
 
 | sample | statements | false | more than the source, or source incomplete |
 |---|---|---|---|
-| 40 notes, seed 20261230 | 54 | 1 | 5 |
+| 40 notes, seed 20261230 | 54 | 1 | 7 (2 were only seen in the last read) |
 | other 40 notes, after correcting the first set | 56 | 1 | 2 |
+| last read: all 162 notes, after all corrections | 219 | 1 | 5 (including those 2) |
 
-- False: that the description in `Dock(8)` consists only of "Dock dock goose" (it goes on), and that most tasks of `spotlightknowledged` wait for external power (3 of 8 do).
-- More than the source, for example: sync tools in the `fseventsd` note, passphrases in the `ssh-agent` note, a firm wording for `chronod` and `triald` where the researcher wrote "appears".
+- False: that the description in `Dock(8)` consists only of "Dock dock goose" (it goes on), and that most tasks of `spotlightknowledged` wait for external power (3 of 8 do), and that `VTDecoderXPCService` is reported busy while a video plays (the person asking said that no video was loaded).
+- More than the source, for example: sync tools in the `fseventsd` note, passphrases in the `ssh-agent` note, print jobs in the `cupsd` note, app extensions in the `pkd` note, a firm wording for `chronod` and `triald` where the researcher wrote "appears".
 
-All were corrected. Because the first sample had errors, all 162 notes were read once more and 10 others were corrected. Expect that a few errors remain, and please report them.
+All were corrected, and 10 others between the samples and the last read. The last read printed every statement beside its manual page, job file or cited passage. It still found errors, so expect that a few remain, and please report them.
 
 `python3 scripts/check_notes.py --links` opens all cited addresses. On 2026-12-30: 0 broken.

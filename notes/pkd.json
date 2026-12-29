@@ -2,7 +2,7 @@
   "program": "pkd",
   "statements": [
     {
-      "text": "Manages app extensions, the small add-ons that apps provide to the system.",
+      "text": "Manages plug-ins for PlugInKit, a part of macOS.",
       "basis": "man",
       "source": "man:pkd(8)"
     }

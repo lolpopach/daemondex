@@ -4,7 +4,7 @@
 Works by reading the JSON only, so it runs anywhere, also on a build this computer does not have.
 """
 import getpass, json, re, sys
-from common import ROOT
+from common import ROOT, SERVICES
 
 ROOTS = ("/System/", "/usr/", "/bin/", "/sbin/")
 WRITABLE = ("/usr/local", "/usr/libexec/cups", "/usr/share/snmp", "/System/Volumes", "/System/Library/Caches", "/System/Library/Assets", "/System/Library/AssetsV2",
@@ -64,6 +64,18 @@ def problems(name, text):
     return out
 
 
+def counts(d):
+    listed = {s["service"] for s in SERVICES}
+    own = [p for p in d["programs"] if p["kind"] == "launchd"]
+    may = [[a for a in p["access"] if a["service"] in listed] for p in own]
+    kind = lambda name: sum(any(a["service"] == "kTCCService" + name for a in m) for m in may)
+    return "\n  ".join([
+        f"{len(own)} launchd programs from {sum(len(p['jobs']) for p in own)} job files, {len(d['programs']) - len(own)} XPC services and extensions",
+        f"{sum('manPage' in p for p in own)} launchd programs with a manual page",
+        f"{sum(map(bool, may))} launchd programs pre-approved for a kind in services.json, {sum(bool(m) and all(a['how'] == 'overridable' for a in m) for m in may)} of them only in the form macOS can override",
+        f"contacts {kind('AddressBook')}, photos {kind('Photos')}, Full Disk Access {kind('SystemPolicyAllFiles')}"])
+
+
 def main():
     bad = 0
     files = [p for p in sorted((ROOT / "data").glob("*.json")) if p.name != "asked.json"]
@@ -72,6 +84,8 @@ def main():
         bad += len(found)
         for p in found[:40]:
             print(f"data/{f.name}: {p}")
+        if not found:
+            print(f"{f.stem}: {counts(json.loads(f.read_text()))}")
     print(f"{len(files)} dataset{'s' * (len(files) != 1)}, {bad or 'no'} problem{'s' * (bad != 1)}.")
     sys.exit(bool(bad))
 
