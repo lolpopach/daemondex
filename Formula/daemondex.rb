@@ -2,7 +2,7 @@ class Daemondex < Formula
   desc "Explains the background programs macOS ships, from the system itself"
   homepage "https://github.com/lolpopach/daemondex"
   url "https://github.com/lolpopach/daemondex/releases/download/v0.1.0/daemondex-0.1.0-macos.tar.gz"
-  sha256 "60c82d847abb976f19fcd89e427e36aef5fa036f6f92e13dc8999be59a0bf0df"
+  sha256 "9e389ff65b1cd0bc9274221881ebdcc6ba47d08899ea2de22f88bfca3e64d5a8"
   license "MIT"
 
   depends_on macos: :ventura
