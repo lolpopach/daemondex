@@ -339,12 +339,15 @@ def main():
                     + row("What it does", told(note, "../../")) + said_and_unknown(note, "../../") + "</main>")
             pages[path] = page(path, f"{name} on macOS: what it is", line_of(note["statements"][0]), body, base)
     for s in SERVICES:
-        if counts[s["key"]]:
+        if any(t is s for p in d["programs"] for t, _ in access(p)):  # also a kind that only an XPC service has: its page links here
             path, text = access_page(s, d, N, counts, base)
             pages[path] = text
     path, text = method_page(d, counts, N, base)
     pages[path] = text
     for path, text in pages.items():
+        for link in re.findall(r'href="((?:\.\./)*(?:p|access|method)/[^"#?]*)', text):
+            target = urllib.parse.unquote(urllib.parse.urljoin(path, link).lstrip("./"))
+            assert target in pages, f"{path} links to {link}, which is not a page"
         (out / path).mkdir(parents=True, exist_ok=True)
         (out / path / "index.html").write_text(text)
     (out / "404.html").write_text(page("404.html", "Not found: daemondex", "No such page.", f'<main id="main" class="page"><h1>No program by that name here.</h1><p class="where"><a href="{e(base)}/">Search all of them</a></p></main>', base, index=False)
