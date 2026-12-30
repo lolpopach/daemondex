@@ -5,8 +5,11 @@ class Daemondex < Formula
   sha256 "92861f10cdfda2371f7d3a836e465cee79f12a388e9f94a8bd0e21605b85b8c3"
   license "MIT"
 
-  depends_on macos: :ventura
   depends_on :macos
+
+  on_macos do
+    depends_on macos: :ventura
+  end
 
   def install
     bin.install "bin/daemondex"
