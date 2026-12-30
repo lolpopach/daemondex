@@ -6,6 +6,8 @@ Every background program macOS ships with a launchd job: what it does, what star
 
 You see `mediaanalysisd` in Activity Monitor and want to know what it is. Here every statement quotes its source, our explanation in plain words is marked as ours, and what nobody has documented is marked as unknown.
 
+**Look a program up in the browser: [lolpopach.github.io/daemondex](https://lolpopach.github.io/daemondex/)**
+
 ## Install
 
 macOS 13 or later and Apple's Command Line Tools. No other dependencies. Only macOS 27.3.1 on Apple silicon has been tested.
@@ -16,7 +18,7 @@ swift build -c release
 .build/release/daemondex mediaanalysisd
 ```
 
-With Homebrew, once version 0.1.0 is released (**these lines do not work before that**, and the formula has not been tried with a real release):
+With Homebrew:
 
 ```sh
 brew tap lolpopach/daemondex https://github.com/lolpopach/daemondex
