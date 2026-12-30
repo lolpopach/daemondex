@@ -21,7 +21,7 @@ jobs:
           if "$bin" no-such-program; then exit 1; fi
       - run: python3 scripts/build_site.py
   links:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest # only reads web pages
     timeout-minutes: 5
     # A site that is down should not block an unrelated change.
     continue-on-error: true
